@@ -50,7 +50,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=MedievalSharp&family=Pirata+One:wght@400;700&family=Caveat:wght@400;700&family=Uncial+Antiqua&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css?v=20261124g">
+    <link rel="stylesheet" href="css/style.css?v=20261128a">
     <link rel="stylesheet" href="css/app-bar.css?v=20261123">
     <link rel="stylesheet" href="css/medieval-theme.css?v=20261123">
 
@@ -137,7 +137,7 @@
     <script src="js/qrcode.min.js"></script>
     <script src="js/analytics.js?v=20261110" defer></script>
     <script src="js/consent.js" defer></script>
-    <script src="js/app.js?v=20261126a" defer></script>
+    <script src="js/app.js?v=20261128a" defer></script>
     <script src="js/dragon.js?v=20261113" defer></script>
 </head>
 
@@ -2059,6 +2059,18 @@
 
                     <div id="grid-blog-posts" class="grid-cards"></div>
                     <p id="blog-publico-estado" role="status" aria-live="polite" style="color: #d6d3d1; margin-top: 12px;"></p>
+                </div>
+
+                <!-- MODAL DE LECTURA EXPANDIDA / PANTALLA COMPLETA -->
+                <div id="modal-blog-fullscreen" class="modal-blog-lector" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="blog-lector-titulo">
+                    <div class="modal-blog-lector-backdrop" onclick="cerrarLectorBlog()"></div>
+                    <div class="modal-blog-lector-contenido" id="modal-blog-lector-scroll">
+                        <div class="modal-blog-lector-barra">
+                            <button type="button" class="btn-cuervo btn-blog-accion" onclick="alternarPantallaCompletaBlog()" id="btn-blog-toggle-fullscreen" title="Pantalla completa">⛶ Pantalla Completa</button>
+                            <button type="button" class="btn-cuervo btn-blog-cerrar" onclick="cerrarLectorBlog()" title="Cerrar lectura (Esc)">✕ Cerrar</button>
+                        </div>
+                        <div id="modal-blog-lector-cuerpo"></div>
+                    </div>
                 </div>
             </section>
 

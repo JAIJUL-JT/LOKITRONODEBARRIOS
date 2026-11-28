@@ -10725,8 +10725,11 @@ function tarjetaBlog(post, conAcciones) {
                 </div>` : '';
     const urlArticulo = encodeURIComponent(window.location.origin + window.location.pathname + '#pestana-blog');
     const textoCompartir = encodeURIComponent((post.titulo || 'Crónica del Reino') + ' — ' + (window.location.origin + window.location.pathname));
+    const botonExpandir = `
+                <button type="button" class="btn-cuervo" style="padding:5px 12px;font-size:0.82rem;background:#1e3a8a;color:#fff;border-radius:6px;flex:1;text-align:center;min-width:120px;" onclick="abrirLectorBlog('${idSeguro}')" title="Leer a pantalla completa">📖 Expandir / Leer</button>`;
     const botonesCompartir = `
                 <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;">
+                    ${botonExpandir}
                     <a href="https://api.whatsapp.com/send?text=${textoCompartir}" target="_blank" rel="noopener" class="btn-cuervo" style="text-decoration:none;padding:5px 12px;font-size:0.82rem;background:#25D366;color:#fff;border-radius:6px;flex:1;text-align:center;min-width:110px;">📲 WhatsApp</a>
                     <button type="button" class="btn-cuervo" style="padding:5px 12px;font-size:0.82rem;background:#E1306C;color:#fff;border-radius:6px;flex:1;min-width:110px;" onclick="navigator.clipboard.writeText(window.location.origin+window.location.pathname+'#pestana-blog').then(function(){alert('🔗 Enlace copiado — pégalo en Instagram para compartir la crónica')}).catch(function(){})">📸 Instagram</button>
                 </div>`;
@@ -10799,6 +10802,98 @@ async function renderBlogPosts() {
     actualizarBotonEdicionBlog();
     return posts;
 }
+
+// ----------------------------------------------------------------------------
+// VISOR DE LECTURA EXPANDIDA / PANTALLA COMPLETA PARA EL PAPIRO DEL NORTE
+// ----------------------------------------------------------------------------
+
+function abrirLectorBlog(postId) {
+    const posts = Array.isArray(blogPostsCache) ? blogPostsCache : obtenerBlogPostsLocal();
+    const post = posts.find(p => String(p.id) === String(postId));
+    if (!post) return;
+
+    const modal = document.getElementById('modal-blog-fullscreen');
+    const cuerpo = document.getElementById('modal-blog-lector-cuerpo');
+    const scrollContainer = document.getElementById('modal-blog-lector-scroll');
+    if (!modal || !cuerpo) return;
+
+    const imagenHtml = post.imagen_url ? `
+        <div class="blog-lector-imagen-wrap">
+            <img class="blog-lector-imagen" src="${escaparHTML(post.imagen_url)}" alt="${escaparHTML(post.titulo)}" onerror="this.parentElement.style.display='none';">
+        </div>` : '';
+
+    const contenido = escaparHTML(post.contenido).replace(/\n/g, '<br>');
+
+    cuerpo.innerHTML = `
+        <article class="blog-lector-articulo">
+            ${imagenHtml}
+            <h1 id="blog-lector-titulo" class="blog-lector-titulo">${escaparHTML(post.titulo)}</h1>
+            <div class="blog-lector-meta">
+                <span style="background:rgba(67,56,202,0.35);color:#c7d2fe;padding:4px 12px;border-radius:12px;font-size:0.85rem;font-weight:bold;">${escaparHTML(etiquetaCategoriaBlog(post.categoria))}</span>
+                <span style="font-weight:bold;">📅 ${escaparHTML(formatearFechaBlog(post.fecha))}</span>
+                ${post.autor ? '<span>✍️ ' + escaparHTML(post.autor) + '</span>' : ''}
+            </div>
+            <div class="blog-lector-cuerpo-texto">${contenido}</div>
+        </article>
+    `;
+
+    modal.style.display = 'flex';
+    document.body.style.overflow = 'hidden';
+    if (scrollContainer) scrollContainer.scrollTop = 0;
+}
+
+function cerrarLectorBlog() {
+    const modal = document.getElementById('modal-blog-fullscreen');
+    if (!modal) return;
+    modal.style.display = 'none';
+    document.body.style.overflow = '';
+
+    if (document.fullscreenElement) {
+        document.exitFullscreen().catch(function() {});
+    }
+}
+
+function alternarPantallaCompletaBlog() {
+    const modal = document.getElementById('modal-blog-fullscreen');
+    const btn = document.getElementById('btn-blog-toggle-fullscreen');
+    if (!modal) return;
+
+    if (!document.fullscreenElement) {
+        if (modal.requestFullscreen) {
+            modal.requestFullscreen().catch(function() {});
+        } else if (modal.webkitRequestFullscreen) {
+            modal.webkitRequestFullscreen();
+        } else if (modal.msRequestFullscreen) {
+            modal.msRequestFullscreen();
+        }
+        if (btn) btn.textContent = '🗗 Salir Pantalla Completa';
+    } else {
+        if (document.exitFullscreen) {
+            document.exitFullscreen().catch(function() {});
+        }
+        if (btn) btn.textContent = '⛶ Pantalla Completa';
+    }
+}
+
+document.addEventListener('fullscreenchange', function() {
+    const btn = document.getElementById('btn-blog-toggle-fullscreen');
+    if (btn) {
+        btn.textContent = document.fullscreenElement ? '🗗 Salir Pantalla Completa' : '⛶ Pantalla Completa';
+    }
+});
+
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+        const modal = document.getElementById('modal-blog-fullscreen');
+        if (modal && modal.style.display !== 'none') {
+            cerrarLectorBlog();
+        }
+    }
+});
+
+window.abrirLectorBlog = abrirLectorBlog;
+window.cerrarLectorBlog = cerrarLectorBlog;
+window.alternarPantallaCompletaBlog = alternarPantallaCompletaBlog;
 
 function estadoBlog(texto, esError) {
     const estado = document.getElementById('blog-estado');

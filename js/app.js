@@ -8052,6 +8052,12 @@ const LOKIBOT_FAQ = [
         respuesta: 'Para salir, pulsa el botón «🚪 Cerrar Sesión» que aparece junto a tu nombre, en la parte superior de la corte. Tu PIN no se guarda: para volver a entrar tendrás que escribirlo de nuevo.'
     },
     {
+        id: 'pasaporte-sellos',
+        categoria: 'Pasaporte',
+        claves: ['sellos', 'pasaporte', 'como consigo sellos', 'conseguir sellos', 'desbloquear secciones', 'secciones bloqueadas', 'seccion bloqueada', 'desbloquear', 'como desbloqueo', 'pase vip', 'ley del pasaporte'],
+        respuesta: 'Los sellos se consiguen votando en eventos barriales oficiales: cada voto válido en un barrio suma 1 sello a tu Pasaporte Real.\n\nLas secciones se desbloquean acumulando sellos:\n• 1 Sello: Clasificación Real y El Consejo\n• 2 Sellos: PapiroBLOG del Norte\n• 3 Sellos: Sala Multi-Media\n• 4 Sellos: Mini-Juegos Feudales\n• 5 Sellos: Gran Gala Final (Pase VIP Dorado)\nLos roles de la Corte (Master, Superadmin, Tronistas y Suplentes) gozan de acceso libre total.'
+    },
+    {
         id: 'contacto',
         categoria: 'Ayuda',
         claves: ['contacto', 'contactar', 'organizacion', 'soporte', 'ayuda humana', 'problema', 'error'],

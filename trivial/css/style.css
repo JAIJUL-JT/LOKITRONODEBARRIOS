@@ -1434,6 +1434,35 @@ kbd {
     .trivial-dice-row .btn {
         min-width: 100%;
     }
+
+    /* Vela más pequeña en móvil */
+    .trivia-candle-canvas {
+        width: 36px;
+        height: 63px;
+    }
+
+    .trivia-candle-wrap {
+        gap: 8px;
+        margin: 2px 0 6px;
+    }
+}
+
+/* ---- Botones de icono en la barra de meta del Trivial ---- */
+.btn-icon-trivial {
+    background: rgba(240, 210, 122, 0.08);
+    border: 1px solid rgba(240, 210, 122, 0.25);
+    border-radius: 8px;
+    color: var(--gold, #f0d27a);
+    cursor: pointer;
+    font-size: 1rem;
+    line-height: 1;
+    padding: 4px 8px;
+    transition: background 0.15s, border-color 0.15s;
+}
+
+.btn-icon-trivial:hover {
+    background: rgba(240, 210, 122, 0.18);
+    border-color: rgba(240, 210, 122, 0.55);
 }
 
 /* =====================================================

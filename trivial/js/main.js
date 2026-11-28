@@ -1,5 +1,5 @@
 // El Trivial del Botxo — aplicación independiente del arcade Botxitrono.
-// 52 barrios, 5 aciertos por barrio, 10 fallos. 10 segundos por pregunta.
+// 52 barrios, 5 aciertos por barrio, 10 fallos. 15 segundos por pregunta.
 import { createAudio } from './audio.js';
 import { BARRIOS_TRIVIA } from './trivia-barrios.js';
 import { BILBAO_GENERAL, BILBAO_HISTORIA } from './trivia-data.js';
@@ -19,7 +19,7 @@ import {
 
 const $ = (id) => document.getElementById(id);
 const audio = createAudio(false);
-const TRIVIA_DURATION_MS = 10000; // 10 segundos por pregunta
+const TRIVIA_DURATION_MS = 15000; // 15 segundos por pregunta
 
 // Polyfill roundRect para Safari < 15.4
 if (!CanvasRenderingContext2D.prototype.roundRect) {
@@ -445,6 +445,7 @@ function startCandleAnimation(durationMs) {
 
 // ---- Síntesis de voz ----
 let ttsUtterance = null;
+let ttsEnabled = true; // toggle: leer o no la pregunta en voz alta
 
 function speakQuestion(text) {
   if (!window.speechSynthesis) return;
@@ -556,6 +557,7 @@ function startTrivialGame() {
   renderTrivialBoard();
   setBoardMessage(`¡Suerte, <strong>${escapeHtml(triviaPlayerName)}</strong>! Pulsa <strong>Lanzar dados</strong> para empezar el recorrido.`);
   audio.ui();
+  audio.startMusic();
 }
 
 function showTriviaNameEntry() {
@@ -636,6 +638,7 @@ function showTrivialEnd(victory) {
   stopTriviaTimer();
   clearTimeout(trivialReturnTimer);
   triviaAnswerLocked = false;
+  audio.stopMusic();
   setUiState('trivialend');
 
   const pintxos = trivialGame.pintxos.length;
@@ -661,6 +664,7 @@ function leaveTrivial() {
   stopTriviaTimer();
   clearTimeout(trivialReturnTimer);
   triviaAnswerLocked = false;
+  audio.stopMusic();
   startTrivia();
 }
 
@@ -787,7 +791,7 @@ function renderTriviaQuestion() {
     });
   });
 
-  if (window.speechSynthesis) {
+  if (ttsEnabled && window.speechSynthesis) {
     const voices = window.speechSynthesis.getVoices();
     if (voices.length === 0) {
       window.speechSynthesis.onvoiceschanged = () => {
@@ -926,6 +930,29 @@ if (btnTrivialEndMenu) {
     e.preventDefault();
     audio.ui();
     leaveTrivial();
+  });
+}
+
+// Toggle TTS (leer pregunta en voz alta)
+const btnTriviaTts = $('btn-trivia-tts');
+if (btnTriviaTts) {
+  btnTriviaTts.addEventListener('click', () => {
+    ttsEnabled = !ttsEnabled;
+    btnTriviaTts.textContent = ttsEnabled ? '🔊' : '🔇';
+    btnTriviaTts.title = ttsEnabled ? 'Leer pregunta en voz alta' : 'No leer la pregunta';
+    if (!ttsEnabled) stopSpeech();
+    audio.ui();
+  });
+}
+
+// Toggle música de fondo
+const btnTriviaSound = $('btn-trivia-sound');
+if (btnTriviaSound) {
+  btnTriviaSound.addEventListener('click', () => {
+    const muted = !audio.isMuted();
+    audio.setMuted(muted);
+    btnTriviaSound.textContent = muted ? '🔈' : '🎵';
+    btnTriviaSound.title = muted ? 'Activar música' : 'Silenciar música';
   });
 }
 

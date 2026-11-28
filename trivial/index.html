@@ -27,11 +27,13 @@
                 <!-- Panel de juego -->
                 <div id="trivia-game-panel" class="hidden">
                     <div class="trivia-meta-bar">
-                        <div class="trivia-progress">Pregunta <span id="trivia-current-num">1</span> de <span id="trivia-total-num">3</span></div>
+                        <div class="trivia-progress" style="display:none" aria-hidden="true">Pregunta <span id="trivia-current-num">1</span> de <span id="trivia-total-num">3</span></div>
                         <div class="trivia-stats-badge"><strong id="trivia-barrio-name">Barrio</strong> · <span id="trivia-barrio-correct">0</span>/5</div>
                         <div class="trivia-stats-badge">Aciertos: <strong id="trivia-score">0</strong></div>
                         <div class="trivia-stats-badge">Pintxos <strong id="trivia-pintxos">0</strong> · Fallos <strong id="trivia-fallos">0</strong></div>
-                        <div class="trivia-countdown"><strong id="trivia-timer-count">10</strong>s</div>
+                        <div class="trivia-countdown"><strong id="trivia-timer-count">15</strong>s</div>
+                        <button id="btn-trivia-tts" class="btn-icon-trivial" type="button" title="Leer pregunta en voz alta">🔊</button>
+                        <button id="btn-trivia-sound" class="btn-icon-trivial" type="button" title="Silenciar música">🎵</button>
                     </div>
                     <!-- Vela animada con Canvas y Cuenta Atrás Digital -->
                     <div class="trivia-candle-wrap">
@@ -39,7 +41,7 @@
                                 aria-label="Vela temporizadora"></canvas>
                         <div class="trivia-digital-countdown" aria-label="Cuenta atrás digital">
                             <span class="digital-icon">⏱️</span>
-                            <span id="trivia-timer-digital" class="digital-display">10</span>
+                            <span id="trivia-timer-digital" class="digital-display">15</span>
                             <span class="digital-unit">s</span>
                         </div>
                     </div>

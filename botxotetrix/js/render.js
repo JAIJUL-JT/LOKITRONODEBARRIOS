@@ -228,59 +228,273 @@ export function createRenderer(canvas) {
   }
 
   function drawCell(cx, cy, color, cell, opts = {}) {
-    const px = cx;
-    const py = cy;
-    ctx.save();
-    ctx.fillStyle = color;
-    ctx.fillRect(px + 1, py + 1, cell - 2, cell - 2);
-    // Sillería medieval: bisel + mortero
-    ctx.strokeStyle = 'rgba(0,0,0,0.45)';
-    ctx.lineWidth = 2;
-    ctx.strokeRect(px + 2, py + 2, cell - 4, cell - 4);
-    ctx.strokeStyle = 'rgba(255,255,255,0.22)';
-    ctx.lineWidth = 1;
-    ctx.beginPath();
-    ctx.moveTo(px + 3, py + 3);
-    ctx.lineTo(px + cell - 3, py + 3);
-    ctx.moveTo(px + 3, py + 3);
-    ctx.lineTo(px + 3, py + cell - 3);
-    ctx.stroke();
-    if (opts.ghost) {
-      ctx.strokeStyle = 'rgba(254, 240, 138, 0.55)';
-      ctx.setLineDash([4, 3]);
-      ctx.strokeRect(px + 2, py + 2, cell - 4, cell - 4);
+    const targetCtx = opts.ctx || ctx;
+    const px = Math.round(cx);
+    const py = Math.round(cy);
+    const type = opts.type || 'T';
+
+    targetCtx.save();
+
+    // 1. Fondo base de la pieza
+    targetCtx.fillStyle = color;
+    targetCtx.fillRect(px, py, cell, cell);
+
+    // 2. Bisel 3D estilo Atari Tetris 1988 (luz superior/izquierda, sombra inferior/derecha)
+    const b = Math.max(2, Math.floor(cell * 0.12));
+
+    // Luz superior e izquierda
+    targetCtx.fillStyle = 'rgba(255, 255, 255, 0.36)';
+    targetCtx.beginPath();
+    targetCtx.moveTo(px, py);
+    targetCtx.lineTo(px + cell, py);
+    targetCtx.lineTo(px + cell - b, py + b);
+    targetCtx.lineTo(px + b, py + b);
+    targetCtx.lineTo(px + b, py + cell - b);
+    targetCtx.lineTo(px, py + cell);
+    targetCtx.closePath();
+    targetCtx.fill();
+
+    // Sombra inferior y derecha
+    targetCtx.fillStyle = 'rgba(0, 0, 0, 0.48)';
+    targetCtx.beginPath();
+    targetCtx.moveTo(px + cell, py);
+    targetCtx.lineTo(px + cell, py + cell);
+    targetCtx.lineTo(px, py + cell);
+    targetCtx.lineTo(px + b, py + cell - b);
+    targetCtx.lineTo(px + cell - b, py + cell - b);
+    targetCtx.lineTo(px + cell - b, py + b);
+    targetCtx.closePath();
+    targetCtx.fill();
+
+    // Área interior texturizada
+    const ix = px + b;
+    const iy = py + b;
+    const iw = cell - b * 2;
+    const ih = cell - b * 2;
+
+    // 3. Texturas diferenciadas por material (estilo Atari arcade 1988)
+    switch (type) {
+      case 'T': {
+        // LADRILLOS (Casco Viejo): mortero en hiladas alternas
+        const midY = iy + Math.floor(ih / 2);
+        targetCtx.fillStyle = 'rgba(15, 8, 8, 0.7)';
+        targetCtx.fillRect(ix, midY - 1, iw, 2); // Junta horizontal
+
+        const midX1 = ix + Math.floor(iw / 2);
+        targetCtx.fillRect(midX1 - 1, iy, 2, midY - iy); // Junta vertical sup
+
+        const midX2 = ix + Math.floor(iw * 0.25);
+        const midX3 = ix + Math.floor(iw * 0.75);
+        targetCtx.fillRect(midX2 - 1, midY, 2, iy + ih - midY); // Juntas verticales inf
+        targetCtx.fillRect(midX3 - 1, midY, 2, iy + ih - midY);
+
+        // Brillo superior de cada ladrillo
+        targetCtx.fillStyle = 'rgba(255, 255, 255, 0.2)';
+        targetCtx.fillRect(ix + 1, iy + 1, midX1 - ix - 2, 1);
+        targetCtx.fillRect(midX1 + 1, iy + 1, ix + iw - midX1 - 2, 1);
+        targetCtx.fillRect(ix + 1, midY + 1, midX2 - ix - 2, 1);
+        targetCtx.fillRect(midX2 + 1, midY + 1, midX3 - midX2 - 2, 1);
+        targetCtx.fillRect(midX3 + 1, midY + 1, ix + iw - midX3 - 2, 1);
+        break;
+      }
+
+      case 'O': {
+        // MADERA (Indautxu): tablones horizontales con veta y clavos
+        const pCount = 3;
+        const pH = ih / pCount;
+        for (let i = 0; i < pCount; i++) {
+          const py0 = iy + Math.floor(i * pH);
+          if (i > 0) {
+            targetCtx.fillStyle = 'rgba(40, 20, 5, 0.75)';
+            targetCtx.fillRect(ix, py0 - 1, iw, 2);
+          }
+          // Veta y reflejo de roble
+          targetCtx.fillStyle = 'rgba(255, 255, 255, 0.16)';
+          targetCtx.fillRect(ix + 2, py0 + 1, iw - 4, 1);
+          targetCtx.fillStyle = 'rgba(50, 25, 5, 0.3)';
+          targetCtx.fillRect(ix + 3, py0 + Math.max(2, Math.floor(pH * 0.55)), iw - 6, 1);
+        }
+        // Clavos oscuros en extremos
+        targetCtx.fillStyle = 'rgba(25, 12, 3, 0.85)';
+        targetCtx.fillRect(ix + 2, iy + 2, 2, 2);
+        targetCtx.fillRect(ix + iw - 4, iy + 2, 2, 2);
+        targetCtx.fillRect(ix + 2, iy + ih - 4, 2, 2);
+        targetCtx.fillRect(ix + iw - 4, iy + ih - 4, 2, 2);
+        break;
+      }
+
+      case 'I': {
+        // HIERRO / METAL REMACHADO (Uribarri): placa de acero industrial
+        targetCtx.fillStyle = 'rgba(255, 255, 255, 0.14)';
+        targetCtx.fillRect(ix + 2, iy + 2, iw - 4, ih - 4);
+
+        // Recuadro interior troquelado
+        targetCtx.strokeStyle = 'rgba(0, 0, 0, 0.4)';
+        targetCtx.lineWidth = 1;
+        targetCtx.strokeRect(ix + 3, iy + 3, iw - 6, ih - 6);
+
+        // Remaches de acero en 4 esquinas
+        const rSize = Math.max(2, Math.floor(cell * 0.12));
+        const rOff = Math.max(2, Math.floor(cell * 0.08));
+        const rivets = [
+          [ix + rOff, iy + rOff],
+          [ix + iw - rOff - rSize, iy + rOff],
+          [ix + rOff, iy + ih - rOff - rSize],
+          [ix + iw - rOff - rSize, iy + ih - rOff - rSize],
+        ];
+        for (const [rx, ry] of rivets) {
+          targetCtx.fillStyle = 'rgba(0, 0, 0, 0.7)';
+          targetCtx.fillRect(rx + 1, ry + 1, rSize, rSize);
+          targetCtx.fillStyle = 'rgba(255, 255, 255, 0.9)';
+          targetCtx.fillRect(rx, ry, rSize, rSize);
+          targetCtx.fillStyle = '#2c3e50';
+          targetCtx.fillRect(rx + 1, ry + 1, rSize - 1, rSize - 1);
+        }
+        break;
+      }
+
+      case 'Z': {
+        // CANTERÍA / PIEDRA DE SILLERÍA (Santutxu): bloques tallados
+        targetCtx.fillStyle = 'rgba(25, 10, 10, 0.6)';
+        const sy = iy + Math.floor(ih * 0.52);
+        targetCtx.fillRect(ix, sy, iw, 2); // Junta horizontal de sillería
+        const sx1 = ix + Math.floor(iw * 0.4);
+        targetCtx.fillRect(sx1, iy, 2, sy - iy);
+        const sx2 = ix + Math.floor(iw * 0.7);
+        targetCtx.fillRect(sx2, sy, 2, iy + ih - sy);
+
+        // Chispas/piqueteado de cantero
+        targetCtx.fillStyle = 'rgba(255, 255, 255, 0.22)';
+        targetCtx.fillRect(ix + 2, iy + 2, 2, 2);
+        targetCtx.fillRect(sx1 + 4, iy + 3, 2, 2);
+        targetCtx.fillRect(ix + 3, sy + 3, 2, 2);
+        targetCtx.fillRect(sx2 + 3, sy + 3, 2, 2);
+        break;
+      }
+
+      case 'S': {
+        // MALLA / ENREJADO DE FORJA (Deusto): rombos y forja naval
+        targetCtx.strokeStyle = 'rgba(0, 0, 0, 0.55)';
+        targetCtx.lineWidth = Math.max(1, Math.floor(cell * 0.08));
+        targetCtx.beginPath();
+        // Cruce diagonal
+        targetCtx.moveTo(ix, iy);
+        targetCtx.lineTo(ix + iw, iy + ih);
+        targetCtx.moveTo(ix + iw, iy);
+        targetCtx.lineTo(ix, iy + ih);
+        // Rombo interior
+        targetCtx.moveTo(ix + iw / 2, iy);
+        targetCtx.lineTo(ix + iw, iy + ih / 2);
+        targetCtx.lineTo(ix + iw / 2, iy + ih);
+        targetCtx.lineTo(ix, iy + ih / 2);
+        targetCtx.closePath();
+        targetCtx.stroke();
+
+        // Remache central dorado
+        targetCtx.fillStyle = '#fef08a';
+        targetCtx.fillRect(ix + Math.floor(iw / 2) - 1, iy + Math.floor(ih / 2) - 1, 3, 3);
+        break;
+      }
+
+      case 'J': {
+        // GRANITO NOBLE / PIRÁMIDE FACETADA (Abando): relieve arcade
+        const cx0 = ix + iw / 2;
+        const cy0 = iy + ih / 2;
+        targetCtx.fillStyle = 'rgba(255, 255, 255, 0.22)';
+        targetCtx.beginPath();
+        targetCtx.moveTo(ix, iy);
+        targetCtx.lineTo(ix + iw, iy);
+        targetCtx.lineTo(cx0, cy0);
+        targetCtx.closePath();
+        targetCtx.fill();
+
+        targetCtx.fillStyle = 'rgba(255, 255, 255, 0.1)';
+        targetCtx.beginPath();
+        targetCtx.moveTo(ix, iy);
+        targetCtx.lineTo(cx0, cy0);
+        targetCtx.lineTo(ix, iy + ih);
+        targetCtx.closePath();
+        targetCtx.fill();
+
+        targetCtx.fillStyle = 'rgba(0, 0, 0, 0.22)';
+        targetCtx.beginPath();
+        targetCtx.moveTo(ix + iw, iy);
+        targetCtx.lineTo(ix + iw, iy + ih);
+        targetCtx.lineTo(cx0, cy0);
+        targetCtx.closePath();
+        targetCtx.fill();
+
+        targetCtx.fillStyle = 'rgba(0, 0, 0, 0.38)';
+        targetCtx.beginPath();
+        targetCtx.moveTo(ix, iy + ih);
+        targetCtx.lineTo(ix + iw, iy + ih);
+        targetCtx.lineTo(cx0, cy0);
+        targetCtx.closePath();
+        targetCtx.fill();
+
+        targetCtx.fillStyle = '#fef08a';
+        targetCtx.fillRect(Math.floor(cx0) - 1, Math.floor(cy0) - 1, 3, 3);
+        break;
+      }
+
+      case 'L': {
+        // TEJAS / CERÁMICA (San Mamés): tejas curvas escalonadas
+        const tRows = 2;
+        const tH = ih / tRows;
+        for (let r = 0; r < tRows; r++) {
+          const ry = iy + Math.floor(r * tH);
+          targetCtx.fillStyle = 'rgba(0, 0, 0, 0.5)';
+          targetCtx.fillRect(ix, ry + Math.floor(tH) - 2, iw, 2);
+
+          targetCtx.fillStyle = 'rgba(255, 255, 255, 0.25)';
+          targetCtx.beginPath();
+          targetCtx.arc(ix + iw / 2, ry + tH * 0.3, iw * 0.35, Math.PI, 0, false);
+          targetCtx.stroke();
+          targetCtx.fillRect(ix + 2, ry + 1, iw - 4, 1);
+        }
+        break;
+      }
+
+      default: {
+        targetCtx.strokeStyle = 'rgba(255, 255, 255, 0.2)';
+        targetCtx.lineWidth = 1;
+        targetCtx.strokeRect(ix + 1, iy + 1, iw - 2, ih - 2);
+        break;
+      }
     }
+
+    // 4. Borde fino exterior de separación entre celdas (estilo Atari arcade)
+    targetCtx.strokeStyle = 'rgba(0, 0, 0, 0.65)';
+    targetCtx.lineWidth = 1;
+    targetCtx.strokeRect(px, py, cell, cell);
+
+    // Si es la pieza activa cayendo, resaltar con borde nítido
     if (opts.active) {
-      ctx.strokeStyle = '#fef08a';
-      ctx.lineWidth = 2;
-      ctx.strokeRect(px + 1, py + 1, cell - 2, cell - 2);
+      targetCtx.strokeStyle = '#fef08a';
+      targetCtx.lineWidth = 1.5;
+      targetCtx.strokeRect(px + 0.5, py + 0.5, cell - 1, cell - 1);
     }
-    ctx.restore();
+
+    targetCtx.restore();
   }
 
   function drawPlayfield(state) {
     const { x, y, cell } = boardPx;
-    // Celdas fijas
+    // Celdas fijas (con textura según la Casa Feudal del bloque)
     for (let r = 0; r < BOARD_HEIGHT; r++) {
       for (let c = 0; c < BOARD_WIDTH; c++) {
         const v = state.board[r][c];
-        if (v) drawCell(x + c * cell, y + r * cell, v.color, cell);
+        if (v) drawCell(x + c * cell, y + r * cell, v.color, cell, { type: v.type });
       }
     }
     if (!state.piece || state.status === 'over') return;
 
-    // Fantasma
-    const gy = ghostY(state);
-    const ghostCells = getCells(state.piece.type, state.piece.rotation, state.piece.x, gy);
-    const gColor = (CASAS[state.piece.type] || {}).color || '#888';
-    for (const [cx, cy] of ghostCells) {
-      if (cy >= 0) drawCell(x + cx * cell, y + cy * cell, gColor, cell, { ghost: true });
-    }
-
-    // Pieza activa
-    const cells = getCells(state.piece.type, state.piece.rotation, state.piece.x, state.piece.y);
+    // Pieza activa: estilo Atari 1988 (sin sombra / sin pieza fantasma)
+    const pType = state.piece.type;
+    const pColor = (CASAS[pType] || {}).color || '#888';
+    const cells = getCells(pType, state.piece.rotation, state.piece.x, state.piece.y);
     for (const [cx, cy] of cells) {
-      if (cy >= 0) drawCell(x + cx * cell, y + cy * cell, gColor, cell, { active: true });
+      if (cy >= 0) drawCell(x + cx * cell, y + cy * cell, pColor, cell, { active: true, type: pType });
     }
   }
 
@@ -307,12 +521,7 @@ export function createRenderer(canvas) {
     for (const [cx, cy] of cells) {
       const px = ox + cx * size;
       const py = oy + cy * size;
-      c.fillStyle = color;
-      c.fillRect(px + 1, py + 1, size - 2, size - 2);
-      c.strokeStyle = 'rgba(0,0,0,0.5)';
-      c.strokeRect(px + 2, py + 2, size - 4, size - 4);
-      c.strokeStyle = 'rgba(255,255,255,0.2)';
-      c.strokeRect(px + 3, py + 3, size - 6, size - 6);
+      drawCell(px, py, color, size, { type, ctx: c });
     }
   }
 

@@ -322,10 +322,11 @@ export function clearLines(board) {
 
 /**
  * Intervalo de gravedad (ms) para un nivel.
- * Rápido pero jugable: 800ms → 100ms mínimo.
+ * Progresión arcade (Atari 1988): velocidad creciente notable nivel a nivel.
+ * 800ms en nivel 1 → 100ms mínimo en niveles altos.
  */
 export function gravityMs(level) {
   const n = Math.max(1, Math.floor(level || 1));
-  return Math.max(100, 800 - (n - 1) * 70);
+  return Math.max(100, Math.round(800 * Math.pow(0.85, n - 1)));
 }
 

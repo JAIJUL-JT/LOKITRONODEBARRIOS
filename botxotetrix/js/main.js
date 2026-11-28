@@ -211,7 +211,10 @@ function onKeyDown(e) {
   if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
 
   const key = e.key;
-  if (['ArrowLeft', 'ArrowRight', 'ArrowDown', 'ArrowUp', ' '].includes(key)) {
+  const isCtrlLeft = e.code === 'ControlLeft' || (key === 'Control' && e.location === 1);
+  const isSpace = key === ' ' || e.code === 'Space';
+
+  if (['ArrowLeft', 'ArrowRight', 'ArrowDown', 'ArrowUp', ' '].includes(key) || isCtrlLeft || isSpace) {
     e.preventDefault();
   }
 
@@ -243,6 +246,25 @@ function onKeyDown(e) {
   }
   if (state.status !== 'playing') return;
 
+  // Rotar: Tecla Ctrl Izquierdo (ctrlizqd) o Flecha Arriba o X
+  if (isCtrlLeft || key === 'ArrowUp' || key === 'x' || key === 'X') {
+    if (rotatePiece(state, 1)) audio.rotate();
+    return;
+  }
+
+  // Rotar inverso: Z
+  if (key === 'z' || key === 'Z') {
+    if (rotatePiece(state, -1)) audio.rotate();
+    return;
+  }
+
+  // Drop (caída dura): Barra espaciadora
+  if (isSpace) {
+    hardDrop(state);
+    audio.hardDrop();
+    return;
+  }
+
   switch (key) {
     case 'ArrowLeft':
       if (movePiece(state, -1, 0)) audio.move();
@@ -252,19 +274,6 @@ function onKeyDown(e) {
       break;
     case 'ArrowDown':
       if (softDrop(state)) audio.softDrop();
-      break;
-    case 'ArrowUp':
-    case 'x':
-    case 'X':
-      if (rotatePiece(state, 1)) audio.rotate();
-      break;
-    case 'z':
-    case 'Z':
-      if (rotatePiece(state, -1)) audio.rotate();
-      break;
-    case ' ':
-      hardDrop(state);
-      audio.hardDrop();
       break;
     case 'Escape':
     case 'p':

@@ -1,6 +1,6 @@
 // Service worker de BotxoTetrix: app shell offline.
 // Sube la versión de CACHE cada vez que cambien los archivos del shell.
-const CACHE = 'botxotetrix-v1';
+const CACHE = 'botxotetrix-v2';
 const SHELL = [
   './',
   './index.html',

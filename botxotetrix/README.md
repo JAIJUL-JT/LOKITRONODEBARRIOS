@@ -7,9 +7,9 @@
 | Control | Acción |
 |---|---|
 | `←` `→` | Mover pieza |
-| `↑` / `X` / `Z` | Rotar (con wall-kick) |
-| `↓` | Bajar rápido |
-| `Espacio` | Caída dura |
+| `Ctrl Izquierdo` / `↑` / `X` / `Z` | Rotar (con wall-kick) |
+| `↓` | Bajar suave |
+| `Espacio` | Caída (drop) |
 | `Esc` / `P` | Pausa |
 
 En móvil: botones táctiles inferiores.

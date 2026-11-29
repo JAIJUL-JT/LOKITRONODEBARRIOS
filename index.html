@@ -241,6 +241,7 @@
                 <option value="pestana-blog" data-tab="tab-blog" style="display:none;">📜 PapiroBLOG del Norte</option>
                 <option value="tab-calendario" data-tab="tab-calendario">📅 Calendario</option>
                 <option value="pestana-votacion-barrio" data-tab="tab-votacion-barrio">🗳️ Votar</option>
+                <option value="pestana-pasaporte" id="option-menu-pasaporte" data-tab="tab-pasaporte">📜 Pasaporte</option>
                 <option value="pestana-clasificacion" data-tab="tab-clasificacion">🏆 Clasificación</option>
                 <option value="pestana-extras" id="option-menu-extras" data-tab="tab-extras">✨ Extras</option>
                 <option value="pestana-creditos" id="option-menu-creditos" data-tab="tab-creditos" style="display:none;">📜 Ver créditos</option>
@@ -747,18 +748,16 @@
                                     <div style="color: #cbd5e1; font-size: 0.9rem; line-height: 1.6; margin: 10px 0 0;">
                                         Ganas <strong>1 sello</strong> cada vez que votas en un evento barrial oficial. A medida que coleccionas sellos, desbloqueas secciones bloqueadas:<br>
                                         • <strong>1 Sello:</strong> Clasificación Real y El Consejo.<br>
-                                        • <strong>2 Sellos:</strong> PapiroBLOG del Norte.<br>
-                                        • <strong>3 Sellos:</strong> Sala Multi-Media.<br>
-                                        • <strong>4 Sellos:</strong> Mini-Juegos Feudales.<br>
-                                        • <strong>5 Sellos:</strong> Gran Gala Final y Pase VIP Dorado.
+                                        • <strong>2 Sellos:</strong> Mini-Juegos Feudales, PapiroBLOG del Norte y Sala Multi-Media.<br>
+                                        • <strong>5 Sellos:</strong> Gran Gala Final y Pase VIP Dorado Oficial (con acceso preferente de honor).
                                     </div>
                                 </details>
                                 <details class="faq-item" style="background: rgba(0,0,0,0.5); border: 1px solid var(--oro-real); border-radius: 8px; padding: 12px 14px;">
                                     <summary style="color: var(--oro-real); font-size: 1rem; font-weight: bold; cursor: pointer; user-select: none;">
-                                        🎫 ¿Cómo obtengo el Pase VIP Dorado?
+                                        🎫 ¿Cómo obtengo el Pase VIP Dorado Oficial?
                                     </summary>
                                     <p style="color: #cbd5e1; font-size: 0.9rem; line-height: 1.6; margin: 10px 0 0;">
-                                        Al emitir votos válidos en los eventos de los diferentes barrios, conquistarás los sellos feudales en tu Pasaporte Real. Al completar 5 sellos, desbloquearás automáticamente el <strong>Pase VIP Dorado</strong> para la Gran Gala Final.
+                                        Al emitir votos válidos en los eventos de los diferentes barrios, conquistarás los sellos feudales en tu Pasaporte Real. Al completar 5 sellos, desbloquearás automáticamente el <strong>Pase VIP Dorado Oficial</strong>, que te confiere acceso preferente a la Gran Gala Final y te permite imprimir tu credencial medieval.
                                     </p>
                                 </details>
                                 <details class="faq-item" style="background: rgba(0,0,0,0.5); border: 1px solid var(--oro-real); border-radius: 8px; padding: 12px 14px;">
@@ -1770,24 +1769,15 @@
                         <div id="estad-votos-detalle"></div>
                     </section>
 
-                    <!-- PASAPORTE DEL MAESTRE -->
-                    <section id="panel-pasaporte-maestre" class="panel-card" style="margin-top:30px;">
-                        <h3 style="color:var(--oro-brillante);">📜 Pasaporte del Maestre — Sellos de Votación</h3>
+                    <!-- ACCESO DIRECTO A PASAPORTE DEL MAESTRE -->
+                    <section class="panel-card" style="margin-top:30px; text-align: center;">
+                        <h3 style="color:var(--oro-brillante);">📜 Pasaporte del Maestre</h3>
                         <p style="color:#d6d3d1;margin-bottom:14px;">
-                            Cada voto emitido sella el pasaporte del maestre en el evento correspondiente.
-                            Al finalizar la competición, descarga tu documento PDF con todos los sellos,
-                            al estilo medieval del Camino de Santiago.
+                            El Pasaporte del Maestre y el Pase VIP Dorado Oficial disponen ahora de su propia sección exclusiva en la corte.
                         </p>
-
-                        <div id="pasaporte-resumen" style="margin-bottom:18px;"></div>
-
-                        <div id="pasaporte-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin-bottom:18px;"></div>
-
-                        <div style="display:flex;gap:10px;flex-wrap:wrap;">
-                            <button type="button" class="btn-cuervo" onclick="generarPasaportePDF()" style="background:#166534;">📄 Descargar Pasaporte PDF</button>
-                            <button type="button" class="btn-cuervo" onclick="renderPasaporteMaestre()" style="background:#44403c;">🔄 Refrescar Sellos</button>
-                        </div>
-                        <p id="pasaporte-mensaje" style="margin-top:10px;font-size:0.85rem;color:#a1a1aa;"></p>
+                        <button type="button" class="btn-cuervo" onclick="cambiarPestana('pestana-pasaporte')" style="background:#1e3a8a; padding: 10px 22px;">
+                            📜 Ir a la Sección Pasaporte Real
+                        </button>
                     </section>
 
                 </div>
@@ -2784,7 +2774,7 @@
                         </details>
 
                         <!-- Item Pasaporte y Desbloqueo de Secciones -->
-                        <details style="background: rgba(0,0,0,0.45); border: 1px solid rgba(212,175,55,0.4); border-radius: 10px; padding: 14px 18px; color: #f4f4f5;">
+                        <details style="background: rgba(0,0,0,0.45); border: 1px solid var(--oro-real); border-radius: 10px; padding: 14px 18px; color: #f4f4f5;">
                             <summary style="font-family: 'Cinzel', serif; color: var(--oro-real); font-size: 1.05rem; font-weight: bold; cursor: pointer; user-select: none;">
                                 📜 ¿Cómo se consiguen los sellos del Pasaporte y cómo se desbloquean las secciones bloqueadas?
                             </summary>
@@ -2799,10 +2789,8 @@
                                 </p>
                                 <ul style="margin: 0 0 12px 20px; padding: 0;">
                                     <li>🔒 <strong>1 Sello:</strong> Desbloquea la <strong>🏆 Clasificación Real</strong> y <strong>🏰 El Consejo de los Barrios</strong>.</li>
-                                    <li>🔒 <strong>2 Sellos:</strong> Desbloquea el <strong>📜 PapiroBLOG del Norte</strong> (crónicas, recetas y entrevistas).</li>
-                                    <li>🔒 <strong>3 Sellos:</strong> Desbloquea la <strong>🎬 Sala Multi-Media</strong> (Ecos del Diskotrono y Danza de Dragones).</li>
-                                    <li>🔒 <strong>4 Sellos:</strong> Desbloquea los <strong>🎮 Mini-Juegos</strong> (Botxitrono, Trivial del Botxo y BotxoTetrix).</li>
-                                    <li>🔒 <strong>5 Sellos:</strong> Desbloquea la <strong>🎉 Gran Gala Final</strong> y te otorga el prestigioso <strong>Pase VIP Dorado</strong> con acceso de honor.</li>
+                                    <li>🔒 <strong>2 Sellos:</strong> Desbloquea los <strong>🎮 Mini-Juegos Feudales</strong> (Botxitrono, Trivial del Botxo y BotxoTetrix), el <strong>📜 PapiroBLOG del Norte</strong> (crónicas, recetas y entrevistas) y la <strong>🎬 Sala Multi-Media</strong> (Ecos del Diskotrono y Danza de Dragones).</li>
+                                    <li>🔒 <strong>5 Sellos:</strong> Desbloquea la <strong>🎉 Gran Gala Final</strong> y te otorga el <strong>Pase VIP Dorado Oficial</strong> con acceso preferente de honor.</li>
                                 </ul>
                                 <p style="margin: 0; font-size: 0.88rem; color: #cbd5e1; font-style: italic;">
                                     Nota: Los roles de la Corte (Administradores, Lokitronistas y ayudantes) gozan de fuero real y disponen de acceso libre a todas las dependencias del Reino.
@@ -2835,6 +2823,107 @@
                     </div>
 
                     <div style="text-align: center; margin-top: 20px;">
+                        <button type="button" class="btn-cuervo" onclick="cambiarPestana('pestana-inicio')" style="background: #1e3a8a; padding: 10px 24px; font-size: 0.95rem;">
+                            🏠 Volver a Inicio
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PESTAÑA: Pasaporte del Maestre y Pase VIP Dorado Oficial -->
+            <section id="pestana-pasaporte" class="tab-content seccion-bg-gala tema-cronica" data-tab="tab-pasaporte" style="display: none;">
+                <div class="panel-card" style="max-width: 960px; margin: 0 auto; background: rgba(18, 14, 8, 0.96); border: 2px solid var(--oro-real); border-radius: 16px; padding: 28px 22px; box-shadow: 0 10px 40px rgba(0,0,0,0.85);">
+                    <div style="text-align: center; margin-bottom: 24px;">
+                        <span class="pill-user" style="background: var(--oro-gradiente); color: #000; font-weight: 900; padding: 6px 16px; border-radius: 20px; text-transform: uppercase; letter-spacing: 2px; font-size: 0.85rem;">
+                            📜 Códice Feudal de Peregrinaje
+                        </span>
+                        <h2 style="font-family: 'Cinzel', serif; color: var(--oro-brillante); font-size: 2.1rem; margin: 16px 0 8px;">
+                            Pasaporte del Maestre
+                        </h2>
+                        <p style="color: #d6d3d1; font-size: 0.95rem; max-width: 680px; margin: 0 auto;">
+                            Cada voto emitido sella tu Pasaporte Real en los eventos de los barrios de Bilbao. Conquista sellos para desbloquear las dependencias del Reino y alcanzar el Pase VIP Dorado Oficial.
+                        </p>
+                    </div>
+
+                    <!-- PASAPORTE DEL MAESTRE — SELLOS -->
+                    <section id="panel-pasaporte-maestre" class="panel-card" style="margin-top: 10px; background: rgba(10, 10, 16, 0.6); border: 1px solid var(--oro-real); border-radius: 12px; padding: 20px;">
+                        <h3 style="color: var(--oro-brillante); font-family: 'Cinzel', serif; margin-top: 0;">📜 Sellos de Peregrinaje de Votación</h3>
+                        <p style="color: #d6d3d1; margin-bottom: 14px; font-size: 0.9rem;">
+                            Cada voto emitido sella el pasaporte del maestre en el evento correspondiente.
+                            Al finalizar la competición, descarga tu documento PDF con todos los sellos, al estilo medieval del Camino de Santiago.
+                        </p>
+
+                        <div id="pasaporte-resumen" style="margin-bottom: 18px;"></div>
+                        <div id="pasaporte-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 16px; margin-bottom: 18px;"></div>
+
+                        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                            <button type="button" class="btn-cuervo" onclick="generarPasaportePDF()" style="background: #166534;">📄 Descargar Pasaporte PDF</button>
+                            <button type="button" class="btn-cuervo" onclick="renderPasaporteMaestre()" style="background: #44403c;">🔄 Refrescar Sellos</button>
+                        </div>
+                        <p id="pasaporte-mensaje" style="margin-top: 10px; font-size: 0.85rem; color: #a1a1aa;"></p>
+                    </section>
+
+                    <!-- PASE VIP DORADO OFICIAL -->
+                    <section id="panel-vip-pasaporte" class="panel-card" style="margin-top: 28px; background: rgba(10, 10, 16, 0.6); border: 1px solid var(--oro-real); border-radius: 12px; padding: 20px;">
+                        <div style="text-align: center; margin-bottom: 18px;">
+                            <span style="font-size: 2.2rem;">🎟️</span>
+                            <h3 style="color: var(--oro-brillante); font-family: 'Cinzel', serif; margin: 6px 0 6px; font-size: 1.5rem;">
+                                Pase VIP Dorado Oficial
+                            </h3>
+                            <p style="color: #cbd5e1; font-size: 0.9rem; max-width: 600px; margin: 0 auto;">
+                                Acreditación oficial y preferente para la Gran Gala Final del Lokitrono de Barrios. Se desbloquea al conquistar <strong>5 sellos</strong> en tu Pasaporte o por distinción de la Corte.
+                            </p>
+                        </div>
+
+                        <!-- ESTADO DE DESBLOQUEO / ACREDITACIÓN -->
+                        <div id="pasaporte-vip-bloqueado" style="display: none; background: rgba(30, 20, 10, 0.85); border: 1.5px dashed var(--oro-real); border-radius: 12px; padding: 22px; text-align: center; margin-bottom: 16px;">
+                            <div style="font-size: 2.5rem; margin-bottom: 8px;">🔒</div>
+                            <h4 style="color: var(--oro-brillante); font-family: 'Cinzel', serif; margin: 0 0 6px;">Pase VIP Dorado Bloqueado</h4>
+                            <p style="color: #d6d3d1; font-size: 0.9rem; margin: 0 0 12px;" id="pasaporte-vip-texto-progreso">
+                                Necesitas 5 sellos para obtener tu acreditación de honor.
+                            </p>
+                            <button type="button" class="btn-cuervo" onclick="cambiarPestana('pestana-votacion-barrio')" style="background: #1e3a8a; padding: 8px 18px; font-size: 0.88rem;">
+                                🗳️ Ir a Votar para conseguir Sellos
+                            </button>
+                        </div>
+
+                        <div id="pasaporte-vip-desbloqueado" style="display: none;">
+                            <div style="background: radial-gradient(circle at 50% 30%, #2a2010 0%, #120d06 100%); border: 3px double var(--oro-real); border-radius: 12px; padding: 24px; position: relative; box-shadow: inset 0 0 20px rgba(212,175,55,0.3), 0 8px 25px rgba(0,0,0,0.8); margin-bottom: 16px;">
+                                <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px dashed rgba(212,175,55,0.4); padding-bottom: 10px; margin-bottom: 14px;">
+                                    <div style="font-size: 1.8rem;">👑</div>
+                                    <div style="text-align: center;">
+                                        <div style="font-family: 'Uncial Antiqua', serif; font-size: 0.95rem; color: var(--oro-brillante); letter-spacing: 2px;">LOKITRONO DE BARRIOS</div>
+                                        <div style="font-family: 'Cinzel', serif; font-size: 0.72rem; color: #a1a1aa; letter-spacing: 1px;">CORTE IMPERIAL DE BILBAO</div>
+                                    </div>
+                                    <div style="font-size: 1.8rem;">🎟️</div>
+                                </div>
+                                <div style="text-align: center; margin-bottom: 14px;">
+                                    <div style="font-size: 0.8rem; text-transform: uppercase; color: #fde68a; letter-spacing: 2px; margin-bottom: 4px;">Pase VIP Dorado Oficial</div>
+                                    <h3 id="pasaporte-vip-titular" style="color: var(--oro-brillante); font-family: 'Cinzel', serif; margin: 0 0 6px; font-size: 1.45rem; text-transform: uppercase;">
+                                        Noble Maestre
+                                    </h3>
+                                    <div id="pasaporte-vip-rango" style="display: inline-block; background: rgba(180,83,9,0.35); border: 1px solid #b45309; color: #fde68a; padding: 2px 10px; border-radius: 12px; font-size: 0.78rem; font-weight: bold; margin-bottom: 6px;">
+                                        Acceso Preferente de Honor
+                                    </div>
+                                </div>
+                                <p id="pasaporte-vip-texto" style="color: #ffffff; font-size: 0.92rem; margin: 0 0 14px; line-height: 1.5; text-align: center;">
+                                    ¡Enhorabuena, noble Maestre! Habéis completado los 5 sellos del Pasaporte y contáis con <strong>Acceso Preferente de Honor y Pase VIP Dorado Oficial</strong> a la Gran Gala Final.
+                                </p>
+                                <div style="display: flex; justify-content: space-around; align-items: center; border-top: 1px dashed rgba(212,175,55,0.4); padding-top: 12px; font-size: 0.8rem; color: #d6d3d1;">
+                                    <div>🏛️ <strong id="pasaporte-vip-lugar">Teatro Arriaga</strong></div>
+                                    <div>📆 <strong id="pasaporte-vip-fecha">20 Oct 2026</strong></div>
+                                    <div style="color: var(--oro-brillante);">✨ <strong id="pasaporte-vip-sellos-badge">5/5 Sellos</strong></div>
+                                </div>
+                            </div>
+                            <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+                                <button type="button" onclick="imprimirPaseVipGala()" class="btn-cuervo" style="padding: 8px 18px; font-size: 0.9rem; background: #b45309; border: 1px solid var(--oro-brillante); color: #fff; border-radius: 20px; font-weight: bold; cursor: pointer;">
+                                    🖨️ Imprimir Pase VIP Dorado
+                                </button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <div style="text-align: center; margin-top: 24px;">
                         <button type="button" class="btn-cuervo" onclick="cambiarPestana('pestana-inicio')" style="background: #1e3a8a; padding: 10px 24px; font-size: 0.95rem;">
                             🏠 Volver a Inicio
                         </button>

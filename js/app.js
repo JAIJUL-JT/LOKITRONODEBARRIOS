@@ -127,10 +127,8 @@ function obtenerTotalSellosUsuario(userId) {
 
 // Comprueba si el usuario tiene acceso a una sección según las Reglas del Pasaporte (Punto 3):
 // - 1 sello: Clasificación y El Consejo
-// - 2 sellos: PapiroBLOG del Norte
-// - 3 sellos: Multi-Media
-// - 4 sellos: Mini-Juegos
-// - 5 sellos: Gala Final (Pase VIP Dorado)
+// - 2 sellos: PapiroBLOG del Norte, Multi-Media y Mini-Juegos
+// - 5 sellos: Gala Final (Pase VIP Dorado Oficial)
 // Administradores, Tronistas y Ayudantes gozan de acceso libre total sin sellos.
 function puedeAccederPorPasaporte(seccion, usuario) {
     if (tienePrivilegioAccesoLibre(usuario)) return { permitido: true, sellosRequeridos: 0, sellosActuales: 5 };
@@ -150,11 +148,11 @@ function puedeAccederPorPasaporte(seccion, usuario) {
         sellosRequeridos = 2;
         nombreSeccion = 'el PapiroBLOG del Norte';
     } else if (seccion === 'multimedia') {
-        sellosRequeridos = 3;
+        sellosRequeridos = 2;
         nombreSeccion = 'la Sala Multi-Media';
     } else if (seccion === 'juegos' || seccion === 'pestana-botxitrono' || seccion === 'pestana-trivial' || seccion === 'tab-botxitrono' || seccion === 'tab-trivial'
                || seccion === 'pestana-botxotetrix' || seccion === 'tab-botxotetrix') {
-        sellosRequeridos = 4;
+        sellosRequeridos = 2;
         nombreSeccion = 'los Mini-Juegos Feudales';
     } else if (seccion === 'pestana-evento-final' || seccion === 'tab-evento-final') {
         sellosRequeridos = 5;
@@ -497,6 +495,9 @@ function cambiarPestana(valor, subpestana) {
     // Renderiza las estadísticas y el pasaporte del maestre al abrir la pestaña.
     if (valor === 'pestana-estadisticas' || valor === 'tab-estadisticas') {
         if (typeof renderEstadisticasCodice === 'function') renderEstadisticasCodice();
+        if (typeof renderPasaporteMaestre === 'function') renderPasaporteMaestre();
+    }
+    if (valor === 'pestana-pasaporte' || valor === 'tab-pasaporte') {
         if (typeof renderPasaporteMaestre === 'function') renderPasaporteMaestre();
     }
     // Renderiza el Blog (lectura para maestres y editor para administración).
@@ -3990,7 +3991,7 @@ function renderGalaFinal() {
     if (inputFecha && !inputFecha.value) inputFecha.value = config.fecha || '2026-10-20T20:30';
     if (inputPremio) inputPremio.value = config.premio || '';
 
-    // Acreditación Pase VIP Dorado en la Gala Final: exclusivo para el rol MASTER
+    // Acreditación Pase VIP Dorado en la Gala Final (5 sellos en el pasaporte o rol con fuero/Master)
     const acreditacionVip = document.getElementById('acreditacion-vip-gala');
     const textoVip = document.getElementById('acreditacion-vip-texto');
     const titularVip = document.getElementById('vip-tarjeta-titular');
@@ -3999,8 +4000,9 @@ function renderGalaFinal() {
     const fechaVip = document.getElementById('vip-tarjeta-fecha');
 
     if (acreditacionVip) {
-        const esMaster = Boolean(currentUser && esRolMaster(currentUser.role));
-        const mereceVip = esMaster;
+        const tienePrivilegio = tienePrivilegioAccesoLibre(currentUser);
+        const totalSellos = currentUser ? obtenerTotalSellosUsuario(currentUser.phone || currentUser.id || '') : 0;
+        const mereceVip = tienePrivilegio || totalSellos >= 5;
         acreditacionVip.style.display = mereceVip ? 'block' : 'none';
         if (mereceVip) {
             const nombreTitular = currentUser ? getTituloCompleto(currentUser) : 'Noble Maestre';
@@ -4011,8 +4013,13 @@ function renderGalaFinal() {
                 fechaVip.textContent = !isNaN(dateObj) ? dateObj.toLocaleDateString('es-ES', { day: 'numeric', month: 'short', year: 'numeric' }) : '20 Oct 2026';
             }
             if (textoVip) {
-                if (rangoVip) rangoVip.textContent = `Acreditación de Honor · Rol: ${currentUser.role || 'MASTER'}`;
-                textoVip.innerHTML = `Como miembro distinguido de la <strong>Corte Imperial</strong> (${currentUser.name || 'Noble Maestre'}), gozáis de <strong>Acreditación de Honor y Pase VIP Dorado</strong> para la Gran Gala Final.`;
+                if (tienePrivilegio) {
+                    if (rangoVip) rangoVip.textContent = `Acreditación de Honor · Rol: ${currentUser.role || 'CORTE'}`;
+                    textoVip.innerHTML = `Como miembro distinguido de la <strong>Corte Imperial</strong> (${currentUser.name || 'Noble Maestre'}), gozáis de <strong>Acreditación de Honor y Pase VIP Dorado Oficial</strong> para la Gran Gala Final.`;
+                } else {
+                    if (rangoVip) rangoVip.textContent = 'Acceso Preferente de Honor · 5 Sellos Oficiales';
+                    textoVip.innerHTML = `¡Enhorabuena, noble Maestre! Habéis completado los 5 sellos del Pasaporte y contáis con <strong>Acceso Preferente de Honor y Pase VIP Dorado Oficial</strong> a la Gran Gala Final.`;
+                }
             }
         }
     }
@@ -4020,8 +4027,10 @@ function renderGalaFinal() {
 
 function imprimirPaseVipGala() {
     const usuario = getCurrentUser();
-    if (!usuario || !esRolMaster(usuario.role)) {
-        alert('Acceso restringido: El Pase VIP Dorado es exclusivo para el rol Master.');
+    const tienePrivilegio = tienePrivilegioAccesoLibre(usuario);
+    const totalSellos = usuario ? obtenerTotalSellosUsuario(usuario.phone || usuario.id || '') : 0;
+    if (!usuario || (!tienePrivilegio && totalSellos < 5)) {
+        alert('Acceso restringido: Para obtener e imprimir el Pase VIP Dorado Oficial necesitas 5 sellos en tu Pasaporte Real.');
         return;
     }
     const config = typeof getGalaFinalConfig === 'function' ? getGalaFinalConfig() : GALA_FINAL_DEFAULT;
@@ -8054,8 +8063,8 @@ const LOKIBOT_FAQ = [
     {
         id: 'pasaporte-sellos',
         categoria: 'Pasaporte',
-        claves: ['sellos', 'pasaporte', 'como consigo sellos', 'conseguir sellos', 'desbloquear secciones', 'secciones bloqueadas', 'seccion bloqueada', 'desbloquear', 'como desbloqueo', 'pase vip', 'ley del pasaporte'],
-        respuesta: 'Los sellos se consiguen votando en eventos barriales oficiales: cada voto válido en un barrio suma 1 sello a tu Pasaporte Real.\n\nLas secciones se desbloquean acumulando sellos:\n• 1 Sello: Clasificación Real y El Consejo\n• 2 Sellos: PapiroBLOG del Norte\n• 3 Sellos: Sala Multi-Media\n• 4 Sellos: Mini-Juegos Feudales\n• 5 Sellos: Gran Gala Final (Pase VIP Dorado)\nLos roles de la Corte (Administradores, Lokitronistas y ayudantes) gozan de acceso libre total.'
+        claves: ['sellos', 'pasaporte', 'como consigo sellos', 'conseguir sellos', 'desbloquear secciones', 'secciones bloqueadas', 'seccion bloqueada', 'desbloquear', 'como desbloqueo', 'pase vip', 'ley del pasaporte', 'pase vip dorado'],
+        respuesta: 'Los sellos se consiguen votando en eventos barriales oficiales: cada voto válido en un barrio suma 1 sello a tu Pasaporte Real.\n\nLas secciones se desbloquean acumulando sellos:\n• 1 Sello: Clasificación Real y El Consejo\n• 2 Sellos: Mini-Juegos Feudales, PapiroBLOG del Norte y Sala Multi-Media\n• 5 Sellos: Gran Gala Final y Pase VIP Dorado Oficial (con acceso preferente)\nLos roles de la Corte (Administradores, Lokitronistas y ayudantes) gozan de acceso libre total.'
     },
     {
         id: 'contacto',
@@ -10181,6 +10190,52 @@ function renderPasaporteMaestre() {
     }
 
     if (mensaje) mensaje.textContent = esAdmin ? 'Vista de administración: pasaportes de todos los usuarios.' : 'Tu pasaporte se actualiza automáticamente al votar.';
+
+    // Actualizar visualización del Pase VIP Dorado Oficial en la sección Pasaporte
+    const bloqueVipBloqueado = document.getElementById('pasaporte-vip-bloqueado');
+    const bloqueVipDesbloqueado = document.getElementById('pasaporte-vip-desbloqueado');
+    const titularVip = document.getElementById('pasaporte-vip-titular');
+    const textoVip = document.getElementById('pasaporte-vip-texto');
+    const rangoVip = document.getElementById('pasaporte-vip-rango');
+    const lugarVip = document.getElementById('pasaporte-vip-lugar');
+    const fechaVip = document.getElementById('pasaporte-vip-fecha');
+    const sellosBadge = document.getElementById('pasaporte-vip-sellos-badge');
+    const textoProgreso = document.getElementById('pasaporte-vip-texto-progreso');
+
+    if (bloqueVipBloqueado && bloqueVipDesbloqueado) {
+        const tienePrivilegio = tienePrivilegioAccesoLibre(user);
+        const mereceVip = tienePrivilegio || eventosSellados >= 5;
+        const configGala = typeof getGalaFinalConfig === 'function' ? getGalaFinalConfig() : GALA_FINAL_DEFAULT;
+
+        if (mereceVip) {
+            bloqueVipBloqueado.style.display = 'none';
+            bloqueVipDesbloqueado.style.display = 'block';
+
+            if (titularVip) titularVip.textContent = getTituloCompleto(user);
+            if (lugarVip) lugarVip.textContent = configGala.lugar || GALA_FINAL_DEFAULT.lugar;
+            if (fechaVip) {
+                const dateObj = configGala.fecha ? new Date(configGala.fecha) : new Date('2026-10-20T20:30');
+                fechaVip.textContent = !isNaN(dateObj) ? dateObj.toLocaleDateString('es-ES', { day: 'numeric', month: 'short', year: 'numeric' }) : '20 Oct 2026';
+            }
+            if (sellosBadge) {
+                sellosBadge.textContent = tienePrivilegio ? 'Acceso de Honor' : `${eventosSellados}/5 Sellos`;
+            }
+            if (rangoVip) {
+                rangoVip.textContent = tienePrivilegio ? `Acreditación de Honor · Rol: ${user.role || 'CORTE'}` : 'Acceso Preferente de Honor · 5 Sellos Oficiales';
+            }
+            if (textoVip) {
+                textoVip.innerHTML = tienePrivilegio
+                    ? `Como miembro distinguido de la <strong>Corte Imperial</strong> (${user.name || 'Noble Maestre'}), gozáis de <strong>Acreditación de Honor y Pase VIP Dorado Oficial</strong> para la Gran Gala Final.`
+                    : `¡Enhorabuena, noble Maestre <strong>${escaparHTML(user.name || 'Maestre')}</strong>! Habéis completado los <strong>5 sellos del Pasaporte</strong> y conquistado el <strong>Pase VIP Dorado Oficial</strong> con acceso preferente a la Gran Gala Final.`;
+            }
+        } else {
+            bloqueVipBloqueado.style.display = 'block';
+            bloqueVipDesbloqueado.style.display = 'none';
+            if (textoProgreso) {
+                textoProgreso.innerHTML = `Actualmente posees <strong>${eventosSellados} de 5 sellos</strong> necesarios en tu Pasaporte Real.<br>¡Vota en las próximas justas para desbloquear tu Pase VIP Dorado Oficial!`;
+            }
+        }
+    }
 }
 
 function generarPasaportePDF() {
@@ -11617,7 +11672,7 @@ function actualizarIndicadoresSubpestanasExtras() {
                 <div style="font-size:3rem;margin-bottom:10px;">🔒</div>
                 <h3 style="color:var(--oro-brillante);font-family:'Cinzel',serif;margin:0 0 10px;">Mini-Juegos Bloqueados</h3>
                 <p style="color:#d6d3d1;font-size:0.92rem;max-width:550px;margin:0 auto 16px;line-height:1.6;">
-                    Los juegos <strong>Botxitrono</strong>, <strong>El Trivial del Botxo</strong> y <strong>BotxoTetrix</strong> requieren conseguir al menos <strong>4 sellos</strong> en tu Pasaporte Real para poder verlos y disfrutarlos.
+                    Los juegos <strong>Botxitrono</strong>, <strong>El Trivial del Botxo</strong> y <strong>BotxoTetrix</strong> requieren conseguir al menos <strong>2 sellos</strong> en tu Pasaporte Real para poder verlos y disfrutarlos.
                 </p>
                 <div style="display:inline-block;background:rgba(180,83,9,0.3);border:1px solid #b45309;color:#fde68a;padding:6px 14px;border-radius:20px;font-size:0.85rem;font-weight:bold;margin-bottom:14px;">
                     Sellos actuales: ${accesoJuegos.sellosActuales} / ${accesoJuegos.sellosRequeridos}

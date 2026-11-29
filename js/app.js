@@ -49,10 +49,10 @@ function puedeGestionarEventosBarrio(role) {
 
 /*
  * Jerarquía feudal de la corte:
- *   master > superadmin > tronista (lokitronista) / suplente_tronista / jugador (maestre)
+ *   master > superadmin > tronista (lokitronista) / suplente_tronista (ayudante) / jugador (maestre)
  *
  * El master (Administración) y los superadmins gestionan usuarios, barrios y eventos.
- * Maestres, suplentes y lokitronistas no crean roles, barrios ni eventos.
+ * Maestres, ayudantes y lokitronistas no crean roles, barrios ni eventos.
  */
 const ROLES_VALIDOS = ['jugador', 'tronista', 'suplente_tronista', 'superadmin', 'master'];
 
@@ -107,7 +107,7 @@ function puedeGestionarRolDe(actorRole, targetRole) {
 }
 
 // Privilegio feudal de acceso libre a todas las secciones del menú sin sellar el pasaporte:
-// Master, Administradores, Lokitronistas titulares y Suplentes de Lokitronista.
+// Administradores, Lokitronistas titulares y Ayudantes de Lokitronista.
 function tienePrivilegioAccesoLibre(usuario) {
     if (!usuario || !usuario.role) return false;
     const r = usuario.role;
@@ -131,7 +131,7 @@ function obtenerTotalSellosUsuario(userId) {
 // - 3 sellos: Multi-Media
 // - 4 sellos: Mini-Juegos
 // - 5 sellos: Gala Final (Pase VIP Dorado)
-// Master, Superadmin, Tronistas y Suplentes gozan de acceso libre total sin sellos.
+// Administradores, Tronistas y Ayudantes gozan de acceso libre total sin sellos.
 function puedeAccederPorPasaporte(seccion, usuario) {
     if (tienePrivilegioAccesoLibre(usuario)) return { permitido: true, sellosRequeridos: 0, sellosActuales: 5 };
     const userId = usuario ? String(usuario.phone || usuario.id || '') : '';
@@ -559,7 +559,7 @@ function actualizarInterfazSesion(usuario) {
                 const rolTexto = usuario.role === 'master' ? '👑 Administración Master' :
                     (usuario.role === 'superadmin' ? '🏰 Superadministrador' :
                     (usuario.role === 'tronista' ? '⚔️ Lokitronista' :
-                    (usuario.role === 'suplente_tronista' ? '🛡️ Suplente de Lokitronista' : '🍺 Maestre')));
+                    (usuario.role === 'suplente_tronista' ? '🛡️ Ayudante de Lokitronista' : '🍺 Maestre')));
                 dropRolEl.textContent = rolTexto;
             }
             if (typeof sincronizarSelectorEmblemaMaster === 'function') {
@@ -1092,7 +1092,7 @@ function getTituloCompleto(usuario) {
     } else if (rol === 'tronista') {
         titulo = gender === 'F' ? config.tronista_femenino : config.tronista_masculino;
     } else if (rol === 'suplente_tronista') {
-        titulo = gender === 'F' ? 'Suplente Lady' : 'Suplente Lord';
+        titulo = gender === 'F' ? 'Ayudante Lady' : 'Ayudante Lord';
     } else {
         titulo = gender === 'F' ? config.jugador_femenino : config.jugador_masculino;
     }
@@ -4969,7 +4969,7 @@ function renderOpcionesRolUsuario() {
     const actor = currentUser && currentUser.role;
     const opcionesPermitidas = ROLES_VALIDOS.filter(rol => puedeAsignarRol(actor, rol));
     const valorPrevio = select.value;
-    const etiquetas = { master: '👑 Master', superadmin: '🏰 Superadmin', tronista: '👑 Lokitronista', suplente_tronista: '🛡️ Suplente de Lokitronista', jugador: '⚔️ Maestre' };
+    const etiquetas = { master: '👑 Master', superadmin: '🏰 Superadmin', tronista: '👑 Lokitronista', suplente_tronista: '🛡️ Ayudante de Lokitronista', jugador: '⚔️ Maestre' };
     select.innerHTML = opcionesPermitidas
         .map(rol => `<option value="${rol}">${etiquetas[rol] || rol}</option>`)
         .join('');
@@ -5017,7 +5017,7 @@ function renderTablaUsuarios() {
         } else if (rolVisible === 'tronista') {
             rolBadge = `<span class="pill-user" style="background:rgba(120,53,15,0.8);color:var(--oro-brillante);border:1px solid var(--oro-real);padding:2px 8px;border-radius:12px;font-size:0.78rem;">👑 Lokitronista</span>`;
         } else if (rolVisible === 'suplente_tronista') {
-            rolBadge = `<span class="pill-user" style="background:rgba(30,58,138,0.85);color:#93c5fd;border:1px solid #3b82f6;padding:2px 8px;border-radius:12px;font-size:0.78rem;">🛡️ Suplente de Lokitronista</span>`;
+            rolBadge = `<span class="pill-user" style="background:rgba(30,58,138,0.85);color:#93c5fd;border:1px solid #3b82f6;padding:2px 8px;border-radius:12px;font-size:0.78rem;">🛡️ Ayudante de Lokitronista</span>`;
         } else {
             rolBadge = `<span class="pill-user" style="background:rgba(63,63,70,0.8);color:#d4d4d8;border:1px solid #52525b;padding:2px 8px;border-radius:12px;font-size:0.78rem;">⚔️ Jugador</span>`;
         }
@@ -5534,15 +5534,15 @@ function renderListaTronistas() {
     }
     function tarjetaLokitronista(user) {
         const telefono = String(user.phone || '');
-        const esSuplente = user.role === 'suplente_tronista';
+        const esAyudante = user.role === 'suplente_tronista';
         const fechaDesig = user.fecha_designacion
             ? `<div style="text-align:center;font-size:0.78rem;color:#a1a1aa;">📅 Designado/a: ${new Date(user.fecha_designacion).toLocaleDateString('es-ES')}</div>`
             : '';
-        const badgeHTML = esSuplente
-            ? `<span class="pill-user" style="background:rgba(30,58,138,0.85);color:#93c5fd;border:1px solid #3b82f6;padding:2px 8px;border-radius:12px;font-size:0.78rem;">🛡️ Suplente de Barrio</span>`
+        const badgeHTML = esAyudante
+            ? `<span class="pill-user" style="background:rgba(30,58,138,0.85);color:#93c5fd;border:1px solid #3b82f6;padding:2px 8px;border-radius:12px;font-size:0.78rem;">🛡️ Ayudante de Barrio</span>`
             : `<span class="pill-user" style="background:rgba(120,53,15,0.8);color:var(--oro-brillante);border:1px solid var(--oro-real);padding:2px 8px;border-radius:12px;font-size:0.78rem;">👑 Lokitronista de Barrio</span>`;
-        return `<div class="card-item" style="background:rgba(30,24,8,0.95);border:2px solid ${esSuplente ? '#3b82f6' : 'var(--oro-real)'};padding:18px;border-radius:10px;">
-            <div style="text-align:center;margin-bottom:10px;"><span style="font-size:2.5rem;">${esSuplente ? '🛡️' : '👑'}</span></div>
+        return `<div class="card-item" style="background:rgba(30,24,8,0.95);border:2px solid ${esAyudante ? '#3b82f6' : 'var(--oro-real)'};padding:18px;border-radius:10px;">
+            <div style="text-align:center;margin-bottom:10px;"><span style="font-size:2.5rem;">${esAyudante ? '🛡️' : '👑'}</span></div>
             <div style="text-align:center;margin-bottom:8px;"><strong style="color:var(--oro-brillante);font-family:'Cinzel',serif;font-size:1.05rem;">${getTituloCompleto(user)}</strong></div>
             <div style="text-align:center;font-size:0.82rem;color:#a1a1aa;margin-bottom:6px;">📱 ${phoneMask(telefono)}</div>
             <div style="text-align:center;margin-bottom:6px;">${badgeHTML}</div>
@@ -5577,27 +5577,27 @@ function renderListaTronistas() {
         </div>`;
     }
 
-    // Agrupado por barrio: titulares primero, suplentes junto a ellos.
+    // Agrupado por barrio: titulares primero, ayudantes junto a ellos.
     const porBarrio = new Map();
     tronistas.forEach(u => {
         const barrio = barrioEfectivoDe(u);
-        if (!porBarrio.has(barrio)) porBarrio.set(barrio, { titulares: [], suplentes: [] });
+        if (!porBarrio.has(barrio)) porBarrio.set(barrio, { titulares: [], ayudantes: [] });
         if (u.role === 'suplente_tronista') {
-            porBarrio.get(barrio).suplentes.push(u);
+            porBarrio.get(barrio).ayudantes.push(u);
         } else {
             if (porBarrio.get(barrio).titulares.length < 2) porBarrio.get(barrio).titulares.push(u);
         }
     });
 
-    porBarrio.forEach(({ titulares, suplentes }, barrio) => {
-        const contadorPill = `${titulares.length}/2 Lokitronistas${suplentes.length > 0 ? ` · ${suplentes.length} Suplente${suplentes.length > 1 ? 's' : ''}` : ''}`;
+    porBarrio.forEach(({ titulares, ayudantes }, barrio) => {
+        const contadorPill = `${titulares.length}/2 Lokitronistas${ayudantes.length > 0 ? ` · ${ayudantes.length} Ayudante${ayudantes.length > 1 ? 's' : ''}` : ''}`;
         html += `<div style="margin-bottom:8px;">
             <div style="display:flex;align-items:center;gap:10px;justify-content:center;margin:18px 0 12px;flex-wrap:wrap;">
                 <span style="font-size:1.5rem;">🏰</span>
                 <h4 style="color:var(--oro-brillante);font-family:'Cinzel',serif;margin:0;font-size:1.15rem;">${barrio}</h4>
                 <span class="pill-user" style="background:rgba(120,53,15,0.8);color:var(--oro-brillante);border:1px solid var(--oro-real);padding:2px 10px;border-radius:12px;font-size:0.78rem;">${contadorPill}</span>
             </div>
-            <div style="${GRID}">${[...titulares, ...suplentes].map(tarjetaLokitronista).join('')}</div>
+            <div style="${GRID}">${[...titulares, ...ayudantes].map(tarjetaLokitronista).join('')}</div>
         </div>`;
     });
 
@@ -8055,7 +8055,7 @@ const LOKIBOT_FAQ = [
         id: 'pasaporte-sellos',
         categoria: 'Pasaporte',
         claves: ['sellos', 'pasaporte', 'como consigo sellos', 'conseguir sellos', 'desbloquear secciones', 'secciones bloqueadas', 'seccion bloqueada', 'desbloquear', 'como desbloqueo', 'pase vip', 'ley del pasaporte'],
-        respuesta: 'Los sellos se consiguen votando en eventos barriales oficiales: cada voto válido en un barrio suma 1 sello a tu Pasaporte Real.\n\nLas secciones se desbloquean acumulando sellos:\n• 1 Sello: Clasificación Real y El Consejo\n• 2 Sellos: PapiroBLOG del Norte\n• 3 Sellos: Sala Multi-Media\n• 4 Sellos: Mini-Juegos Feudales\n• 5 Sellos: Gran Gala Final (Pase VIP Dorado)\nLos roles de la Corte (Master, Superadmin, Tronistas y Suplentes) gozan de acceso libre total.'
+        respuesta: 'Los sellos se consiguen votando en eventos barriales oficiales: cada voto válido en un barrio suma 1 sello a tu Pasaporte Real.\n\nLas secciones se desbloquean acumulando sellos:\n• 1 Sello: Clasificación Real y El Consejo\n• 2 Sellos: PapiroBLOG del Norte\n• 3 Sellos: Sala Multi-Media\n• 4 Sellos: Mini-Juegos Feudales\n• 5 Sellos: Gran Gala Final (Pase VIP Dorado)\nLos roles de la Corte (Administradores, Lokitronistas y ayudantes) gozan de acceso libre total.'
     },
     {
         id: 'contacto',

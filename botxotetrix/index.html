@@ -110,6 +110,13 @@
                     <button id="btn-sound" class="btn btn--ghost" type="button" aria-pressed="true">🔊 Sonido</button>
                     <button id="btn-back-app" class="btn btn--ghost" type="button" style="border-color: rgba(240, 210, 122, 0.6); color: #f5e6ca;">🏰 Volver a LokiTrono</button>
                 </div>
+                <div class="menu-idioma" data-i18n-ignore>
+                    <label for="selector-idioma">Idioma / Hizkuntza</label>
+                    <select id="selector-idioma" class="selector-idioma" aria-label="Idioma / Hizkuntza" title="Idioma / Hizkuntza">
+                        <option value="es">🇪🇸 ESP</option>
+                        <option value="eu">🏴 EUS</option>
+                    </select>
+                </div>
             </div>
         </section>
 
@@ -132,7 +139,7 @@
 
         <section id="pause-screen" class="overlay hidden">
             <div class="panel panel--pause">
-                <p class="eyebrow">La Corte aguarda</p>
+                <p class="eyebrow">El Consejo aguarda</p>
                 <h2>Pausa</h2>
                 <div class="menu-actions">
                     <button id="btn-resume" class="btn btn--primary" type="button">Continuar</button>
@@ -186,5 +193,6 @@
     </main>
 
     <script type="module" src="js/main.js"></script>
+    <script src="js/i18n.js"></script>
 </body>
 </html>

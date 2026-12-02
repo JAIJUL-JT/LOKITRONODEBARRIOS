@@ -1,3 +1,30 @@
+.barra-idioma {
+    position: fixed;
+    top: 12px;
+    right: 12px;
+    z-index: 60;
+    display: flex;
+    align-items: center;
+}
+
+.selector-idioma {
+    height: 38px;
+    padding: 0 12px;
+    border: 1.5px solid rgba(231, 200, 115, 0.55);
+    border-radius: 999px;
+    background: rgba(10, 8, 5, 0.9);
+    color: var(--gold);
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.selector-idioma:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+}
+
 :root {
     --gold: #e7c873;
     --gold-deep: #b8862f;

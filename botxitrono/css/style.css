@@ -1,3 +1,33 @@
+.menu-idioma {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 12px;
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.selector-idioma {
+    height: 38px;
+    padding: 0 12px;
+    border: 1.5px solid rgba(231, 200, 115, 0.55);
+    border-radius: 999px;
+    background: rgba(10, 8, 5, 0.9);
+    color: var(--gold);
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.selector-idioma:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+}
+
 :root {
     --gold: #e7c873;
     --gold-deep: #b8862f;

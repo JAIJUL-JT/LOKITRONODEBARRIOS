@@ -351,7 +351,7 @@ function aplicarFinDeJuegoUI() {
     const esMaster = !!(usuario && esRolMaster(usuario.role));
 
     const panel = document.getElementById('panel-fin-juego');
-    if (panel) panel.style.display = puedeAdministrar(usuario.role) ? 'block' : 'none';
+    if (panel) panel.style.display = (usuario && puedeAdministrar(usuario.role)) ? 'block' : 'none';
 
     const btn = document.getElementById('btn-finalizar-juego');
     if (btn) {
@@ -801,6 +801,7 @@ function seleccionarSeccionMenuHamburguesa(valor) {
 }
 
 function actualizarIconosBloqueoExtras() {
+    if (typeof puedeAccederPorPasaporte !== 'function') return;
     const usuario = getCurrentUser();
     const lockMap = {
         'juegos': 'lock-juegos',
@@ -808,32 +809,30 @@ function actualizarIconosBloqueoExtras() {
         'blog': 'lock-blog',
         'tronistas': 'lock-consejo'
     };
-    const sellosRequeridos = {
-        'juegos': 2,
-        'multimedia': 2,
-        'blog': 2,
-        'tronistas': 1
-    };
     for (const [seccion, lockId] of Object.entries(lockMap)) {
-        const lockEl = document.getElementById(lockId);
-        if (!lockEl) continue;
-        const acceso = podeAccederPorPasaporte(seccion, usuario);
-        if (acceso.permitido) {
-            lockEl.style.color = '#22c55e';
-            lockEl.textContent = '🔓';
-        } else {
-            lockEl.style.color = '#ef4444';
-            lockEl.textContent = '🔒';
-        }
+        const lockEls = document.querySelectorAll(`[id="${lockId}"]`);
+        if (!lockEls.length) continue;
+        const acceso = puedeAccederPorPasaporte(seccion, usuario);
+        lockEls.forEach(lockEl => {
+            if (acceso.permitido) {
+                lockEl.style.color = '#22c55e';
+                lockEl.textContent = '🔓';
+            } else {
+                lockEl.style.color = '#ef4444';
+                lockEl.textContent = '🔒';
+            }
+        });
     }
 }
 
 // Actualizar iconos al cargar y al cambiar de sección
 document.addEventListener('DOMContentLoaded', actualizarIconosBloqueoExtras);
 const _cambiarPestanaOriginal = cambiarPestana;
-cambiarPestana = function(valor) {
-    actualizarIconosBloqueoExtras();
-    return _cambiarPestanaOriginal(valor);
+cambiarPestana = function(valor, subpestana) {
+    try {
+        actualizarIconosBloqueoExtras();
+    } catch (_) {}
+    return _cambiarPestanaOriginal(valor, subpestana);
 };
 
 function sincronizarEstadoMenuHamburguesa(valor) {
@@ -1923,7 +1922,8 @@ function exportarRepositorioCSV() {
     link.href = url;
     link.download = 'repositorio_votos.csv';
     link.click();
-
+    URL.revokeObjectURL(url);
+}
 
 function guardarCopiaSeguridad() {
     // Recopilamos el estado actual del juego
@@ -1967,9 +1967,6 @@ function restaurarDesdeCopia() {
     if (datos.config && typeof restaurarConfiguracion === 'function') {
         restaurarConfiguracion(datos.config);
     }
-}
-
-    URL.revokeObjectURL(url);
 }
 
 function descargarICSEvento(evento) {

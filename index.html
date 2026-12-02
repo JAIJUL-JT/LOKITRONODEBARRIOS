@@ -247,7 +247,7 @@
             tabindex="-1" aria-hidden="true">
             <optgroup label="📜 Menú de Maestres">
                 <option value="pestana-inicio" data-tab="tab-inicio" selected>🏠 Inicio</option>
-                <option value="pestana-blog" data-tab="tab-blog" style="display:none;">📜 PapiroBLOG del Norte</option>
+                <option value="pestana-blog" data-tab="tab-blog" style="display:none;">📜 PapiroBLOG del Norte <span id="lock-blog" class="lock-icon">🔒</span></option>
                 <option value="tab-calendario" data-tab="tab-calendario">📅 Calendario</option>
                 <option value="pestana-votacion-barrio" data-tab="tab-votacion-barrio">🗳️ Votar</option>
                 <option value="pestana-pasaporte" id="option-menu-pasaporte" data-tab="tab-pasaporte">📜 Pasaporte</option>
@@ -541,7 +541,7 @@
             <!-- PESTAÑA 1: El Consejo de los Barrios (Solo lectura general, lista de Lokitronistas, Ayudantes y asignación) -->
             <section id="pestana-tronistas" class="tab-content seccion-bg-tronistas tema-corte-admin" style="display: none; background-image: url('assets/img/fondo-tronistas.svg'); background-size: cover; background-position: center; background-repeat: no-repeat; background-attachment: fixed;">
                 <div class="panel-card">
-                    <h2>👑 El Consejo de los Barrios y Consejeros del Lokitrono</h2>
+                    <h2>👑 El Consejo <span id="lock-consejo" class="lock-icon">🔒</span> de los Barrios y Consejeros del Lokitrono</h2>
                     <p>Representantes oficiales del Lokitrono por cada reino barrial, agrupados por barrio
                         (Lokitronistas y Ayudantes de Barrio). En este Consejo figuran también los
                         <strong>Consejeros del Lokitrono</strong>.
@@ -566,16 +566,16 @@
                     <!-- BARRA DE SUBMENÚS DE EXTRAS -->
                     <nav class="extras-subnav" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-bottom: 24px;">
                         <button type="button" id="btn-subtab-extras-juegos" class="btn-cuervo subtab-extras-btn activo" onclick="cambiarSubpestanaExtras('juegos')" style="background: #1e3a8a; border: 1.5px solid var(--oro-brillante); color: var(--oro-brillante); padding: 8px 14px; font-size: 0.88rem; border-radius: 8px; cursor: pointer;">
-                            🎮 MINI-JUEGOS
+                            🎮 MINI-JUEGOS <span id="lock-juegos" class="lock-icon">🔒</span>
                         </button>
                         <button type="button" id="btn-subtab-extras-multimedia" class="btn-cuervo subtab-extras-btn" onclick="cambiarSubpestanaExtras('multimedia')" style="background: rgba(0,0,0,0.6); border: 1.5px solid rgba(212,175,55,0.4); color: #d6d3d1; padding: 8px 14px; font-size: 0.88rem; border-radius: 8px; cursor: pointer;">
-                            🎬 MULTI-MEDIA
+                            🎬 MULTI-MEDIA <span id="lock-multimedia" class="lock-icon">🔒</span>
                         </button>
                         <button type="button" id="btn-subtab-extras-blog" class="btn-cuervo subtab-extras-btn" onclick="cambiarSubpestanaExtras('blog')" style="background: rgba(0,0,0,0.6); border: 1.5px solid rgba(212,175,55,0.4); color: #d6d3d1; padding: 8px 14px; font-size: 0.88rem; border-radius: 8px; cursor: pointer;">
-                            📜 PapiroBLOG del Norte
+                            📜 PapiroBLOG del Norte <span id="lock-blog" class="lock-icon">🔒</span>
                         </button>
                         <button type="button" id="btn-subtab-extras-tronistas" class="btn-cuervo subtab-extras-btn" onclick="cambiarSubpestanaExtras('tronistas')" style="background: rgba(0,0,0,0.6); border: 1.5px solid rgba(212,175,55,0.4); color: #d6d3d1; padding: 8px 14px; font-size: 0.88rem; border-radius: 8px; cursor: pointer;">
-                            👑 El Consejo
+                            👑 El Consejo <span id="lock-consejo" class="lock-icon">🔒</span>
                         </button>
                         <button type="button" id="btn-subtab-extras-faq" class="btn-cuervo subtab-extras-btn" onclick="cambiarSubpestanaExtras('faq')" style="background: rgba(0,0,0,0.6); border: 1.5px solid rgba(212,175,55,0.4); color: #d6d3d1; padding: 8px 14px; font-size: 0.88rem; border-radius: 8px; cursor: pointer;">
                             ❓ FAQ
@@ -792,8 +792,8 @@
                                     </summary>
                                     <p style="color: #cbd5e1; font-size: 0.9rem; line-height: 1.6; margin: 10px 0 0;">
                                         La sección <strong>Extras</strong> agrupa contenidos adicionales divididos en submenús:<br><br>
-                                        • <strong>🎮 MINI-JUEGOS:</strong> Botxitrono, Trivial del Botxo y BotxoTetrix.<br>
-                                        • <strong>🎬 MULTI-MEDIA:</strong> Ecos del Diskotrono y Danza de Dragones.<br>
+                                        • <strong>🎮 MINI-JUEGOS <span id="lock-juegos" class="lock-icon">🔒</span>:</strong> Botxitrono, Trivial del Botxo y BotxoTetrix.<br>
+                                        • <strong>🎬 MULTI-MEDIA <span id="lock-multimedia" class="lock-icon">🔒</span>:</strong> Ecos del Diskotrono y Danza de Dragones.<br>
                                         • <strong>📰 PapiroBLOG:</strong> Crónicas y boletín oficial del Reino.<br>
                                         • <strong>🏰 Lokitronistas:</strong> Defensores oficiales de cada barrio.<br>
                                         • <strong>❓ FAQ:</strong> Guía completa de preguntas frecuentes.<br>
@@ -2854,8 +2854,8 @@
                             </summary>
                             <div style="margin-top: 10px; line-height: 1.6; color: #d6d3d1; font-size: 0.92rem; border-top: 1px dashed rgba(212,175,55,0.25); padding-top: 10px;">
                                 La sección <strong>Extras</strong> agrupa contenidos adicionales divididos en submenús:<br><br>
-                                • <strong>🎮 MINI-JUEGOS:</strong> Acceso a los juegos complementarios del reino: <em>Botxitrono</em> (el juego del botxo en versión digital), <em>Trivial del Botxo</em> (preguntas sobre la cultura, historia y gastronomía bilbaína) y <em>BotxoTetrix</em> (el Tetris medieval de las Casas Feudales).<br>
-                                • <strong>🎬 MULTI-MEDIA:</strong> Contenidos audiovisuales del Reino: <em>Ecos del Diskotrono</em> (la banda sonora oficial de la app) y la <em>Danza de Dragones</em> (vídeo épico del juego).<br>
+                                • <strong>🎮 MINI-JUEGOS <span id="lock-juegos" class="lock-icon">🔒</span>:</strong> Acceso a los juegos complementarios del reino: <em>Botxitrono</em> (el juego del botxo en versión digital), <em>Trivial del Botxo</em> (preguntas sobre la cultura, historia y gastronomía bilbaína) y <em>BotxoTetrix</em> (el Tetris medieval de las Casas Feudales).<br>
+                                • <strong>🎬 MULTI-MEDIA <span id="lock-multimedia" class="lock-icon">🔒</span>:</strong> Contenidos audiovisuales del Reino: <em>Ecos del Diskotrono</em> (la banda sonora oficial de la app) y la <em>Danza de Dragones</em> (vídeo épico del juego).<br>
                                 • <strong>📰 PapiroBLOG:</strong> El boletín y crónica oficial del Reino, con bandos, recetas, entrevistas y resúmenes de cada jornada barrial.<br>
                                 • <strong>🏰 El Consejo:</strong> Consulta quiénes son los Consejeros del juego y los defensores oficiales de cada barrio, sus insignias y su palmarés en el juego.<br>
                                 • <strong>❓ FAQ:</strong> Preguntas frecuentes y guía completa del juego.<br>
@@ -2879,7 +2879,7 @@
                                 </p>
                                 <ul style="margin: 0 0 12px 20px; padding: 0;">
                                     <li>🔒 <strong>1 Sello:</strong> Desbloquea la <strong>🏆 Clasificación Real</strong> y <strong>🏰 El Consejo de los Barrios</strong>.</li>
-                                    <li>🔒 <strong>2 Sellos:</strong> Desbloquea los <strong>🎮 Mini-Juegos Feudales</strong> (Botxitrono, Trivial del Botxo y BotxoTetrix), el <strong>📜 PapiroBLOG del Norte</strong> (crónicas, recetas y entrevistas) y la <strong>🎬 Sala Multi-Media</strong> (Ecos del Diskotrono y Danza de Dragones).</li>
+                                    <li>🔒 <strong>2 Sellos:</strong> Desbloquea los <strong>🎮 Mini-Juegos Feudales</strong> (Botxitrono, Trivial del Botxo y BotxoTetrix), el <strong>📜 PapiroBLOG del Norte <span id="lock-blog" class="lock-icon">🔒</span></strong> (crónicas, recetas y entrevistas) y la <strong>🎬 Sala Multi-Media</strong> (Ecos del Diskotrono y Danza de Dragones).</li>
                                     <li>🔒 <strong>5 Sellos:</strong> Desbloquea la <strong>🎉 Gran Gala Final</strong> y te otorga el <strong>Pase VIP Dorado Oficial</strong> con acceso preferente de honor.</li>
                                 </ul>
                                 <p style="margin: 0; font-size: 0.88rem; color: #cbd5e1; font-style: italic;">

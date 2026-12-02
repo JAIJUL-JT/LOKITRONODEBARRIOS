@@ -793,6 +793,42 @@ function seleccionarSeccionMenuHamburguesa(valor) {
     cambiarPestana(valor);
 }
 
+function actualizarIconosBloqueoExtras() {
+    const usuario = getCurrentUser();
+    const lockMap = {
+        'juegos': 'lock-juegos',
+        'multimedia': 'lock-multimedia',
+        'blog': 'lock-blog',
+        'tronistas': 'lock-consejo'
+    };
+    const sellosRequeridos = {
+        'juegos': 2,
+        'multimedia': 2,
+        'blog': 2,
+        'tronistas': 1
+    };
+    for (const [seccion, lockId] of Object.entries(lockMap)) {
+        const lockEl = document.getElementById(lockId);
+        if (!lockEl) continue;
+        const acceso = podeAccederPorPasaporte(seccion, usuario);
+        if (acceso.permitido) {
+            lockEl.style.color = '#22c55e';
+            lockEl.textContent = '🔓';
+        } else {
+            lockEl.style.color = '#ef4444';
+            lockEl.textContent = '🔒';
+        }
+    }
+}
+
+// Actualizar iconos al cargar y al cambiar de sección
+document.addEventListener('DOMContentLoaded', actualizarIconosBloqueoExtras);
+const _cambiarPestanaOriginal = cambiarPestana;
+cambiarPestana = function(valor) {
+    actualizarIconosBloqueoExtras();
+    return _cambiarPestanaOriginal(valor);
+};
+
 function sincronizarEstadoMenuHamburguesa(valor) {
     const lista = document.getElementById('menu-hamburguesa-lista');
     if (!lista) return;

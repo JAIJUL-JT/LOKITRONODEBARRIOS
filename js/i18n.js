@@ -799,7 +799,7 @@
         '⬇️ Verde': '⬇️ Berdea',
         '⬇️ Blanco': '⬇️ Zuria',
         'Descargar imágenes PNG:': 'Deskargatu PNG irudiak:',
-        'Opción disponible solo para MASTER/SUPERADMIN': 'Orain AMSTER/SUPERADMIN-en dostua',
+        'Descarga imagen de los Dragones': 'Iragazken deskarga herensugeak',
         'Etiqueta de bloqueo': 'Loka-zenbaki marka',
         'Etiqueta de candado': 'Loka-zenbaki marka',
         '🔓': '🔓',

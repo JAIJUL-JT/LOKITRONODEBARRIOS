@@ -19,7 +19,7 @@
         'Cargando pregunta...': 'Galdera kargatzen...',
         'Siguiente pregunta ▶': 'Hurrengo galdera ▶',
         'El Trivial del Botxo': 'Botxoko Triviala',
-        '🎲 La vuelta a los 52 barrios': '🎲 Itzulia 52 auzoei',
+        '🎲 La vuelta a los 40 barrios': '🎲 Itzulia 40 auzoei',
         'Pintxos': 'Pintxoak',
         'Fallos': 'Akatsak',
         'Aciertos': 'Asmatutakoak',

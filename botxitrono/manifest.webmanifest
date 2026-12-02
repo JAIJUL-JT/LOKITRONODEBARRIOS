@@ -1,7 +1,7 @@
 {
   "name": "Botxitrono",
   "short_name": "Botxitrono",
-  "description": "Botxitrono: elige tu héroe y corre por los 52 barrios de Bilbao. Plataformas medievales con Canvas 2D.",
+  "description": "Botxitrono: elige tu héroe y corre por los 40 barrios de Bilbao. Plataformas medievales con Canvas 2D.",
   "lang": "es",
   "start_url": "./",
   "scope": "./",

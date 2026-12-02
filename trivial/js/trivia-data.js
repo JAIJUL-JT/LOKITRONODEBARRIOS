@@ -1934,7 +1934,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[162/500] ¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
+    "q": "¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
     "opts": [
       "Plaza Nueva",
       "Plaza Moyúa",
@@ -1946,7 +1946,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[163/500] ¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
+    "q": "¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
     "opts": [
       "Gorbeia (1.482 m)",
       "Pagasarri",
@@ -1958,7 +1958,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[164/500] ¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
+    "q": "¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
     "opts": [
       "Turrón Soconusco",
       "Polvorón de Deusto",
@@ -1970,7 +1970,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[165/500] ¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
+    "q": "¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
     "opts": [
       "Línea TR de Euskotren Tranbia",
       "Línea 1 Metro",
@@ -1982,7 +1982,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[166/500] ¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
+    "q": "¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
     "opts": [
       "Puente de San Ignacio (María Saenz de Buruaga)",
       "Puente de Deusto",
@@ -1994,7 +1994,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[167/500] ¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
+    "q": "¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
     "opts": [
       "Puente Frank Gehry",
       "Puente de San Ignacio",
@@ -2006,7 +2006,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[168/500] ¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
+    "q": "¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
     "opts": [
       "Edificio de la Autoridad Portuaria (Muelle Churruca)",
       "Palacio Chávarri",
@@ -2018,7 +2018,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[169/500] ¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
+    "q": "¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
     "opts": [
       "Quiosco del Arenal de Pedro Ispizua",
       "Templete de Doña Casilda",
@@ -2030,7 +2030,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[170/500] ¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
+    "q": "¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
     "opts": [
       "Alhóndiga Municipal de Bilbao",
       "Mercado de la Ribera",
@@ -2042,7 +2042,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[171/500] ¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
+    "q": "¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
     "opts": [
       "Mercado de la Ribera",
       "Mercado del Ensanche",
@@ -2054,7 +2054,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[172/500] ¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
+    "q": "¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
     "opts": [
       "Variante Ovoide de Jorge Oteiza",
       "La Huella de Artxanda",
@@ -2066,7 +2066,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[173/500] ¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
+    "q": "¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
     "opts": [
       "San Vicente Mártir de Abando",
       "San Nicolás de Bari",
@@ -2078,7 +2078,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[174/500] ¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
+    "q": "¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
     "opts": [
       "Iglesia de San Nicolás de Bari",
       "San Vicente",
@@ -2090,7 +2090,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[175/500] ¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
+    "q": "¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
     "opts": [
       "1925",
       "1900",
@@ -2102,7 +2102,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[176/500] ¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
+    "q": "¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
     "opts": [
       "1925",
       "1910",
@@ -2114,7 +2114,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[177/500] ¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
+    "q": "¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
     "opts": [
       "Subida a Pike Bidea / Artxanda",
       "Subida al Pagasarri",
@@ -2126,7 +2126,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[178/500] ¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
+    "q": "¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
     "opts": [
       "Tour de Francia 2023",
       "Giro de Italia",
@@ -2138,7 +2138,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[179/500] ¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
+    "q": "¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
     "opts": [
       "Bandera Villa de Bilbao",
       "Bandera de La Concha",
@@ -2150,7 +2150,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[180/500] ¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
+    "q": "¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
     "opts": [
       "Deustuko Arraun Taldea (Tomateros)",
       "Kaiku de Sestao",
@@ -2162,7 +2162,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[181/500] ¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
+    "q": "¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
     "opts": [
       "Club Deportivo de Bilbao",
       "Sociedad Bilbaína",
@@ -2174,7 +2174,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[182/500] ¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
+    "q": "¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
     "opts": [
       "Plaza Nueva",
       "Plaza Moyúa",
@@ -2186,7 +2186,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[183/500] ¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
+    "q": "¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
     "opts": [
       "Gorbeia (1.482 m)",
       "Pagasarri",
@@ -2198,7 +2198,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[184/500] ¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
+    "q": "¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
     "opts": [
       "Turrón Soconusco",
       "Polvorón de Deusto",
@@ -2210,7 +2210,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[185/500] ¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
+    "q": "¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
     "opts": [
       "Línea TR de Euskotren Tranbia",
       "Línea 1 Metro",
@@ -2222,7 +2222,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[186/500] ¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
+    "q": "¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
     "opts": [
       "Puente de San Ignacio (María Saenz de Buruaga)",
       "Puente de Deusto",
@@ -2234,7 +2234,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[187/500] ¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
+    "q": "¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
     "opts": [
       "Puente Frank Gehry",
       "Puente de San Ignacio",
@@ -2246,7 +2246,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[188/500] ¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
+    "q": "¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
     "opts": [
       "Edificio de la Autoridad Portuaria (Muelle Churruca)",
       "Palacio Chávarri",
@@ -2258,7 +2258,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[189/500] ¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
+    "q": "¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
     "opts": [
       "Quiosco del Arenal de Pedro Ispizua",
       "Templete de Doña Casilda",
@@ -2270,7 +2270,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[190/500] ¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
+    "q": "¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
     "opts": [
       "Alhóndiga Municipal de Bilbao",
       "Mercado de la Ribera",
@@ -2282,7 +2282,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[191/500] ¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
+    "q": "¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
     "opts": [
       "Mercado de la Ribera",
       "Mercado del Ensanche",
@@ -2294,7 +2294,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[192/500] ¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
+    "q": "¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
     "opts": [
       "Variante Ovoide de Jorge Oteiza",
       "La Huella de Artxanda",
@@ -2306,7 +2306,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[193/500] ¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
+    "q": "¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
     "opts": [
       "San Vicente Mártir de Abando",
       "San Nicolás de Bari",
@@ -2318,7 +2318,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[194/500] ¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
+    "q": "¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
     "opts": [
       "Iglesia de San Nicolás de Bari",
       "San Vicente",
@@ -2330,7 +2330,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[195/500] ¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
+    "q": "¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
     "opts": [
       "1925",
       "1900",
@@ -2342,7 +2342,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[196/500] ¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
+    "q": "¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
     "opts": [
       "1925",
       "1910",
@@ -2354,7 +2354,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[197/500] ¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
+    "q": "¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
     "opts": [
       "Subida a Pike Bidea / Artxanda",
       "Subida al Pagasarri",
@@ -2366,7 +2366,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[198/500] ¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
+    "q": "¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
     "opts": [
       "Tour de Francia 2023",
       "Giro de Italia",
@@ -2378,7 +2378,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[199/500] ¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
+    "q": "¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
     "opts": [
       "Bandera Villa de Bilbao",
       "Bandera de La Concha",
@@ -2390,7 +2390,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[200/500] ¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
+    "q": "¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
     "opts": [
       "Deustuko Arraun Taldea (Tomateros)",
       "Kaiku de Sestao",
@@ -2402,7 +2402,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[201/500] ¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
+    "q": "¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
     "opts": [
       "Club Deportivo de Bilbao",
       "Sociedad Bilbaína",
@@ -2414,7 +2414,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[202/500] ¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
+    "q": "¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
     "opts": [
       "Plaza Nueva",
       "Plaza Moyúa",
@@ -2426,7 +2426,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[203/500] ¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
+    "q": "¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
     "opts": [
       "Gorbeia (1.482 m)",
       "Pagasarri",
@@ -2438,7 +2438,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[204/500] ¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
+    "q": "¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
     "opts": [
       "Turrón Soconusco",
       "Polvorón de Deusto",
@@ -2450,7 +2450,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[205/500] ¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
+    "q": "¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
     "opts": [
       "Línea TR de Euskotren Tranbia",
       "Línea 1 Metro",
@@ -2462,7 +2462,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[206/500] ¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
+    "q": "¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
     "opts": [
       "Puente de San Ignacio (María Saenz de Buruaga)",
       "Puente de Deusto",
@@ -2474,7 +2474,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[207/500] ¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
+    "q": "¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
     "opts": [
       "Puente Frank Gehry",
       "Puente de San Ignacio",
@@ -2486,7 +2486,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[208/500] ¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
+    "q": "¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
     "opts": [
       "Edificio de la Autoridad Portuaria (Muelle Churruca)",
       "Palacio Chávarri",
@@ -2498,7 +2498,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[209/500] ¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
+    "q": "¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
     "opts": [
       "Quiosco del Arenal de Pedro Ispizua",
       "Templete de Doña Casilda",
@@ -2510,7 +2510,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[210/500] ¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
+    "q": "¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
     "opts": [
       "Alhóndiga Municipal de Bilbao",
       "Mercado de la Ribera",
@@ -2522,7 +2522,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[211/500] ¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
+    "q": "¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
     "opts": [
       "Mercado de la Ribera",
       "Mercado del Ensanche",
@@ -2534,7 +2534,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[212/500] ¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
+    "q": "¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
     "opts": [
       "Variante Ovoide de Jorge Oteiza",
       "La Huella de Artxanda",
@@ -2546,7 +2546,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[213/500] ¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
+    "q": "¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
     "opts": [
       "San Vicente Mártir de Abando",
       "San Nicolás de Bari",
@@ -2558,7 +2558,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[214/500] ¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
+    "q": "¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
     "opts": [
       "Iglesia de San Nicolás de Bari",
       "San Vicente",
@@ -2570,7 +2570,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[215/500] ¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
+    "q": "¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
     "opts": [
       "1925",
       "1900",
@@ -2582,7 +2582,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[216/500] ¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
+    "q": "¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
     "opts": [
       "1925",
       "1910",
@@ -2594,7 +2594,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[217/500] ¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
+    "q": "¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
     "opts": [
       "Subida a Pike Bidea / Artxanda",
       "Subida al Pagasarri",
@@ -2606,7 +2606,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[218/500] ¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
+    "q": "¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
     "opts": [
       "Tour de Francia 2023",
       "Giro de Italia",
@@ -2618,7 +2618,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[219/500] ¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
+    "q": "¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
     "opts": [
       "Bandera Villa de Bilbao",
       "Bandera de La Concha",
@@ -2630,7 +2630,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[220/500] ¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
+    "q": "¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
     "opts": [
       "Deustuko Arraun Taldea (Tomateros)",
       "Kaiku de Sestao",
@@ -2642,7 +2642,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[221/500] ¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
+    "q": "¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
     "opts": [
       "Club Deportivo de Bilbao",
       "Sociedad Bilbaína",
@@ -2654,7 +2654,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[222/500] ¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
+    "q": "¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
     "opts": [
       "Plaza Nueva",
       "Plaza Moyúa",
@@ -2666,7 +2666,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[223/500] ¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
+    "q": "¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
     "opts": [
       "Gorbeia (1.482 m)",
       "Pagasarri",
@@ -2678,7 +2678,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[224/500] ¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
+    "q": "¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
     "opts": [
       "Turrón Soconusco",
       "Polvorón de Deusto",
@@ -2690,7 +2690,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[225/500] ¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
+    "q": "¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
     "opts": [
       "Línea TR de Euskotren Tranbia",
       "Línea 1 Metro",
@@ -2702,7 +2702,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[226/500] ¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
+    "q": "¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
     "opts": [
       "Puente de San Ignacio (María Saenz de Buruaga)",
       "Puente de Deusto",
@@ -2714,7 +2714,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[227/500] ¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
+    "q": "¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
     "opts": [
       "Puente Frank Gehry",
       "Puente de San Ignacio",
@@ -2726,7 +2726,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[228/500] ¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
+    "q": "¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
     "opts": [
       "Edificio de la Autoridad Portuaria (Muelle Churruca)",
       "Palacio Chávarri",
@@ -2738,7 +2738,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[229/500] ¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
+    "q": "¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
     "opts": [
       "Quiosco del Arenal de Pedro Ispizua",
       "Templete de Doña Casilda",
@@ -2750,7 +2750,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[230/500] ¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
+    "q": "¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
     "opts": [
       "Alhóndiga Municipal de Bilbao",
       "Mercado de la Ribera",
@@ -2762,7 +2762,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[231/500] ¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
+    "q": "¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
     "opts": [
       "Mercado de la Ribera",
       "Mercado del Ensanche",
@@ -2774,7 +2774,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[232/500] ¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
+    "q": "¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
     "opts": [
       "Variante Ovoide de Jorge Oteiza",
       "La Huella de Artxanda",
@@ -2786,7 +2786,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[233/500] ¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
+    "q": "¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
     "opts": [
       "San Vicente Mártir de Abando",
       "San Nicolás de Bari",
@@ -2798,7 +2798,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[234/500] ¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
+    "q": "¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
     "opts": [
       "Iglesia de San Nicolás de Bari",
       "San Vicente",
@@ -2810,7 +2810,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[235/500] ¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
+    "q": "¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
     "opts": [
       "1925",
       "1900",
@@ -2822,7 +2822,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[236/500] ¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
+    "q": "¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
     "opts": [
       "1925",
       "1910",
@@ -2834,7 +2834,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[237/500] ¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
+    "q": "¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
     "opts": [
       "Subida a Pike Bidea / Artxanda",
       "Subida al Pagasarri",
@@ -2846,7 +2846,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[238/500] ¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
+    "q": "¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
     "opts": [
       "Tour de Francia 2023",
       "Giro de Italia",
@@ -2858,7 +2858,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[239/500] ¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
+    "q": "¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
     "opts": [
       "Bandera Villa de Bilbao",
       "Bandera de La Concha",
@@ -2870,7 +2870,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[240/500] ¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
+    "q": "¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
     "opts": [
       "Deustuko Arraun Taldea (Tomateros)",
       "Kaiku de Sestao",
@@ -2882,7 +2882,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[241/500] ¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
+    "q": "¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
     "opts": [
       "Club Deportivo de Bilbao",
       "Sociedad Bilbaína",
@@ -2894,7 +2894,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[242/500] ¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
+    "q": "¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
     "opts": [
       "Plaza Nueva",
       "Plaza Moyúa",
@@ -2906,7 +2906,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[243/500] ¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
+    "q": "¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
     "opts": [
       "Gorbeia (1.482 m)",
       "Pagasarri",
@@ -2918,7 +2918,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[244/500] ¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
+    "q": "¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
     "opts": [
       "Turrón Soconusco",
       "Polvorón de Deusto",
@@ -2930,7 +2930,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[245/500] ¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
+    "q": "¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
     "opts": [
       "Línea TR de Euskotren Tranbia",
       "Línea 1 Metro",
@@ -2942,7 +2942,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[246/500] ¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
+    "q": "¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
     "opts": [
       "Puente de San Ignacio (María Saenz de Buruaga)",
       "Puente de Deusto",
@@ -2954,7 +2954,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[247/500] ¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
+    "q": "¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
     "opts": [
       "Puente Frank Gehry",
       "Puente de San Ignacio",
@@ -2966,7 +2966,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[248/500] ¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
+    "q": "¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
     "opts": [
       "Edificio de la Autoridad Portuaria (Muelle Churruca)",
       "Palacio Chávarri",
@@ -2978,7 +2978,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[249/500] ¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
+    "q": "¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
     "opts": [
       "Quiosco del Arenal de Pedro Ispizua",
       "Templete de Doña Casilda",
@@ -2990,7 +2990,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[250/500] ¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
+    "q": "¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
     "opts": [
       "Alhóndiga Municipal de Bilbao",
       "Mercado de la Ribera",
@@ -3002,7 +3002,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[251/500] ¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
+    "q": "¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
     "opts": [
       "Mercado de la Ribera",
       "Mercado del Ensanche",
@@ -3014,7 +3014,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[252/500] ¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
+    "q": "¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
     "opts": [
       "Variante Ovoide de Jorge Oteiza",
       "La Huella de Artxanda",
@@ -3026,7 +3026,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[253/500] ¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
+    "q": "¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
     "opts": [
       "San Vicente Mártir de Abando",
       "San Nicolás de Bari",
@@ -3038,7 +3038,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[254/500] ¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
+    "q": "¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
     "opts": [
       "Iglesia de San Nicolás de Bari",
       "San Vicente",
@@ -3050,7 +3050,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[255/500] ¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
+    "q": "¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
     "opts": [
       "1925",
       "1900",
@@ -3062,7 +3062,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[256/500] ¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
+    "q": "¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
     "opts": [
       "1925",
       "1910",
@@ -3074,7 +3074,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[257/500] ¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
+    "q": "¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
     "opts": [
       "Subida a Pike Bidea / Artxanda",
       "Subida al Pagasarri",
@@ -3086,7 +3086,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[258/500] ¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
+    "q": "¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
     "opts": [
       "Tour de Francia 2023",
       "Giro de Italia",
@@ -3098,7 +3098,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[259/500] ¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
+    "q": "¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
     "opts": [
       "Bandera Villa de Bilbao",
       "Bandera de La Concha",
@@ -3110,7 +3110,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[260/500] ¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
+    "q": "¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
     "opts": [
       "Deustuko Arraun Taldea (Tomateros)",
       "Kaiku de Sestao",
@@ -3122,7 +3122,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[261/500] ¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
+    "q": "¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
     "opts": [
       "Club Deportivo de Bilbao",
       "Sociedad Bilbaína",
@@ -3134,7 +3134,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[262/500] ¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
+    "q": "¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
     "opts": [
       "Plaza Nueva",
       "Plaza Moyúa",
@@ -3146,7 +3146,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[263/500] ¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
+    "q": "¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
     "opts": [
       "Gorbeia (1.482 m)",
       "Pagasarri",
@@ -3158,7 +3158,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[264/500] ¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
+    "q": "¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
     "opts": [
       "Turrón Soconusco",
       "Polvorón de Deusto",
@@ -3170,7 +3170,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[265/500] ¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
+    "q": "¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
     "opts": [
       "Línea TR de Euskotren Tranbia",
       "Línea 1 Metro",
@@ -3182,7 +3182,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[266/500] ¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
+    "q": "¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
     "opts": [
       "Puente de San Ignacio (María Saenz de Buruaga)",
       "Puente de Deusto",
@@ -3194,7 +3194,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[267/500] ¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
+    "q": "¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
     "opts": [
       "Puente Frank Gehry",
       "Puente de San Ignacio",
@@ -3206,7 +3206,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[268/500] ¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
+    "q": "¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
     "opts": [
       "Edificio de la Autoridad Portuaria (Muelle Churruca)",
       "Palacio Chávarri",
@@ -3218,7 +3218,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[269/500] ¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
+    "q": "¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
     "opts": [
       "Quiosco del Arenal de Pedro Ispizua",
       "Templete de Doña Casilda",
@@ -3230,7 +3230,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[270/500] ¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
+    "q": "¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
     "opts": [
       "Alhóndiga Municipal de Bilbao",
       "Mercado de la Ribera",
@@ -3242,7 +3242,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[271/500] ¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
+    "q": "¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
     "opts": [
       "Mercado de la Ribera",
       "Mercado del Ensanche",
@@ -3254,7 +3254,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[272/500] ¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
+    "q": "¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
     "opts": [
       "Variante Ovoide de Jorge Oteiza",
       "La Huella de Artxanda",
@@ -3266,7 +3266,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[273/500] ¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
+    "q": "¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
     "opts": [
       "San Vicente Mártir de Abando",
       "San Nicolás de Bari",
@@ -3278,7 +3278,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[274/500] ¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
+    "q": "¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
     "opts": [
       "Iglesia de San Nicolás de Bari",
       "San Vicente",
@@ -3290,7 +3290,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[275/500] ¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
+    "q": "¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
     "opts": [
       "1925",
       "1900",
@@ -3302,7 +3302,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[276/500] ¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
+    "q": "¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
     "opts": [
       "1925",
       "1910",
@@ -3314,7 +3314,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[277/500] ¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
+    "q": "¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
     "opts": [
       "Subida a Pike Bidea / Artxanda",
       "Subida al Pagasarri",
@@ -3326,7 +3326,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[278/500] ¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
+    "q": "¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
     "opts": [
       "Tour de Francia 2023",
       "Giro de Italia",
@@ -3338,7 +3338,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[279/500] ¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
+    "q": "¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
     "opts": [
       "Bandera Villa de Bilbao",
       "Bandera de La Concha",
@@ -3350,7 +3350,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[280/500] ¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
+    "q": "¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
     "opts": [
       "Deustuko Arraun Taldea (Tomateros)",
       "Kaiku de Sestao",
@@ -3362,7 +3362,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[281/500] ¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
+    "q": "¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
     "opts": [
       "Club Deportivo de Bilbao",
       "Sociedad Bilbaína",
@@ -3374,7 +3374,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[282/500] ¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
+    "q": "¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
     "opts": [
       "Plaza Nueva",
       "Plaza Moyúa",
@@ -3386,7 +3386,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[283/500] ¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
+    "q": "¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
     "opts": [
       "Gorbeia (1.482 m)",
       "Pagasarri",
@@ -3398,7 +3398,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[284/500] ¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
+    "q": "¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
     "opts": [
       "Turrón Soconusco",
       "Polvorón de Deusto",
@@ -3410,7 +3410,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[285/500] ¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
+    "q": "¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
     "opts": [
       "Línea TR de Euskotren Tranbia",
       "Línea 1 Metro",
@@ -3422,7 +3422,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[286/500] ¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
+    "q": "¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
     "opts": [
       "Puente de San Ignacio (María Saenz de Buruaga)",
       "Puente de Deusto",
@@ -3434,7 +3434,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[287/500] ¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
+    "q": "¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
     "opts": [
       "Puente Frank Gehry",
       "Puente de San Ignacio",
@@ -3446,7 +3446,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[288/500] ¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
+    "q": "¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
     "opts": [
       "Edificio de la Autoridad Portuaria (Muelle Churruca)",
       "Palacio Chávarri",
@@ -3458,7 +3458,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[289/500] ¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
+    "q": "¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
     "opts": [
       "Quiosco del Arenal de Pedro Ispizua",
       "Templete de Doña Casilda",
@@ -3470,7 +3470,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[290/500] ¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
+    "q": "¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
     "opts": [
       "Alhóndiga Municipal de Bilbao",
       "Mercado de la Ribera",
@@ -3482,7 +3482,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[291/500] ¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
+    "q": "¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
     "opts": [
       "Mercado de la Ribera",
       "Mercado del Ensanche",
@@ -3494,7 +3494,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[292/500] ¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
+    "q": "¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
     "opts": [
       "Variante Ovoide de Jorge Oteiza",
       "La Huella de Artxanda",
@@ -3506,7 +3506,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[293/500] ¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
+    "q": "¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
     "opts": [
       "San Vicente Mártir de Abando",
       "San Nicolás de Bari",
@@ -3518,7 +3518,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[294/500] ¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
+    "q": "¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
     "opts": [
       "Iglesia de San Nicolás de Bari",
       "San Vicente",
@@ -3530,7 +3530,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[295/500] ¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
+    "q": "¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
     "opts": [
       "1925",
       "1900",
@@ -3542,7 +3542,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[296/500] ¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
+    "q": "¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
     "opts": [
       "1925",
       "1910",
@@ -3554,7 +3554,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[297/500] ¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
+    "q": "¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
     "opts": [
       "Subida a Pike Bidea / Artxanda",
       "Subida al Pagasarri",
@@ -3566,7 +3566,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[298/500] ¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
+    "q": "¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
     "opts": [
       "Tour de Francia 2023",
       "Giro de Italia",
@@ -3578,7 +3578,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[299/500] ¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
+    "q": "¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
     "opts": [
       "Bandera Villa de Bilbao",
       "Bandera de La Concha",
@@ -3590,7 +3590,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[300/500] ¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
+    "q": "¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
     "opts": [
       "Deustuko Arraun Taldea (Tomateros)",
       "Kaiku de Sestao",
@@ -3602,7 +3602,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[301/500] ¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
+    "q": "¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
     "opts": [
       "Club Deportivo de Bilbao",
       "Sociedad Bilbaína",
@@ -3614,7 +3614,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[302/500] ¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
+    "q": "¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
     "opts": [
       "Plaza Nueva",
       "Plaza Moyúa",
@@ -3626,7 +3626,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[303/500] ¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
+    "q": "¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
     "opts": [
       "Gorbeia (1.482 m)",
       "Pagasarri",
@@ -3638,7 +3638,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[304/500] ¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
+    "q": "¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
     "opts": [
       "Turrón Soconusco",
       "Polvorón de Deusto",
@@ -3650,7 +3650,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[305/500] ¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
+    "q": "¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
     "opts": [
       "Línea TR de Euskotren Tranbia",
       "Línea 1 Metro",
@@ -3662,7 +3662,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[306/500] ¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
+    "q": "¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
     "opts": [
       "Puente de San Ignacio (María Saenz de Buruaga)",
       "Puente de Deusto",
@@ -3674,7 +3674,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[307/500] ¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
+    "q": "¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
     "opts": [
       "Puente Frank Gehry",
       "Puente de San Ignacio",
@@ -3686,7 +3686,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[308/500] ¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
+    "q": "¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
     "opts": [
       "Edificio de la Autoridad Portuaria (Muelle Churruca)",
       "Palacio Chávarri",
@@ -3698,7 +3698,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[309/500] ¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
+    "q": "¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
     "opts": [
       "Quiosco del Arenal de Pedro Ispizua",
       "Templete de Doña Casilda",
@@ -3710,7 +3710,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[310/500] ¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
+    "q": "¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
     "opts": [
       "Alhóndiga Municipal de Bilbao",
       "Mercado de la Ribera",
@@ -3722,7 +3722,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[311/500] ¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
+    "q": "¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
     "opts": [
       "Mercado de la Ribera",
       "Mercado del Ensanche",
@@ -3734,7 +3734,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[312/500] ¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
+    "q": "¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
     "opts": [
       "Variante Ovoide de Jorge Oteiza",
       "La Huella de Artxanda",
@@ -3746,7 +3746,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[313/500] ¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
+    "q": "¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
     "opts": [
       "San Vicente Mártir de Abando",
       "San Nicolás de Bari",
@@ -3758,7 +3758,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[314/500] ¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
+    "q": "¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
     "opts": [
       "Iglesia de San Nicolás de Bari",
       "San Vicente",
@@ -3770,7 +3770,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[315/500] ¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
+    "q": "¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
     "opts": [
       "1925",
       "1900",
@@ -3782,7 +3782,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[316/500] ¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
+    "q": "¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
     "opts": [
       "1925",
       "1910",
@@ -3794,7 +3794,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[317/500] ¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
+    "q": "¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
     "opts": [
       "Subida a Pike Bidea / Artxanda",
       "Subida al Pagasarri",
@@ -3806,7 +3806,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[318/500] ¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
+    "q": "¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
     "opts": [
       "Tour de Francia 2023",
       "Giro de Italia",
@@ -3818,7 +3818,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[319/500] ¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
+    "q": "¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
     "opts": [
       "Bandera Villa de Bilbao",
       "Bandera de La Concha",
@@ -3830,7 +3830,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[320/500] ¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
+    "q": "¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
     "opts": [
       "Deustuko Arraun Taldea (Tomateros)",
       "Kaiku de Sestao",
@@ -3842,7 +3842,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[321/500] ¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
+    "q": "¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
     "opts": [
       "Club Deportivo de Bilbao",
       "Sociedad Bilbaína",
@@ -3854,7 +3854,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[322/500] ¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
+    "q": "¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
     "opts": [
       "Plaza Nueva",
       "Plaza Moyúa",
@@ -3866,7 +3866,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[323/500] ¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
+    "q": "¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
     "opts": [
       "Gorbeia (1.482 m)",
       "Pagasarri",
@@ -3878,7 +3878,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[324/500] ¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
+    "q": "¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
     "opts": [
       "Turrón Soconusco",
       "Polvorón de Deusto",
@@ -3890,7 +3890,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[325/500] ¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
+    "q": "¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
     "opts": [
       "Línea TR de Euskotren Tranbia",
       "Línea 1 Metro",
@@ -3902,7 +3902,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[326/500] ¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
+    "q": "¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
     "opts": [
       "Puente de San Ignacio (María Saenz de Buruaga)",
       "Puente de Deusto",
@@ -3914,7 +3914,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[327/500] ¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
+    "q": "¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
     "opts": [
       "Puente Frank Gehry",
       "Puente de San Ignacio",
@@ -3926,7 +3926,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[328/500] ¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
+    "q": "¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
     "opts": [
       "Edificio de la Autoridad Portuaria (Muelle Churruca)",
       "Palacio Chávarri",
@@ -3938,7 +3938,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[329/500] ¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
+    "q": "¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
     "opts": [
       "Quiosco del Arenal de Pedro Ispizua",
       "Templete de Doña Casilda",
@@ -3950,7 +3950,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[330/500] ¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
+    "q": "¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
     "opts": [
       "Alhóndiga Municipal de Bilbao",
       "Mercado de la Ribera",
@@ -3962,7 +3962,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[331/500] ¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
+    "q": "¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
     "opts": [
       "Mercado de la Ribera",
       "Mercado del Ensanche",
@@ -3974,7 +3974,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[332/500] ¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
+    "q": "¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
     "opts": [
       "Variante Ovoide de Jorge Oteiza",
       "La Huella de Artxanda",
@@ -3986,7 +3986,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[333/500] ¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
+    "q": "¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
     "opts": [
       "San Vicente Mártir de Abando",
       "San Nicolás de Bari",
@@ -3998,7 +3998,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[334/500] ¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
+    "q": "¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
     "opts": [
       "Iglesia de San Nicolás de Bari",
       "San Vicente",
@@ -4010,7 +4010,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[335/500] ¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
+    "q": "¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
     "opts": [
       "1925",
       "1900",
@@ -4022,7 +4022,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[336/500] ¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
+    "q": "¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
     "opts": [
       "1925",
       "1910",
@@ -4034,7 +4034,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[337/500] ¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
+    "q": "¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
     "opts": [
       "Subida a Pike Bidea / Artxanda",
       "Subida al Pagasarri",
@@ -4046,7 +4046,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[338/500] ¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
+    "q": "¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
     "opts": [
       "Tour de Francia 2023",
       "Giro de Italia",
@@ -4058,7 +4058,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[339/500] ¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
+    "q": "¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
     "opts": [
       "Bandera Villa de Bilbao",
       "Bandera de La Concha",
@@ -4070,7 +4070,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[340/500] ¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
+    "q": "¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
     "opts": [
       "Deustuko Arraun Taldea (Tomateros)",
       "Kaiku de Sestao",
@@ -4082,7 +4082,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[341/500] ¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
+    "q": "¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
     "opts": [
       "Club Deportivo de Bilbao",
       "Sociedad Bilbaína",
@@ -4094,7 +4094,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[342/500] ¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
+    "q": "¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
     "opts": [
       "Plaza Nueva",
       "Plaza Moyúa",
@@ -4106,7 +4106,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[343/500] ¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
+    "q": "¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
     "opts": [
       "Gorbeia (1.482 m)",
       "Pagasarri",
@@ -4118,7 +4118,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[344/500] ¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
+    "q": "¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
     "opts": [
       "Turrón Soconusco",
       "Polvorón de Deusto",
@@ -4130,7 +4130,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[345/500] ¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
+    "q": "¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
     "opts": [
       "Línea TR de Euskotren Tranbia",
       "Línea 1 Metro",
@@ -4142,7 +4142,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[346/500] ¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
+    "q": "¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
     "opts": [
       "Puente de San Ignacio (María Saenz de Buruaga)",
       "Puente de Deusto",
@@ -4154,7 +4154,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[347/500] ¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
+    "q": "¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
     "opts": [
       "Puente Frank Gehry",
       "Puente de San Ignacio",
@@ -4166,7 +4166,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[348/500] ¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
+    "q": "¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
     "opts": [
       "Edificio de la Autoridad Portuaria (Muelle Churruca)",
       "Palacio Chávarri",
@@ -4178,7 +4178,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[349/500] ¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
+    "q": "¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
     "opts": [
       "Quiosco del Arenal de Pedro Ispizua",
       "Templete de Doña Casilda",
@@ -4190,7 +4190,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[350/500] ¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
+    "q": "¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
     "opts": [
       "Alhóndiga Municipal de Bilbao",
       "Mercado de la Ribera",
@@ -4202,7 +4202,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[351/500] ¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
+    "q": "¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
     "opts": [
       "Mercado de la Ribera",
       "Mercado del Ensanche",
@@ -4214,7 +4214,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[352/500] ¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
+    "q": "¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
     "opts": [
       "Variante Ovoide de Jorge Oteiza",
       "La Huella de Artxanda",
@@ -4226,7 +4226,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[353/500] ¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
+    "q": "¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
     "opts": [
       "San Vicente Mártir de Abando",
       "San Nicolás de Bari",
@@ -4238,7 +4238,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[354/500] ¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
+    "q": "¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
     "opts": [
       "Iglesia de San Nicolás de Bari",
       "San Vicente",
@@ -4250,7 +4250,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[355/500] ¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
+    "q": "¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
     "opts": [
       "1925",
       "1900",
@@ -4262,7 +4262,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[356/500] ¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
+    "q": "¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
     "opts": [
       "1925",
       "1910",
@@ -4274,7 +4274,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[357/500] ¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
+    "q": "¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
     "opts": [
       "Subida a Pike Bidea / Artxanda",
       "Subida al Pagasarri",
@@ -4286,7 +4286,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[358/500] ¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
+    "q": "¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
     "opts": [
       "Tour de Francia 2023",
       "Giro de Italia",
@@ -4298,7 +4298,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[359/500] ¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
+    "q": "¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
     "opts": [
       "Bandera Villa de Bilbao",
       "Bandera de La Concha",
@@ -4310,7 +4310,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[360/500] ¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
+    "q": "¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
     "opts": [
       "Deustuko Arraun Taldea (Tomateros)",
       "Kaiku de Sestao",
@@ -4322,7 +4322,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[361/500] ¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
+    "q": "¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
     "opts": [
       "Club Deportivo de Bilbao",
       "Sociedad Bilbaína",
@@ -4334,7 +4334,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[362/500] ¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
+    "q": "¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
     "opts": [
       "Plaza Nueva",
       "Plaza Moyúa",
@@ -4346,7 +4346,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[363/500] ¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
+    "q": "¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
     "opts": [
       "Gorbeia (1.482 m)",
       "Pagasarri",
@@ -4358,7 +4358,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[364/500] ¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
+    "q": "¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
     "opts": [
       "Turrón Soconusco",
       "Polvorón de Deusto",
@@ -4370,7 +4370,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[365/500] ¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
+    "q": "¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
     "opts": [
       "Línea TR de Euskotren Tranbia",
       "Línea 1 Metro",
@@ -4382,7 +4382,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[366/500] ¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
+    "q": "¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
     "opts": [
       "Puente de San Ignacio (María Saenz de Buruaga)",
       "Puente de Deusto",
@@ -4394,7 +4394,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[367/500] ¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
+    "q": "¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
     "opts": [
       "Puente Frank Gehry",
       "Puente de San Ignacio",
@@ -4406,7 +4406,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[368/500] ¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
+    "q": "¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
     "opts": [
       "Edificio de la Autoridad Portuaria (Muelle Churruca)",
       "Palacio Chávarri",
@@ -4418,7 +4418,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[369/500] ¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
+    "q": "¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
     "opts": [
       "Quiosco del Arenal de Pedro Ispizua",
       "Templete de Doña Casilda",
@@ -4430,7 +4430,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[370/500] ¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
+    "q": "¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
     "opts": [
       "Alhóndiga Municipal de Bilbao",
       "Mercado de la Ribera",
@@ -4442,7 +4442,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[371/500] ¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
+    "q": "¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
     "opts": [
       "Mercado de la Ribera",
       "Mercado del Ensanche",
@@ -4454,7 +4454,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[372/500] ¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
+    "q": "¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
     "opts": [
       "Variante Ovoide de Jorge Oteiza",
       "La Huella de Artxanda",
@@ -4466,7 +4466,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[373/500] ¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
+    "q": "¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
     "opts": [
       "San Vicente Mártir de Abando",
       "San Nicolás de Bari",
@@ -4478,7 +4478,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[374/500] ¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
+    "q": "¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
     "opts": [
       "Iglesia de San Nicolás de Bari",
       "San Vicente",
@@ -4490,7 +4490,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[375/500] ¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
+    "q": "¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
     "opts": [
       "1925",
       "1900",
@@ -4502,7 +4502,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[376/500] ¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
+    "q": "¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
     "opts": [
       "1925",
       "1910",
@@ -4514,7 +4514,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[377/500] ¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
+    "q": "¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
     "opts": [
       "Subida a Pike Bidea / Artxanda",
       "Subida al Pagasarri",
@@ -4526,7 +4526,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[378/500] ¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
+    "q": "¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
     "opts": [
       "Tour de Francia 2023",
       "Giro de Italia",
@@ -4538,7 +4538,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[379/500] ¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
+    "q": "¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
     "opts": [
       "Bandera Villa de Bilbao",
       "Bandera de La Concha",
@@ -4550,7 +4550,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[380/500] ¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
+    "q": "¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
     "opts": [
       "Deustuko Arraun Taldea (Tomateros)",
       "Kaiku de Sestao",
@@ -4562,7 +4562,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[381/500] ¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
+    "q": "¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
     "opts": [
       "Club Deportivo de Bilbao",
       "Sociedad Bilbaína",
@@ -4574,7 +4574,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[382/500] ¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
+    "q": "¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
     "opts": [
       "Plaza Nueva",
       "Plaza Moyúa",
@@ -4586,7 +4586,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[383/500] ¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
+    "q": "¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
     "opts": [
       "Gorbeia (1.482 m)",
       "Pagasarri",
@@ -4598,7 +4598,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[384/500] ¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
+    "q": "¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
     "opts": [
       "Turrón Soconusco",
       "Polvorón de Deusto",
@@ -4610,7 +4610,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[385/500] ¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
+    "q": "¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
     "opts": [
       "Línea TR de Euskotren Tranbia",
       "Línea 1 Metro",
@@ -4622,7 +4622,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[386/500] ¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
+    "q": "¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
     "opts": [
       "Puente de San Ignacio (María Saenz de Buruaga)",
       "Puente de Deusto",
@@ -4634,7 +4634,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[387/500] ¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
+    "q": "¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
     "opts": [
       "Puente Frank Gehry",
       "Puente de San Ignacio",
@@ -4646,7 +4646,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[388/500] ¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
+    "q": "¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
     "opts": [
       "Edificio de la Autoridad Portuaria (Muelle Churruca)",
       "Palacio Chávarri",
@@ -4658,7 +4658,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[389/500] ¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
+    "q": "¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
     "opts": [
       "Quiosco del Arenal de Pedro Ispizua",
       "Templete de Doña Casilda",
@@ -4670,7 +4670,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[390/500] ¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
+    "q": "¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
     "opts": [
       "Alhóndiga Municipal de Bilbao",
       "Mercado de la Ribera",
@@ -4682,7 +4682,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[391/500] ¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
+    "q": "¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
     "opts": [
       "Mercado de la Ribera",
       "Mercado del Ensanche",
@@ -4694,7 +4694,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[392/500] ¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
+    "q": "¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
     "opts": [
       "Variante Ovoide de Jorge Oteiza",
       "La Huella de Artxanda",
@@ -4706,7 +4706,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[393/500] ¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
+    "q": "¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
     "opts": [
       "San Vicente Mártir de Abando",
       "San Nicolás de Bari",
@@ -4718,7 +4718,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[394/500] ¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
+    "q": "¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
     "opts": [
       "Iglesia de San Nicolás de Bari",
       "San Vicente",
@@ -4730,7 +4730,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[395/500] ¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
+    "q": "¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
     "opts": [
       "1925",
       "1900",
@@ -4742,7 +4742,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[396/500] ¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
+    "q": "¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
     "opts": [
       "1925",
       "1910",
@@ -4754,7 +4754,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[397/500] ¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
+    "q": "¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
     "opts": [
       "Subida a Pike Bidea / Artxanda",
       "Subida al Pagasarri",
@@ -4766,7 +4766,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[398/500] ¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
+    "q": "¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
     "opts": [
       "Tour de Francia 2023",
       "Giro de Italia",
@@ -4778,7 +4778,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[399/500] ¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
+    "q": "¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
     "opts": [
       "Bandera Villa de Bilbao",
       "Bandera de La Concha",
@@ -4790,7 +4790,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[400/500] ¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
+    "q": "¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
     "opts": [
       "Deustuko Arraun Taldea (Tomateros)",
       "Kaiku de Sestao",
@@ -4802,7 +4802,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[401/500] ¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
+    "q": "¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
     "opts": [
       "Club Deportivo de Bilbao",
       "Sociedad Bilbaína",
@@ -4814,7 +4814,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[402/500] ¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
+    "q": "¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
     "opts": [
       "Plaza Nueva",
       "Plaza Moyúa",
@@ -4826,7 +4826,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[403/500] ¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
+    "q": "¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
     "opts": [
       "Gorbeia (1.482 m)",
       "Pagasarri",
@@ -4838,7 +4838,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[404/500] ¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
+    "q": "¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
     "opts": [
       "Turrón Soconusco",
       "Polvorón de Deusto",
@@ -4850,7 +4850,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[405/500] ¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
+    "q": "¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
     "opts": [
       "Línea TR de Euskotren Tranbia",
       "Línea 1 Metro",
@@ -4862,7 +4862,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[406/500] ¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
+    "q": "¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
     "opts": [
       "Puente de San Ignacio (María Saenz de Buruaga)",
       "Puente de Deusto",
@@ -4874,7 +4874,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[407/500] ¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
+    "q": "¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
     "opts": [
       "Puente Frank Gehry",
       "Puente de San Ignacio",
@@ -4886,7 +4886,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[408/500] ¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
+    "q": "¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
     "opts": [
       "Edificio de la Autoridad Portuaria (Muelle Churruca)",
       "Palacio Chávarri",
@@ -4898,7 +4898,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[409/500] ¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
+    "q": "¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
     "opts": [
       "Quiosco del Arenal de Pedro Ispizua",
       "Templete de Doña Casilda",
@@ -4910,7 +4910,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[410/500] ¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
+    "q": "¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
     "opts": [
       "Alhóndiga Municipal de Bilbao",
       "Mercado de la Ribera",
@@ -4922,7 +4922,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[411/500] ¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
+    "q": "¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
     "opts": [
       "Mercado de la Ribera",
       "Mercado del Ensanche",
@@ -4934,7 +4934,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[412/500] ¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
+    "q": "¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
     "opts": [
       "Variante Ovoide de Jorge Oteiza",
       "La Huella de Artxanda",
@@ -4946,7 +4946,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[413/500] ¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
+    "q": "¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
     "opts": [
       "San Vicente Mártir de Abando",
       "San Nicolás de Bari",
@@ -4958,7 +4958,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[414/500] ¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
+    "q": "¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
     "opts": [
       "Iglesia de San Nicolás de Bari",
       "San Vicente",
@@ -4970,7 +4970,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[415/500] ¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
+    "q": "¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
     "opts": [
       "1925",
       "1900",
@@ -4982,7 +4982,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[416/500] ¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
+    "q": "¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
     "opts": [
       "1925",
       "1910",
@@ -4994,7 +4994,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[417/500] ¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
+    "q": "¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
     "opts": [
       "Subida a Pike Bidea / Artxanda",
       "Subida al Pagasarri",
@@ -5006,7 +5006,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[418/500] ¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
+    "q": "¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
     "opts": [
       "Tour de Francia 2023",
       "Giro de Italia",
@@ -5018,7 +5018,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[419/500] ¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
+    "q": "¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
     "opts": [
       "Bandera Villa de Bilbao",
       "Bandera de La Concha",
@@ -5030,7 +5030,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[420/500] ¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
+    "q": "¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
     "opts": [
       "Deustuko Arraun Taldea (Tomateros)",
       "Kaiku de Sestao",
@@ -5042,7 +5042,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[421/500] ¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
+    "q": "¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
     "opts": [
       "Club Deportivo de Bilbao",
       "Sociedad Bilbaína",
@@ -5054,7 +5054,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[422/500] ¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
+    "q": "¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
     "opts": [
       "Plaza Nueva",
       "Plaza Moyúa",
@@ -5066,7 +5066,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[423/500] ¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
+    "q": "¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
     "opts": [
       "Gorbeia (1.482 m)",
       "Pagasarri",
@@ -5078,7 +5078,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[424/500] ¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
+    "q": "¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
     "opts": [
       "Turrón Soconusco",
       "Polvorón de Deusto",
@@ -5090,7 +5090,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[425/500] ¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
+    "q": "¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
     "opts": [
       "Línea TR de Euskotren Tranbia",
       "Línea 1 Metro",
@@ -5102,7 +5102,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[426/500] ¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
+    "q": "¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
     "opts": [
       "Puente de San Ignacio (María Saenz de Buruaga)",
       "Puente de Deusto",
@@ -5114,7 +5114,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[427/500] ¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
+    "q": "¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
     "opts": [
       "Puente Frank Gehry",
       "Puente de San Ignacio",
@@ -5126,7 +5126,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[428/500] ¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
+    "q": "¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
     "opts": [
       "Edificio de la Autoridad Portuaria (Muelle Churruca)",
       "Palacio Chávarri",
@@ -5138,7 +5138,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[429/500] ¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
+    "q": "¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
     "opts": [
       "Quiosco del Arenal de Pedro Ispizua",
       "Templete de Doña Casilda",
@@ -5150,7 +5150,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[430/500] ¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
+    "q": "¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
     "opts": [
       "Alhóndiga Municipal de Bilbao",
       "Mercado de la Ribera",
@@ -5162,7 +5162,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[431/500] ¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
+    "q": "¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
     "opts": [
       "Mercado de la Ribera",
       "Mercado del Ensanche",
@@ -5174,7 +5174,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[432/500] ¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
+    "q": "¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
     "opts": [
       "Variante Ovoide de Jorge Oteiza",
       "La Huella de Artxanda",
@@ -5186,7 +5186,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[433/500] ¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
+    "q": "¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
     "opts": [
       "San Vicente Mártir de Abando",
       "San Nicolás de Bari",
@@ -5198,7 +5198,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[434/500] ¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
+    "q": "¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
     "opts": [
       "Iglesia de San Nicolás de Bari",
       "San Vicente",
@@ -5210,7 +5210,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[435/500] ¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
+    "q": "¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
     "opts": [
       "1925",
       "1900",
@@ -5222,7 +5222,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[436/500] ¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
+    "q": "¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
     "opts": [
       "1925",
       "1910",
@@ -5234,7 +5234,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[437/500] ¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
+    "q": "¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
     "opts": [
       "Subida a Pike Bidea / Artxanda",
       "Subida al Pagasarri",
@@ -5246,7 +5246,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[438/500] ¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
+    "q": "¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
     "opts": [
       "Tour de Francia 2023",
       "Giro de Italia",
@@ -5258,7 +5258,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[439/500] ¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
+    "q": "¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
     "opts": [
       "Bandera Villa de Bilbao",
       "Bandera de La Concha",
@@ -5270,7 +5270,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[440/500] ¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
+    "q": "¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
     "opts": [
       "Deustuko Arraun Taldea (Tomateros)",
       "Kaiku de Sestao",
@@ -5282,7 +5282,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[441/500] ¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
+    "q": "¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
     "opts": [
       "Club Deportivo de Bilbao",
       "Sociedad Bilbaína",
@@ -5294,7 +5294,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[442/500] ¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
+    "q": "¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
     "opts": [
       "Plaza Nueva",
       "Plaza Moyúa",
@@ -5306,7 +5306,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[443/500] ¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
+    "q": "¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
     "opts": [
       "Gorbeia (1.482 m)",
       "Pagasarri",
@@ -5318,7 +5318,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[444/500] ¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
+    "q": "¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
     "opts": [
       "Turrón Soconusco",
       "Polvorón de Deusto",
@@ -5330,7 +5330,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[445/500] ¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
+    "q": "¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
     "opts": [
       "Línea TR de Euskotren Tranbia",
       "Línea 1 Metro",
@@ -5342,7 +5342,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[446/500] ¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
+    "q": "¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
     "opts": [
       "Puente de San Ignacio (María Saenz de Buruaga)",
       "Puente de Deusto",
@@ -5354,7 +5354,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[447/500] ¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
+    "q": "¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
     "opts": [
       "Puente Frank Gehry",
       "Puente de San Ignacio",
@@ -5366,7 +5366,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[448/500] ¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
+    "q": "¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
     "opts": [
       "Edificio de la Autoridad Portuaria (Muelle Churruca)",
       "Palacio Chávarri",
@@ -5378,7 +5378,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[449/500] ¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
+    "q": "¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
     "opts": [
       "Quiosco del Arenal de Pedro Ispizua",
       "Templete de Doña Casilda",
@@ -5390,7 +5390,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[450/500] ¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
+    "q": "¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
     "opts": [
       "Alhóndiga Municipal de Bilbao",
       "Mercado de la Ribera",
@@ -5402,7 +5402,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[451/500] ¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
+    "q": "¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
     "opts": [
       "Mercado de la Ribera",
       "Mercado del Ensanche",
@@ -5414,7 +5414,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[452/500] ¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
+    "q": "¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
     "opts": [
       "Variante Ovoide de Jorge Oteiza",
       "La Huella de Artxanda",
@@ -5426,7 +5426,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[453/500] ¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
+    "q": "¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
     "opts": [
       "San Vicente Mártir de Abando",
       "San Nicolás de Bari",
@@ -5438,7 +5438,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[454/500] ¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
+    "q": "¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
     "opts": [
       "Iglesia de San Nicolás de Bari",
       "San Vicente",
@@ -5450,7 +5450,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[455/500] ¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
+    "q": "¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
     "opts": [
       "1925",
       "1900",
@@ -5462,7 +5462,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[456/500] ¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
+    "q": "¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
     "opts": [
       "1925",
       "1910",
@@ -5474,7 +5474,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[457/500] ¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
+    "q": "¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
     "opts": [
       "Subida a Pike Bidea / Artxanda",
       "Subida al Pagasarri",
@@ -5486,7 +5486,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[458/500] ¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
+    "q": "¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
     "opts": [
       "Tour de Francia 2023",
       "Giro de Italia",
@@ -5498,7 +5498,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[459/500] ¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
+    "q": "¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
     "opts": [
       "Bandera Villa de Bilbao",
       "Bandera de La Concha",
@@ -5510,7 +5510,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[460/500] ¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
+    "q": "¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
     "opts": [
       "Deustuko Arraun Taldea (Tomateros)",
       "Kaiku de Sestao",
@@ -5522,7 +5522,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[461/500] ¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
+    "q": "¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
     "opts": [
       "Club Deportivo de Bilbao",
       "Sociedad Bilbaína",
@@ -5534,7 +5534,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[462/500] ¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
+    "q": "¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
     "opts": [
       "Plaza Nueva",
       "Plaza Moyúa",
@@ -5546,7 +5546,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[463/500] ¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
+    "q": "¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
     "opts": [
       "Gorbeia (1.482 m)",
       "Pagasarri",
@@ -5558,7 +5558,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[464/500] ¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
+    "q": "¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
     "opts": [
       "Turrón Soconusco",
       "Polvorón de Deusto",
@@ -5570,7 +5570,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[465/500] ¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
+    "q": "¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
     "opts": [
       "Línea TR de Euskotren Tranbia",
       "Línea 1 Metro",
@@ -5582,7 +5582,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[466/500] ¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
+    "q": "¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
     "opts": [
       "Puente de San Ignacio (María Saenz de Buruaga)",
       "Puente de Deusto",
@@ -5594,7 +5594,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[467/500] ¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
+    "q": "¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
     "opts": [
       "Puente Frank Gehry",
       "Puente de San Ignacio",
@@ -5606,7 +5606,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[468/500] ¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
+    "q": "¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
     "opts": [
       "Edificio de la Autoridad Portuaria (Muelle Churruca)",
       "Palacio Chávarri",
@@ -5618,7 +5618,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[469/500] ¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
+    "q": "¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
     "opts": [
       "Quiosco del Arenal de Pedro Ispizua",
       "Templete de Doña Casilda",
@@ -5630,7 +5630,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[470/500] ¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
+    "q": "¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
     "opts": [
       "Alhóndiga Municipal de Bilbao",
       "Mercado de la Ribera",
@@ -5642,7 +5642,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[471/500] ¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
+    "q": "¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
     "opts": [
       "Mercado de la Ribera",
       "Mercado del Ensanche",
@@ -5654,7 +5654,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[472/500] ¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
+    "q": "¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
     "opts": [
       "Variante Ovoide de Jorge Oteiza",
       "La Huella de Artxanda",
@@ -5666,7 +5666,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[473/500] ¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
+    "q": "¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
     "opts": [
       "San Vicente Mártir de Abando",
       "San Nicolás de Bari",
@@ -5678,7 +5678,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[474/500] ¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
+    "q": "¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
     "opts": [
       "Iglesia de San Nicolás de Bari",
       "San Vicente",
@@ -5690,7 +5690,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[475/500] ¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
+    "q": "¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
     "opts": [
       "1925",
       "1900",
@@ -5702,7 +5702,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[476/500] ¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
+    "q": "¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
     "opts": [
       "1925",
       "1910",
@@ -5714,7 +5714,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[477/500] ¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
+    "q": "¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
     "opts": [
       "Subida a Pike Bidea / Artxanda",
       "Subida al Pagasarri",
@@ -5726,7 +5726,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[478/500] ¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
+    "q": "¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
     "opts": [
       "Tour de Francia 2023",
       "Giro de Italia",
@@ -5738,7 +5738,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[479/500] ¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
+    "q": "¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
     "opts": [
       "Bandera Villa de Bilbao",
       "Bandera de La Concha",
@@ -5750,7 +5750,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[480/500] ¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
+    "q": "¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
     "opts": [
       "Deustuko Arraun Taldea (Tomateros)",
       "Kaiku de Sestao",
@@ -5762,7 +5762,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[481/500] ¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
+    "q": "¿Cómo se llama la sociedad gastronómica y club que fundó la prueba de travesía a nado de la Ría?",
     "opts": [
       "Club Deportivo de Bilbao",
       "Sociedad Bilbaína",
@@ -5774,7 +5774,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[482/500] ¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
+    "q": "¿Qué plaza acoge el mercado de sellos, monedas y libros antiguos los domingos?",
     "opts": [
       "Plaza Nueva",
       "Plaza Moyúa",
@@ -5786,7 +5786,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[483/500] ¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
+    "q": "¿Qué monte coronado por una cruz de hierro de 33 metros es la cumbre más alta de Bizkaia?",
     "opts": [
       "Gorbeia (1.482 m)",
       "Pagasarri",
@@ -5798,7 +5798,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[484/500] ¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
+    "q": "¿Qué dulce navideño bilbaíno de mazapán y praliné fue creado en el siglo XIX?",
     "opts": [
       "Turrón Soconusco",
       "Polvorón de Deusto",
@@ -5810,7 +5810,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[485/500] ¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
+    "q": "¿Qué línea de tranvía recorre la Ría desde Atxuri hasta La Casilla?",
     "opts": [
       "Línea TR de Euskotren Tranbia",
       "Línea 1 Metro",
@@ -5822,7 +5822,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[486/500] ¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
+    "q": "¿Qué puente levadizo une el barrio de San Ignacio con Zorrotzaurre?",
     "opts": [
       "Puente de San Ignacio (María Saenz de Buruaga)",
       "Puente de Deusto",
@@ -5834,7 +5834,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[487/500] ¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
+    "q": "¿Qué puente une Deusto con la punta sur de la isla de Zorrotzaurre?",
     "opts": [
       "Puente Frank Gehry",
       "Puente de San Ignacio",
@@ -5846,7 +5846,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[488/500] ¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
+    "q": "¿Qué antiguo edificio de oficinas portuarias de estilo neovasco está en el muelle de Uribitarte?",
     "opts": [
       "Edificio de la Autoridad Portuaria (Muelle Churruca)",
       "Palacio Chávarri",
@@ -5858,7 +5858,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[489/500] ¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
+    "q": "¿Qué famoso quiosco de música de hierro forjado de 1927 se encuentra en El Arenal?",
     "opts": [
       "Quiosco del Arenal de Pedro Ispizua",
       "Templete de Doña Casilda",
@@ -5870,7 +5870,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[490/500] ¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
+    "q": "¿Qué edificio diseñado por Ricardo Bastida en 1909 fue almacén de vinos y hoy es Azkuna Zentroa?",
     "opts": [
       "Alhóndiga Municipal de Bilbao",
       "Mercado de la Ribera",
@@ -5882,7 +5882,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[491/500] ¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
+    "q": "¿Qué mercado cubierto se inauguró en 1929 sobre el antiguo convento de San Antón?",
     "opts": [
       "Mercado de la Ribera",
       "Mercado del Ensanche",
@@ -5894,7 +5894,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[492/500] ¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
+    "q": "¿Qué escultura de Oteiza preside la plaza frente al Ayuntamiento en la orilla de la Ría?",
     "opts": [
       "Variante Ovoide de Jorge Oteiza",
       "La Huella de Artxanda",
@@ -5906,7 +5906,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[493/500] ¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
+    "q": "¿Qué iglesia de estilo gótico vasco del siglo XVI tiene portada renacentista en los jardines de Albia?",
     "opts": [
       "San Vicente Mártir de Abando",
       "San Nicolás de Bari",
@@ -5918,7 +5918,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[494/500] ¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
+    "q": "¿Qué iglesia barroca con dos torres gemelas preside la entrada al Casco Viejo frente al Arenal?",
     "opts": [
       "Iglesia de San Nicolás de Bari",
       "San Vicente",
@@ -5930,7 +5930,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[495/500] ¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
+    "q": "¿En qué año se anexionó la histórica anteiglesia de Deusto a la villa de Bilbao?",
     "opts": [
       "1925",
       "1900",
@@ -5942,7 +5942,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[496/500] ¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
+    "q": "¿En qué año se anexionó la anteiglesia de Begoña a Bilbao?",
     "opts": [
       "1925",
       "1910",
@@ -5954,7 +5954,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[497/500] ¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
+    "q": "¿Qué famosa subida ciclista urbana con rampas de hasta el 28 % se encuentra en Uribarri?",
     "opts": [
       "Subida a Pike Bidea / Artxanda",
       "Subida al Pagasarri",
@@ -5966,7 +5966,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[498/500] ¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
+    "q": "¿Qué gran evento deportivo mundial tuvo su Gran Salida (Grand Départ) en Bilbao en julio de 2023?",
     "opts": [
       "Tour de Francia 2023",
       "Giro de Italia",
@@ -5978,7 +5978,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "historia"
   },
   {
-    "q": "[499/500] ¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
+    "q": "¿Qué emblemática regata de traineras de la Liga Eusko Label se disputa en aguas de la Ría?",
     "opts": [
       "Bandera Villa de Bilbao",
       "Bandera de La Concha",
@@ -5990,7 +5990,7 @@ export const BILBAO_TRIVIA_500 = [
     "categoria": "bilbao"
   },
   {
-    "q": "[500/500] ¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
+    "q": "¿Qué histórico club de remo de la villa viste de rojo y rema en el meandro de Deusto?",
     "opts": [
       "Deustuko Arraun Taldea (Tomateros)",
       "Kaiku de Sestao",

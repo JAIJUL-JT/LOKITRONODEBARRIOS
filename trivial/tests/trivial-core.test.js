@@ -59,9 +59,9 @@ test('la ficha empieza en el barrio 1 y avanza con la suma', () => {
   assert.deepEqual(game.lastRoll, { dice: [1, 1], total: 2 });
 });
 
-test('el tablero da la vuelta al pasar del barrio 52', () => {
-  assert.equal(movePosition(50, 5), 3);
-  assert.equal(movePosition(51, 1), 0);
+test('el tablero da la vuelta al pasar del barrio 40', () => {
+  assert.equal(movePosition(38, 5), 3);
+  assert.equal(movePosition(39, 1), 0);
   assert.equal(movePosition(0, 12), 12);
 });
 
@@ -118,6 +118,32 @@ test('un barrio completado no vuelve a preguntar', () => {
   assert.equal(result.state.phase, 'board');
 });
 
+test('las preguntas generales no se repiten entre barrios en la misma partida', () => {
+  let game = createTrivialGame();
+  const seen = new Set();
+
+  for (let i = 0; i < 4; i++) {
+    game.position = i;
+    game.aciertos[i] = 0;
+    const bank = questions(20).map((q) => ({ ...q, q: `${q.q} del barrio ${i}` }));
+    const result = beginRound3(game, bank, rngFrom(40 + i));
+    game = result.state;
+
+    for (const question of result.questions) {
+      if (question.q.startsWith('bilbao') || question.q.startsWith('historia')) {
+        assert.ok(!seen.has(question.q), `pregunta repetida: ${question.q}`);
+        seen.add(question.q);
+      }
+    }
+
+    while (game.phase === 'questions') {
+      game = answerQuestion(game, true).state;
+    }
+  }
+
+  assert.ok(seen.size >= 6);
+});
+
 test('las preguntas no se repiten dentro del mismo barrio hasta agotar el banco', () => {
   let game = createTrivialGame();
   const bank = questions(20);
@@ -149,7 +175,7 @@ test('las opciones se barajan sin perder la respuesta correcta', () => {
   assert.deepEqual([...shuffled.opts].sort(), [...original.opts].sort());
 });
 
-test('52 pintxos completan la partida con victoria', () => {
+test('40 pintxos completan la partida con victoria', () => {
   let game = createTrivialGame();
   game.pintxos = Array.from({ length: TOTAL_BARRIOS - 1 }, (_, i) => i);
   game.aciertos[TOTAL_BARRIOS - 1] = 4;

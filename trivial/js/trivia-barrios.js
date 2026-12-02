@@ -1,5 +1,5 @@
 // Generado automáticamente desde el dataset de barrios de Bilbao.
-// 52 barrios x 20 preguntas = 1.040 preguntas. No editar a mano.
+// 40 barrios y 800 preguntas. No editar a mano.
 // Cada pregunta incluye fuente y fuenteTitulo; no hay preguntas de lemas, pintxos ni descripciones editoriales.
 export const BARRIOS_TRIVIA = [
  {
@@ -126,7 +126,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Zurbaran",
      "San Pedro de Deusto",
-     "Monte Caramelo",
+     "Masustegi-Monte Caramelo-Monte Caramelo",
      "Castaños"
     ],
     "ans": 1,
@@ -152,7 +152,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao está «Plaza de San Felicísimo»?",
     "opts": [
-     "Zorrotza",
+     "Zorroza",
      "Indautxu",
      "San Pedro de Deusto",
      "Ciudad Jardín"
@@ -182,7 +182,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Solokoetxe",
      "San Pedro de Deusto",
-     "Masustegi",
+     "Masustegi-Monte Caramelo",
      "Abando"
     ],
     "ans": 1,
@@ -259,9 +259,9 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué barrio de Bilbao está «Parque de Bidarte»?",
     "opts": [
      "Solokoetxe",
-     "Ribera de Deusto",
+     "La Ribera",
      "San Pedro de Deusto",
-     "Zorrotza"
+     "Zorroza"
     ],
     "ans": 2,
     "info": "«Parque de Bidarte» pertenece a San Pedro de Deusto.",
@@ -272,7 +272,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué distrito se encuentra el hito «Iglesia de San Pedro de Deusto, gótico vasco y núcleo originario de la anteiglesia»?",
     "opts": [
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Deustu",
      "Begoña",
      "Errekalde"
@@ -405,7 +405,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Larraskitu",
      "Arangoiti",
-     "Monte Caramelo",
+     "Masustegi-Monte Caramelo-Monte Caramelo",
      "San Francisco"
     ],
     "ans": 1,
@@ -460,7 +460,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Qué otro barrio pertenece al mismo distrito que Arangoiti?",
     "opts": [
      "Zabala",
-     "Iturralde",
+     "Iturrialde",
      "San Pedro de Deusto",
      "Otxarkoaga"
     ],
@@ -513,7 +513,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Memoria del antiguo barrio y caseríos de Goiri y del convento de Capuchinos (s. XVIII)»?",
     "opts": [
-     "Iturrigorri - Peñascal",
+     "Iturrigorri-Peñascal",
      "Arangoiti",
      "San Mamés",
      "Kastrexana"
@@ -558,10 +558,10 @@ export const BARRIOS_TRIVIA = [
      "Txurdinaga",
      "Abando",
      "Arangoiti",
-     "Zorrotza"
+     "Zorroza"
     ],
     "ans": 3,
-    "info": "Zorrotza era el más extenso del grupo.",
+    "info": "Zorroza era el más extenso del grupo.",
     "tipo": "surfaceCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_1.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -569,13 +569,13 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Cuál de estos barrios tiene mayor densidad de población?",
     "opts": [
-     "Iturralde",
+     "Iturrialde",
      "Solokoetxe",
-     "Ametzola",
+     "Amezola",
      "Arangoiti"
     ],
     "ans": 0,
-    "info": "Iturralde tenía la mayor densidad del grupo.",
+    "info": "Iturrialde tenía la mayor densidad del grupo.",
     "tipo": "densityCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_1.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -734,7 +734,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Plaza de Levante",
      "Plaza principal del barrio",
-     "Punta de Zorrotzaurre",
+     "Punta de La Ribera",
      "Parque de Sarriko"
     ],
     "ans": 3,
@@ -762,7 +762,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Ibarrekolanda",
      "San Adrián",
-     "Monte Caramelo",
+     "Masustegi-Monte Caramelo-Monte Caramelo",
      "Betolaza"
     ],
     "ans": 0,
@@ -788,9 +788,9 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Qué otro barrio pertenece al mismo distrito que Ibarrekolanda?",
     "opts": [
-     "Ametzola",
+     "Amezola",
      "Matiko",
-     "Zazpikaleak",
+     "Casco Viejo",
      "San Pedro de Deusto"
     ],
     "ans": 3,
@@ -866,7 +866,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Conservatorio Juan Crisóstomo de Arriaga (2007)»?",
     "opts": [
-     "Zorrotzaurre",
+     "La Ribera",
      "Begoña",
      "Ibarrekolanda",
      "Arabella"
@@ -917,7 +917,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿A qué distrito de Bilbao pertenece el barrio de San Ignacio?",
     "opts": [
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Abando",
      "Ibaiondo",
      "Deustu"
@@ -1016,9 +1016,9 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué barrio de Bilbao está «Plaza de Levante»?",
     "opts": [
      "San Ignacio",
-     "Ribera de Deusto",
+     "La Ribera",
      "Castaños",
-     "Zorrotza"
+     "Zorroza"
     ],
     "ans": 0,
     "info": "«Plaza de Levante» pertenece a San Ignacio.",
@@ -1030,7 +1030,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Mercado San Inazio-Ibarrekolanda»?",
     "opts": [
      "Arabella",
-     "Zorrotzaurre",
+     "La Ribera",
      "San Ignacio",
      "Zurbaran"
     ],
@@ -1150,7 +1150,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué barrio de Bilbao está «Espacios verdes y plazas interiores del polígono»?",
     "opts": [
      "Ciudad Jardín",
-     "Zazpikaleak",
+     "Casco Viejo",
      "San Ignacio",
      "Santutxu"
     ],
@@ -1164,7 +1164,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué distrito se encuentra el hito «Estación de metro San Inazio»?",
     "opts": [
      "Errekalde",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Deustu",
      "Begoña"
     ],
@@ -1213,7 +1213,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿A qué distrito de Bilbao pertenece el barrio de Elorrieta?",
     "opts": [
      "Abando",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Ibaiondo",
      "Deustu"
     ],
@@ -1271,7 +1271,7 @@ export const BARRIOS_TRIVIA = [
      "Gurtubay",
      "Elorrieta",
      "Albia",
-     "Ametzola"
+     "Amezola"
     ],
     "ans": 1,
     "info": "«Estación de bombeo de Elorrieta (1900)» está en Elorrieta.",
@@ -1310,7 +1310,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Casa Grande de Elorrieta (principios del s. XX)»?",
     "opts": [
-     "Ametzola",
+     "Amezola",
      "Elorrieta",
      "Uribarri",
      "Indautxu"
@@ -1326,8 +1326,8 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Elorrieta",
      "Basurto",
-     "Ametzola",
-     "Ribera de Deusto"
+     "Amezola",
+     "La Ribera"
     ],
     "ans": 0,
     "info": "«Jardines de Carmelo Larrea» pertenece a Elorrieta.",
@@ -1354,7 +1354,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Elorrieta",
      "Guggenheim - Ensanche",
-     "Zorrotza",
+     "Zorroza",
      "Zabala"
     ],
     "ans": 0,
@@ -1393,7 +1393,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Canal de Deusto (en servicio desde 1968)»?",
     "opts": [
      "Elorrieta",
-     "Ametzola",
+     "Amezola",
      "Albia",
      "Iralabarri"
     ],
@@ -1407,7 +1407,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué distrito se encuentra el hito «Estación de bombeo de Elorrieta (1900)»?",
     "opts": [
      "Deustu",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Errekalde",
      "Uribarri"
     ],
@@ -1434,7 +1434,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Cuál de estos barrios NO pertenece al distrito Deustu?",
     "opts": [
-     "Ribera de Deusto",
+     "La Ribera",
      "Uribarri",
      "Ibarrekolanda",
      "Arangoiti"
@@ -1484,311 +1484,11 @@ export const BARRIOS_TRIVIA = [
   ]
  },
  {
-  "nombre": "Zorrotzaurre",
-  "distrito": "Deustu",
-  "lema": "La isla del futuro y la vanguardia",
-  "pintxo": {
-   "nombre": "Pintxo de mejillón de Zorrotzaurre",
-   "ingrediente": "mejillón",
-   "color": "#f2d27a",
-   "forma": 5
-  },
-  "fuentes": [
-   "https://www.zorrotzaurre.com/",
-   "https://www.zorrotzaurre.com/puente-frank-gehry",
-   "https://es.wikipedia.org/wiki/Zorrotzaurre",
-   "https://www.bilbaopedia.info/zorrotzaurre",
-   "https://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
-   "https://www.bilbao.eus/bilbaoencifras2011/1_2_1.asp",
-   "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv"
-  ],
-  "preguntas": [
-   {
-    "q": "¿A qué distrito de Bilbao pertenece el barrio de Zorrotzaurre?",
-    "opts": [
-     "Errekalde",
-     "Begoña",
-     "Ibaiondo",
-     "Deustu"
-    ],
-    "ans": 3,
-    "info": "Zorrotzaurre forma parte del distrito Deustu.",
-    "tipo": "district",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_1.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Cuántos habitantes tenía Zorrotzaurre en el padrón de 2023?",
-    "opts": [
-     "12.897",
-     "7370",
-     "5737",
-     "452"
-    ],
-    "ans": 3,
-    "info": "El padrón municipal de 2023 registraba 452 habitantes en Zorrotzaurre.",
-    "tipo": "population",
-    "fuente": "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: padrón por barrio 2023"
-   },
-   {
-    "q": "¿Qué superficie aproximada tiene Zorrotzaurre?",
-    "opts": [
-     "12 ha",
-     "18 ha",
-     "60,1 ha",
-     "79 ha"
-    ],
-    "ans": 2,
-    "info": "Zorrotzaurre ocupa aproximadamente 60,1 ha.",
-    "tipo": "surface",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_1.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Cuál es la densidad de población aproximada de Zorrotzaurre?",
-    "opts": [
-     "222,8 hab/ha",
-     "7,5 hab/ha",
-     "277,3 hab/ha",
-     "120,8 hab/ha"
-    ],
-    "ans": 1,
-    "info": "La densidad de Zorrotzaurre ronda los 7,5 hab/ha.",
-    "tipo": "density",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_1.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Cómo se accede principalmente al barrio de Zorrotzaurre?",
-    "opts": [
-     "Metro · Bolueta (L1/L2)",
-     "Autobús y pasarelas peatonales",
-     "Solo autobús",
-     "Tren · Renfe Cercanías Zabalburu (C-1/C-2)"
-    ],
-    "ans": 1,
-    "info": "Zorrotzaurre: Autobús y pasarelas peatonales. Sin metro ni tranvía; acceso en autobús y por pasarelas peatonales",
-    "tipo": "access",
-    "fuente": "https://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: nomenclátor 2022"
-   },
-   {
-    "q": "¿Cuál de estos hitos es característico de Zorrotzaurre?",
-    "opts": [
-     "Antiguos cuarteles de Garellano",
-     "Canal de Deusto, abierto entre 1950 y 1968",
-     "Torre Iberdrola, Torre Bizkaia y torres Isozaki Atea",
-     "Museo de Bellas Artes de Bilbao, en el parque de Doña Casilda"
-    ],
-    "ans": 1,
-    "info": "«Canal de Deusto, abierto entre 1950 y 1968» es un hito de Zorrotzaurre.",
-    "tipo": "hitoId",
-    "fuente": "https://www.bilbaopedia.info/zorrotzaurre",
-    "fuenteTitulo": "bilbaopedia.info"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Canal de Deusto, abierto entre 1950 y 1968»?",
-    "opts": [
-     "Zorrotzaurre",
-     "Santutxu",
-     "Bilbao La Vieja",
-     "Matiko"
-    ],
-    "ans": 0,
-    "info": "«Canal de Deusto, abierto entre 1950 y 1968» está en Zorrotzaurre.",
-    "tipo": "hitoRev",
-    "fuente": "https://www.bilbaopedia.info/zorrotzaurre",
-    "fuenteTitulo": "bilbaopedia.info"
-   },
-   {
-    "q": "¿Cuál de estas plazas o parques pertenece a Zorrotzaurre?",
-    "opts": [
-     "Punta de Zorrotzaurre",
-     "Plaza de la Salve",
-     "Plaza de los Santos Juanes",
-     "Jardines de Garai"
-    ],
-    "ans": 0,
-    "info": "«Punta de Zorrotzaurre» está en Zorrotzaurre.",
-    "tipo": "espacioId",
-    "fuente": "https://www.bilbaopedia.info/zorrotzaurre",
-    "fuenteTitulo": "bilbaopedia.info"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao está «Punta de Zorrotzaurre»?",
-    "opts": [
-     "Larraskitu",
-     "Zorrotzaurre",
-     "Zabala",
-     "Kastrexana"
-    ],
-    "ans": 1,
-    "info": "«Punta de Zorrotzaurre» pertenece a Zorrotzaurre.",
-    "tipo": "espacioRev",
-    "fuente": "https://www.bilbaopedia.info/zorrotzaurre",
-    "fuenteTitulo": "bilbaopedia.info"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Antiguos astilleros y naves industriales»?",
-    "opts": [
-     "Zorrotzaurre",
-     "Guggenheim - Ensanche",
-     "Ciudad Jardín",
-     "Txurdinaga"
-    ],
-    "ans": 0,
-    "info": "«Antiguos astilleros y naves industriales» está en Zorrotzaurre.",
-    "tipo": "hitoRev",
-    "fuente": "https://www.bilbaopedia.info/zorrotzaurre",
-    "fuenteTitulo": "bilbaopedia.info"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao está «Parque de la Ribera de Deusto»?",
-    "opts": [
-     "Zorrotzaurre",
-     "Albia",
-     "Txurdinaga",
-     "Elorrieta"
-    ],
-    "ans": 0,
-    "info": "«Parque de la Ribera de Deusto» pertenece a Zorrotzaurre.",
-    "tipo": "espacioRev",
-    "fuente": "https://www.bilbaopedia.info/zorrotzaurre",
-    "fuenteTitulo": "bilbaopedia.info"
-   },
-   {
-    "q": "¿Qué otro barrio pertenece al mismo distrito que Zorrotzaurre?",
-    "opts": [
-     "Zurbaran",
-     "Otxarkoaga",
-     "San Pedro de Deusto",
-     "Indautxu"
-    ],
-    "ans": 2,
-    "info": "Zorrotzaurre y San Pedro de Deusto están en el distrito Deustu.",
-    "tipo": "sameDistrict",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_1.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Qué barrio pertenece al distrito Deustu?",
-    "opts": [
-     "Ametzola",
-     "Otxarkoaga",
-     "Arabella",
-     "Zorrotzaurre"
-    ],
-    "ans": 3,
-    "info": "Zorrotzaurre está en el distrito Deustu.",
-    "tipo": "distritoRev",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_1.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Tiene Zorrotzaurre estación de metro propia?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 0,
-    "info": "Zorrotzaurre no tiene estación de metro.",
-    "tipo": "metroTF",
-    "fuente": "https://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: nomenclátor 2022"
-   },
-   {
-    "q": "¿Cuál de estos barrios tenía más habitantes en 2023?",
-    "opts": [
-     "Indautxu",
-     "Santutxu",
-     "Abando",
-     "Zorrotzaurre"
-    ],
-    "ans": 1,
-    "info": "Santutxu era el más poblado del grupo en 2023.",
-    "tipo": "popCompare",
-    "fuente": "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: padrón por barrio 2023"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Plan urbanístico de Zaha Hadid para la isla»?",
-    "opts": [
-     "Monte Caramelo",
-     "Zorrotzaurre",
-     "Olabeaga",
-     "La Peña"
-    ],
-    "ans": 1,
-    "info": "«Plan urbanístico de Zaha Hadid para la isla» está en Zorrotzaurre. El master plan de Zorrotzaurre fue encargado al estudio de Zaha Hadid.",
-    "tipo": "hitoRev",
-    "fuente": "https://www.bilbaopedia.info/zorrotzaurre",
-    "fuenteTitulo": "bilbaopedia.info"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao está «Paseo del Canal de Deusto»?",
-    "opts": [
-     "Zorrotzaurre",
-     "Indautxu",
-     "Olabeaga",
-     "San Pedro de Deusto"
-    ],
-    "ans": 0,
-    "info": "«Paseo del Canal de Deusto» pertenece a Zorrotzaurre.",
-    "tipo": "espacioRev",
-    "fuente": "https://www.bilbaopedia.info/zorrotzaurre",
-    "fuenteTitulo": "bilbaopedia.info"
-   },
-   {
-    "q": "¿En qué distrito se encuentra el hito «Canal de Deusto, abierto entre 1950 y 1968»?",
-    "opts": [
-     "Errekalde",
-     "Deustu",
-     "Ibaiondo",
-     "Otxarkoaga-Txurdinaga"
-    ],
-    "ans": 1,
-    "info": "«Canal de Deusto, abierto entre 1950 y 1968» está en Zorrotzaurre, distrito Deustu.",
-    "tipo": "hitoDistrito",
-    "fuente": "https://www.bilbaopedia.info/zorrotzaurre",
-    "fuenteTitulo": "bilbaopedia.info"
-   },
-   {
-    "q": "¿En qué distrito se encuentra «Punta de Zorrotzaurre»?",
-    "opts": [
-     "Basurtu-Zorrotza",
-     "Deustu",
-     "Ibaiondo",
-     "Otxarkoaga-Txurdinaga"
-    ],
-    "ans": 1,
-    "info": "«Punta de Zorrotzaurre» está en Zorrotzaurre, distrito Deustu.",
-    "tipo": "espacioDistrito",
-    "fuente": "https://www.bilbaopedia.info/zorrotzaurre",
-    "fuenteTitulo": "bilbaopedia.info"
-   },
-   {
-    "q": "¿Cuál de estos barrios es más extenso?",
-    "opts": [
-     "Zorrotzaurre",
-     "Txurdinaga",
-     "Zorrotza",
-     "Abando"
-    ],
-    "ans": 2,
-    "info": "Zorrotza era el más extenso del grupo.",
-    "tipo": "surfaceCompare",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_1.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   }
-  ]
- },
- {
-  "nombre": "Ribera de Deusto",
+  "nombre": "La Ribera",
   "distrito": "Deustu",
   "lema": "Salitre, talleres y alma fluvial",
   "pintxo": {
-   "nombre": "Pintxo de salmón de Ribera de Deusto",
+   "nombre": "Pintxo de salmón de La Ribera",
    "ingrediente": "salmón",
    "color": "#e08a4a",
    "forma": 0
@@ -1804,21 +1504,21 @@ export const BARRIOS_TRIVIA = [
   ],
   "preguntas": [
    {
-    "q": "¿A qué distrito de Bilbao pertenece el barrio de Ribera de Deusto?",
+    "q": "¿A qué distrito de Bilbao pertenece el barrio de La Ribera?",
     "opts": [
      "Errekalde",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Deustu",
      "Begoña"
     ],
     "ans": 2,
-    "info": "Ribera de Deusto forma parte del distrito Deustu.",
+    "info": "La Ribera forma parte del distrito Deustu.",
     "tipo": "district",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_1.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Cuántos habitantes tenía Ribera de Deusto en el padrón de 2023?",
+    "q": "¿Cuántos habitantes tenía La Ribera en el padrón de 2023?",
     "opts": [
      "5261",
      "1310",
@@ -1826,13 +1526,13 @@ export const BARRIOS_TRIVIA = [
      "10.194"
     ],
     "ans": 2,
-    "info": "El padrón municipal de 2023 registraba 388 habitantes en Ribera de Deusto.",
+    "info": "El padrón municipal de 2023 registraba 388 habitantes en La Ribera.",
     "tipo": "population",
     "fuente": "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv",
     "fuenteTitulo": "Ayuntamiento de Bilbao: padrón por barrio 2023"
    },
    {
-    "q": "¿Cómo se accede principalmente al barrio de Ribera de Deusto?",
+    "q": "¿Cómo se accede principalmente al barrio de La Ribera?",
     "opts": [
      "Solo autobús",
      "Autobús y pasarelas peatonales",
@@ -1840,41 +1540,41 @@ export const BARRIOS_TRIVIA = [
      "Metro (Moyua y Abando)"
     ],
     "ans": 0,
-    "info": "Ribera de Deusto: Solo autobús. Zorrotzaurre; sin estación propia, acceso por autobús y pasarelas",
+    "info": "La Ribera: Solo autobús. La Ribera; sin estación propia, acceso por autobús y pasarelas",
     "tipo": "access",
     "fuente": "http://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
     "fuenteTitulo": "Ayuntamiento de Bilbao: nomenclátor 2022"
    },
    {
-    "q": "¿Cuál de estos hitos es característico de Ribera de Deusto?",
+    "q": "¿Cuál de estos hitos es característico de La Ribera?",
     "opts": [
-     "Canal de Deusto (1950-1968), que convirtió Zorrotzaurre en isla",
+     "Canal de Deusto (1950-1968), que convirtió La Ribera en isla",
      "Museo de Bellas Artes de Bilbao",
-     "Punta o 'puntal' de Zorrotza, en la confluencia del Cadagua y el Nervión",
+     "Punta o 'puntal' de Zorroza, en la confluencia del Cadagua y el Nervión",
      "Estación Zurbaranbarri de la L3"
     ],
     "ans": 0,
-    "info": "«Canal de Deusto (1950-1968), que convirtió Zorrotzaurre en isla» es un hito de Ribera de Deusto.",
+    "info": "«Canal de Deusto (1950-1968), que convirtió La Ribera en isla» es un hito de La Ribera.",
     "tipo": "hitoId",
     "fuente": "https://www.bilbaopedia.info/zorrotzaurre",
     "fuenteTitulo": "bilbaopedia.info"
    },
    {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Canal de Deusto (1950-1968), que convirtió Zorrotzaurre en isla»?",
+    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Canal de Deusto (1950-1968), que convirtió La Ribera en isla»?",
     "opts": [
-     "Ribera de Deusto",
+     "La Ribera",
      "Atxuri",
-     "Zorrotzaurre",
+     "Ibarrekolanda",
      "Begoña"
     ],
     "ans": 0,
-    "info": "«Canal de Deusto (1950-1968), que convirtió Zorrotzaurre en isla» está en Ribera de Deusto.",
+    "info": "«Canal de Deusto (1950-1968), que convirtió La Ribera en isla» está en La Ribera.",
     "tipo": "hitoRev",
     "fuente": "https://www.bilbaopedia.info/zorrotzaurre",
     "fuenteTitulo": "bilbaopedia.info"
    },
    {
-    "q": "¿Cuál de estas plazas o parques pertenece a Ribera de Deusto?",
+    "q": "¿Cuál de estas plazas o parques pertenece a La Ribera?",
     "opts": [
      "Plaza Zuricalday y plaza de la Concordia",
      "Plaza Eugenio Olabarrieta",
@@ -1882,7 +1582,7 @@ export const BARRIOS_TRIVIA = [
      "Área deportiva de la plaza de la Encarnación"
     ],
     "ans": 1,
-    "info": "«Plaza Eugenio Olabarrieta» está en Ribera de Deusto.",
+    "info": "«Plaza Eugenio Olabarrieta» está en La Ribera.",
     "tipo": "espacioId",
     "fuente": "https://www.bilbaopedia.info/zorrotzaurre",
     "fuenteTitulo": "bilbaopedia.info"
@@ -1893,24 +1593,24 @@ export const BARRIOS_TRIVIA = [
      "Bilbao La Vieja",
      "Mina del Morro",
      "Arabella",
-     "Ribera de Deusto"
+     "La Ribera"
     ],
     "ans": 3,
-    "info": "«Plaza Eugenio Olabarrieta» pertenece a Ribera de Deusto.",
+    "info": "«Plaza Eugenio Olabarrieta» pertenece a La Ribera.",
     "tipo": "espacioRev",
     "fuente": "https://www.bilbaopedia.info/zorrotzaurre",
     "fuenteTitulo": "bilbaopedia.info"
    },
    {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Molinos Vascos, en el solar del Arsenal Real de Zorrotza»?",
+    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Molinos Vascos, en el solar del Arsenal Real de Zorroza»?",
     "opts": [
      "Basurto",
-     "Ribera de Deusto",
+     "La Ribera",
      "San Pedro de Deusto",
      "Santutxu"
     ],
     "ans": 1,
-    "info": "«Molinos Vascos, en el solar del Arsenal Real de Zorrotza» está en Ribera de Deusto.",
+    "info": "«Molinos Vascos, en el solar del Arsenal Real de Zorroza» está en La Ribera.",
     "tipo": "hitoRev",
     "fuente": "https://www.bilbaopedia.info/zorrotzaurre",
     "fuenteTitulo": "bilbaopedia.info"
@@ -1920,17 +1620,17 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Uribarri",
      "Ciudad Jardín",
-     "Ribera de Deusto",
-     "Ametzola"
+     "La Ribera",
+     "Amezola"
     ],
     "ans": 2,
-    "info": "«Plazuela Yolanda González» pertenece a Ribera de Deusto.",
+    "info": "«Plazuela Yolanda González» pertenece a La Ribera.",
     "tipo": "espacioRev",
     "fuente": "https://www.bilbaopedia.info/zorrotzaurre",
     "fuenteTitulo": "bilbaopedia.info"
    },
    {
-    "q": "¿Qué otro barrio pertenece al mismo distrito que Ribera de Deusto?",
+    "q": "¿Qué otro barrio pertenece al mismo distrito que La Ribera?",
     "opts": [
      "San Pedro de Deusto",
      "Matiko",
@@ -1938,7 +1638,7 @@ export const BARRIOS_TRIVIA = [
      "La Peña"
     ],
     "ans": 0,
-    "info": "Ribera de Deusto y San Pedro de Deusto están en el distrito Deustu.",
+    "info": "La Ribera y San Pedro de Deusto están en el distrito Deustu.",
     "tipo": "sameDistrict",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_1.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -1949,22 +1649,22 @@ export const BARRIOS_TRIVIA = [
      "Errekaldeberri",
      "Artxanda",
      "Indautxu",
-     "Ribera de Deusto"
+     "La Ribera"
     ],
     "ans": 3,
-    "info": "Ribera de Deusto está en el distrito Deustu.",
+    "info": "La Ribera está en el distrito Deustu.",
     "tipo": "distritoRev",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_1.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Tiene Ribera de Deusto estación de metro propia?",
+    "q": "¿Tiene La Ribera estación de metro propia?",
     "opts": [
      "No",
      "Sí"
     ],
     "ans": 0,
-    "info": "Ribera de Deusto no tiene estación de metro.",
+    "info": "La Ribera no tiene estación de metro.",
     "tipo": "metroTF",
     "fuente": "http://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
     "fuenteTitulo": "Ayuntamiento de Bilbao: nomenclátor 2022"
@@ -1974,7 +1674,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Abando",
      "Indautxu",
-     "Ribera de Deusto",
+     "La Ribera",
      "Santutxu"
     ],
     "ans": 3,
@@ -1986,33 +1686,33 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Vicinay Cadenas y antiguos astilleros de la Ribera»?",
     "opts": [
-     "Ribera de Deusto",
+     "La Ribera",
      "Arabella",
      "Guggenheim - Ensanche",
      "Atxuri"
     ],
     "ans": 0,
-    "info": "«Vicinay Cadenas y antiguos astilleros de la Ribera» está en Ribera de Deusto.",
+    "info": "«Vicinay Cadenas y antiguos astilleros de la Ribera» está en La Ribera.",
     "tipo": "hitoRev",
     "fuente": "https://www.bilbaopedia.info/zorrotzaurre",
     "fuenteTitulo": "bilbaopedia.info"
    },
    {
-    "q": "¿En qué barrio de Bilbao está «Skatepark de Ribera de Deusto»?",
+    "q": "¿En qué barrio de Bilbao está «Skatepark de La Ribera»?",
     "opts": [
      "Zabala",
      "San Ignacio",
-     "Ribera de Deusto",
+     "La Ribera",
      "Atxuri"
     ],
     "ans": 2,
-    "info": "«Skatepark de Ribera de Deusto» pertenece a Ribera de Deusto.",
+    "info": "«Skatepark de La Ribera» pertenece a La Ribera.",
     "tipo": "espacioRev",
     "fuente": "https://www.bilbaopedia.info/zorrotzaurre",
     "fuenteTitulo": "bilbaopedia.info"
    },
    {
-    "q": "¿En qué distrito se encuentra el hito «Canal de Deusto (1950-1968), que convirtió Zorrotzaurre en isla»?",
+    "q": "¿En qué distrito se encuentra el hito «Canal de Deusto (1950-1968), que convirtió La Ribera en isla»?",
     "opts": [
      "Uribarri",
      "Otxarkoaga-Txurdinaga",
@@ -2020,7 +1720,7 @@ export const BARRIOS_TRIVIA = [
      "Begoña"
     ],
     "ans": 2,
-    "info": "«Canal de Deusto (1950-1968), que convirtió Zorrotzaurre en isla» está en Ribera de Deusto, distrito Deustu.",
+    "info": "«Canal de Deusto (1950-1968), que convirtió La Ribera en isla» está en La Ribera, distrito Deustu.",
     "tipo": "hitoDistrito",
     "fuente": "https://www.bilbaopedia.info/zorrotzaurre",
     "fuenteTitulo": "bilbaopedia.info"
@@ -2029,12 +1729,12 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué distrito se encuentra «Plaza Eugenio Olabarrieta»?",
     "opts": [
      "Begoña",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Errekalde",
      "Deustu"
     ],
     "ans": 3,
-    "info": "«Plaza Eugenio Olabarrieta» está en Ribera de Deusto, distrito Deustu.",
+    "info": "«Plaza Eugenio Olabarrieta» está en La Ribera, distrito Deustu.",
     "tipo": "espacioDistrito",
     "fuente": "https://www.bilbaopedia.info/zorrotzaurre",
     "fuenteTitulo": "bilbaopedia.info"
@@ -2043,7 +1743,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Cuál de estos barrios NO pertenece al distrito Deustu?",
     "opts": [
      "Uribarri",
-     "Zorrotzaurre",
+     "La Ribera",
      "Arangoiti",
      "Ibarrekolanda"
     ],
@@ -2054,25 +1754,25 @@ export const BARRIOS_TRIVIA = [
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿El hito «Canal de Deusto (1950-1968), que convirtió Zorrotzaurre en isla» está en Ribera de Deusto?",
+    "q": "¿El hito «Canal de Deusto (1950-1968), que convirtió La Ribera en isla» está en La Ribera?",
     "opts": [
      "No",
      "Sí"
     ],
     "ans": 1,
-    "info": "Sí, está en Ribera de Deusto.",
+    "info": "Sí, está en La Ribera.",
     "tipo": "tfHitoYes",
     "fuente": "https://www.bilbaopedia.info/zorrotzaurre",
     "fuenteTitulo": "bilbaopedia.info"
    },
    {
-    "q": "¿El hito «Iglesia de San Pedro de Deusto, gótico vasco y núcleo originario de la anteiglesia» está en Ribera de Deusto?",
+    "q": "¿El hito «Iglesia de San Pedro de Deusto, gótico vasco y núcleo originario de la anteiglesia» está en La Ribera?",
     "opts": [
      "No",
      "Sí"
     ],
     "ans": 0,
-    "info": "No, ese hito no está en Ribera de Deusto.",
+    "info": "No, ese hito no está en La Ribera.",
     "tipo": "tfHitoNo",
     "fuente": "https://www.bilbaopedia.info/zorrotzaurre",
     "fuenteTitulo": "bilbaopedia.info"
@@ -2202,7 +1902,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Uribarri",
      "Albia",
-     "Monte Caramelo",
+     "Masustegi-Monte Caramelo-Monte Caramelo",
      "Casco Viejo"
     ],
     "ans": 0,
@@ -2216,7 +1916,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Campa de las Escuelas de Uribarri",
      "Calzada medieval de Kastrexana",
-     "Pumptrack de Punta Zorrotza",
+     "Pumptrack de Punta Zorroza",
      "Zona de parkour y patinaje del Parque Sarriko"
     ],
     "ans": 0,
@@ -2230,7 +1930,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Betolaza",
      "Olabeaga",
-     "Iturralde",
+     "Iturrialde",
      "Uribarri"
     ],
     "ans": 3,
@@ -2244,7 +1944,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Bolueta",
      "Uribarri",
-     "Masustegi",
+     "Masustegi-Monte Caramelo",
      "Iralabarri"
     ],
     "ans": 1,
@@ -2256,7 +1956,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao está «Plaza de las Escuelas»?",
     "opts": [
-     "Iturralde",
+     "Iturrialde",
      "Uribarri",
      "Indautxu",
      "Atxuri"
@@ -2271,7 +1971,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Qué otro barrio pertenece al mismo distrito que Uribarri?",
     "opts": [
      "Matiko",
-     "Ribera de Deusto",
+     "La Ribera",
      "Olabeaga",
      "Mina del Morro"
     ],
@@ -2349,7 +2049,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Vinculación histórica con la anteiglesia de Begoña»?",
     "opts": [
      "Ibarrekolanda",
-     "Zorrotza",
+     "Zorroza",
      "Uribarri",
      "Altamira"
     ],
@@ -2364,7 +2064,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Errekalde",
      "Otxarkoaga-Txurdinaga",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Uribarri"
     ],
     "ans": 3,
@@ -2431,7 +2131,7 @@ export const BARRIOS_TRIVIA = [
      "Matiko (L3)",
      "Santutxu (L1/L2)",
      "Uribarri (L3)",
-     "Zazpikaleak/Casco Viejo (L1/L2/L3)"
+     "Casco Viejo/Casco Viejo (L1/L2/L3)"
     ],
     "ans": 0,
     "info": "La estación de metro más próxima es Matiko (L3).",
@@ -2445,7 +2145,7 @@ export const BARRIOS_TRIVIA = [
      "Metro · Otxarkoaga (L3)",
      "Metro · San Inazio (L1/L2)",
      "Metro · Matiko (L3)",
-     "Tren · Renfe Cercanías Zorrotza (C-1/C-2/C-4)"
+     "Tren · Renfe Cercanías Zorroza (C-1/C-2/C-4)"
     ],
     "ans": 2,
     "info": "Matiko: Metro · Matiko (L3). Estación de Matiko (metro L3 y Euskotren)",
@@ -2500,7 +2200,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Matiko",
      "Arabella",
-     "Zorrotza",
+     "Zorroza",
      "San Ignacio"
     ],
     "ans": 0,
@@ -2528,7 +2228,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Matiko",
      "Zabala",
-     "Zazpikaleak",
+     "Casco Viejo",
      "Abando"
     ],
     "ans": 0,
@@ -2635,7 +2335,7 @@ export const BARRIOS_TRIVIA = [
      "Otxarkoaga-Txurdinaga",
      "Uribarri",
      "Deustu",
-     "Basurtu-Zorrotza"
+     "Basurtu-Zorroza"
     ],
     "ans": 1,
     "info": "«Estación de Matiko, con instalaciones originales de 1887» está en Matiko, distrito Uribarri.",
@@ -2750,7 +2450,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Urbanización Ciudad Jardín, de Pedro Ispizua Susunaga, en estilo regionalista neovasco»?",
     "opts": [
      "Altamira",
-     "Iturralde",
+     "Iturrialde",
      "Ciudad Jardín",
      "San Pedro de Deusto"
     ],
@@ -2778,7 +2478,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué barrio de Bilbao está «Plaza de Neguruela»?",
     "opts": [
      "Ciudad Jardín",
-     "Zorrotza",
+     "Zorroza",
      "San Adrián",
      "Albia"
     ],
@@ -2793,7 +2493,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Zurbaran",
      "San Pedro de Deusto",
-     "Iturralde",
+     "Iturrialde",
      "Ciudad Jardín"
     ],
     "ans": 3,
@@ -2805,10 +2505,10 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao está «Plaza con centro social de la urbanización y red de senderos»?",
     "opts": [
-     "Masustegi",
+     "Masustegi-Monte Caramelo",
      "Betolaza",
      "Ciudad Jardín",
-     "Ametzola"
+     "Amezola"
     ],
     "ans": 2,
     "info": "«Plaza con centro social de la urbanización y red de senderos» pertenece a Ciudad Jardín.",
@@ -2874,7 +2574,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Monte Artxanda»?",
     "opts": [
      "Ciudad Jardín",
-     "Masustegi",
+     "Masustegi-Monte Caramelo",
      "San Pedro de Deusto",
      "San Adrián"
     ],
@@ -2985,7 +2685,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿A qué distrito de Bilbao pertenece el barrio de Castaños?",
     "opts": [
      "Ibaiondo",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Otxarkoaga-Txurdinaga",
      "Uribarri"
     ],
@@ -3043,7 +2743,7 @@ export const BARRIOS_TRIVIA = [
      "Metro · Sarriko (L1/L2)",
      "Funicular de Artxanda y autobús",
      "Solo autobús",
-     "Tren · Renfe Cercanías Ametzola"
+     "Tren · Renfe Cercanías Amezola"
     ],
     "ans": 2,
     "info": "Castaños: Solo autobús. Solo autobús; Funicular de Artxanda desde la Plaza del Funicular",
@@ -3071,7 +2771,7 @@ export const BARRIOS_TRIVIA = [
      "Castaños",
      "Bilbao La Vieja",
      "Betolaza",
-     "Masustegi"
+     "Masustegi-Monte Caramelo"
     ],
     "ans": 0,
     "info": "«Funicular de Artxanda (1915)» está en Castaños.",
@@ -3096,7 +2796,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao está «Plaza del Funicular»?",
     "opts": [
-     "Ribera de Deusto",
+     "La Ribera",
      "Larraskitu",
      "Castaños",
      "Elorrieta"
@@ -3112,8 +2812,8 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Castaños",
      "Errekaldeberri",
-     "Zazpikaleak",
-     "Masustegi"
+     "Casco Viejo",
+     "Masustegi-Monte Caramelo"
     ],
     "ans": 0,
     "info": "«Pasarela Zubizuri de Santiago Calatrava» está en Castaños.",
@@ -3141,7 +2841,7 @@ export const BARRIOS_TRIVIA = [
      "Casco Viejo",
      "Uribarri",
      "San Mamés",
-     "Iturrigorri - Peñascal"
+     "Iturrigorri-Peñascal"
     ],
     "ans": 1,
     "info": "Castaños y Uribarri están en el distrito Uribarri.",
@@ -3152,7 +2852,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Qué barrio pertenece al distrito Uribarri?",
     "opts": [
-     "Monte Caramelo",
+     "Masustegi-Monte Caramelo-Monte Caramelo",
      "Bilbao La Vieja",
      "Uretamendi",
      "Castaños"
@@ -3192,7 +2892,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Puente de La Salve»?",
     "opts": [
-     "Monte Caramelo",
+     "Masustegi-Monte Caramelo-Monte Caramelo",
      "Castaños",
      "San Adrián",
      "Campuzano"
@@ -3208,7 +2908,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Errekalde",
      "Uribarri",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Deustu"
     ],
     "ans": 1,
@@ -3220,7 +2920,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué distrito se encuentra «Plaza del Funicular»?",
     "opts": [
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Errekalde",
      "Uribarri",
      "Abando"
@@ -3237,10 +2937,10 @@ export const BARRIOS_TRIVIA = [
      "Castaños",
      "Txurdinaga",
      "Abando",
-     "Zorrotza"
+     "Zorroza"
     ],
     "ans": 3,
-    "info": "Zorrotza era el más extenso del grupo.",
+    "info": "Zorroza era el más extenso del grupo.",
     "tipo": "surfaceCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_2.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -3248,13 +2948,13 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Cuál de estos barrios tiene mayor densidad de población?",
     "opts": [
-     "Ametzola",
+     "Amezola",
      "Solokoetxe",
-     "Iturralde",
+     "Iturrialde",
      "Castaños"
     ],
     "ans": 2,
-    "info": "Iturralde tenía la mayor densidad del grupo.",
+    "info": "Iturrialde tenía la mayor densidad del grupo.",
     "tipo": "densityCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_2.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -3356,7 +3056,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Estación Zurbaranbarri de la L3»?",
     "opts": [
      "Zurbaran",
-     "Iturralde",
+     "Iturrialde",
      "Miribilla",
      "Kastrexana"
     ],
@@ -3425,7 +3125,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Qué otro barrio pertenece al mismo distrito que Zurbaran?",
     "opts": [
-     "Zorrotzaurre",
+     "La Ribera",
      "Uribarri",
      "San Mamés",
      "San Adrián"
@@ -3634,10 +3334,10 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Grupo Cooperativo Arabella, levantado con la Ley de Casas Baratas de 1924»?",
     "opts": [
-     "Iturrigorri - Peñascal",
+     "Iturrigorri-Peñascal",
      "Arabella",
      "Otxarkoaga",
-     "Iturralde"
+     "Iturrialde"
     ],
     "ans": 1,
     "info": "«Grupo Cooperativo Arabella, levantado con la Ley de Casas Baratas de 1924» está en Arabella.",
@@ -3663,7 +3363,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué barrio de Bilbao está «Plaza principal del Grupo Arabella»?",
     "opts": [
      "Artxanda",
-     "Monte Caramelo",
+     "Masustegi-Monte Caramelo-Monte Caramelo",
      "Matiko",
      "Arabella"
     ],
@@ -3677,7 +3377,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Calle Zabalbide, la más larga y alta de Bilbao»?",
     "opts": [
      "Otxarkoaga",
-     "Ribera de Deusto",
+     "La Ribera",
      "Arabella",
      "Matiko"
     ],
@@ -3704,7 +3404,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Qué otro barrio pertenece al mismo distrito que Arabella?",
     "opts": [
-     "Iturralde",
+     "Iturrialde",
      "Kastrexana",
      "Uribarri",
      "Albia"
@@ -3758,7 +3458,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Alto de Santo Domingo, mirador y paso del Camino de Santiago»?",
     "opts": [
-     "Zorrotzaurre",
+     "La Ribera",
      "Matiko",
      "Olabeaga",
      "Arabella"
@@ -3786,7 +3486,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué distrito se encuentra «Plaza principal del Grupo Arabella»?",
     "opts": [
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Deustu",
      "Abando",
      "Uribarri"
@@ -3850,298 +3550,6 @@ export const BARRIOS_TRIVIA = [
   ]
  },
  {
-  "nombre": "Artxanda",
-  "distrito": "Uribarri",
-  "lema": "El mirador que guarda el reino",
-  "pintxo": {
-   "nombre": "Pintxo de txuleta de Artxanda",
-   "ingrediente": "txuleta",
-   "color": "#e7c15a",
-   "forma": 1
-  },
-  "fuentes": [
-   "https://www.visitbiscay.eus/es/funicular-de-artxanda",
-   "https://es.wikipedia.org/wiki/Artxanda",
-   "https://www.bilbaoturismo.net/BilbaoTurismo/es/funicular",
-   "https://turismo.euskadi.eus/es/etapas/monte-artxanda/webtur00-content/es",
-   "https://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
-   "https://www.bilbao.eus/bilbaoencifras2011/1_2_2.asp",
-   "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv"
-  ],
-  "preguntas": [
-   {
-    "q": "¿A qué distrito de Bilbao pertenece el barrio de Artxanda?",
-    "opts": [
-     "Uribarri",
-     "Ibaiondo",
-     "Begoña",
-     "Basurtu-Zorrotza"
-    ],
-    "ans": 0,
-    "info": "Artxanda forma parte del distrito Uribarri.",
-    "tipo": "district",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_2.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Cómo se accede principalmente al barrio de Artxanda?",
-    "opts": [
-     "Metro · Matiko (L3)",
-     "Tranvía · T1 Atxuri",
-     "Metro · Indautxu (L1/L2)",
-     "Funicular de Artxanda y autobús"
-    ],
-    "ans": 3,
-    "info": "Artxanda: Funicular de Artxanda y autobús. Funicular de Artxanda (1915) y autobús",
-    "tipo": "access",
-    "fuente": "https://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: nomenclátor 2022"
-   },
-   {
-    "q": "¿Cuál de estos hitos es característico de Artxanda?",
-    "opts": [
-     "Puente de Deusto (levadizo)",
-     "Funicular de Artxanda, inaugurado en 1915",
-     "Monte Artxanda",
-     "Galería y horno de calcinación de la mina San Luis"
-    ],
-    "ans": 1,
-    "info": "«Funicular de Artxanda, inaugurado en 1915» es un hito de Artxanda.",
-    "tipo": "hitoId",
-    "fuente": "https://es.wikipedia.org/wiki/Artxanda",
-    "fuenteTitulo": "Wikipedia: Artxanda"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Funicular de Artxanda, inaugurado en 1915»?",
-    "opts": [
-     "Artxanda",
-     "Indautxu",
-     "Casco Viejo",
-     "Matiko"
-    ],
-    "ans": 0,
-    "info": "«Funicular de Artxanda, inaugurado en 1915» está en Artxanda.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/Artxanda",
-    "fuenteTitulo": "Wikipedia: Artxanda"
-   },
-   {
-    "q": "¿Cuál de estas plazas o parques pertenece a Artxanda?",
-    "opts": [
-     "Punta de Zorrotzaurre",
-     "Plaza de Santiago y plaza de San Nicolás",
-     "Plaza principal del barrio",
-     "Mirador de Artxanda"
-    ],
-    "ans": 3,
-    "info": "«Mirador de Artxanda» está en Artxanda.",
-    "tipo": "espacioId",
-    "fuente": "https://es.wikipedia.org/wiki/Artxanda",
-    "fuenteTitulo": "Wikipedia: Artxanda"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao está «Mirador de Artxanda»?",
-    "opts": [
-     "Zurbaran",
-     "Artxanda",
-     "Abando",
-     "San Ignacio"
-    ],
-    "ans": 1,
-    "info": "«Mirador de Artxanda» pertenece a Artxanda.",
-    "tipo": "espacioRev",
-    "fuente": "https://es.wikipedia.org/wiki/Artxanda",
-    "fuenteTitulo": "Wikipedia: Artxanda"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Mirador con vistas panorámicas sobre Bilbao»?",
-    "opts": [
-     "Basurto",
-     "Artxanda",
-     "Arangoiti",
-     "Errekaldeberri"
-    ],
-    "ans": 1,
-    "info": "«Mirador con vistas panorámicas sobre Bilbao» está en Artxanda.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/Artxanda",
-    "fuenteTitulo": "Wikipedia: Artxanda"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao está «Parque de Pikotamendi»?",
-    "opts": [
-     "Guggenheim - Ensanche",
-     "Masustegi",
-     "Artxanda",
-     "Arabella"
-    ],
-    "ans": 2,
-    "info": "«Parque de Pikotamendi» pertenece a Artxanda.",
-    "tipo": "espacioRev",
-    "fuente": "https://es.wikipedia.org/wiki/Artxanda",
-    "fuenteTitulo": "Wikipedia: Artxanda"
-   },
-   {
-    "q": "¿Qué otro barrio pertenece al mismo distrito que Artxanda?",
-    "opts": [
-     "Begoña",
-     "Uribarri",
-     "Atxuri",
-     "La Peña"
-    ],
-    "ans": 1,
-    "info": "Artxanda y Uribarri están en el distrito Uribarri.",
-    "tipo": "sameDistrict",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_2.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Qué barrio pertenece al distrito Uribarri?",
-    "opts": [
-     "San Adrián",
-     "Arangoiti",
-     "Artxanda",
-     "Miribilla"
-    ],
-    "ans": 2,
-    "info": "Artxanda está en el distrito Uribarri.",
-    "tipo": "distritoRev",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_2.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Tiene Artxanda estación de metro propia?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 1,
-    "info": "Artxanda no tiene estación de metro.",
-    "tipo": "metroTF",
-    "fuente": "https://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: nomenclátor 2022"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Cumbre de 251 metros»?",
-    "opts": [
-     "Artxanda",
-     "Abando",
-     "Guggenheim - Ensanche",
-     "Ametzola"
-    ],
-    "ans": 0,
-    "info": "«Cumbre de 251 metros» está en Artxanda.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/Artxanda",
-    "fuenteTitulo": "Wikipedia: Artxanda"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao está «Merenderos de la cumbre»?",
-    "opts": [
-     "Betolaza",
-     "Artxanda",
-     "Atxuri",
-     "Campuzano"
-    ],
-    "ans": 1,
-    "info": "«Merenderos de la cumbre» pertenece a Artxanda.",
-    "tipo": "espacioRev",
-    "fuente": "https://es.wikipedia.org/wiki/Artxanda",
-    "fuenteTitulo": "Wikipedia: Artxanda"
-   },
-   {
-    "q": "¿En qué distrito se encuentra el hito «Funicular de Artxanda, inaugurado en 1915»?",
-    "opts": [
-     "Uribarri",
-     "Errekalde",
-     "Otxarkoaga-Txurdinaga",
-     "Basurtu-Zorrotza"
-    ],
-    "ans": 0,
-    "info": "«Funicular de Artxanda, inaugurado en 1915» está en Artxanda, distrito Uribarri.",
-    "tipo": "hitoDistrito",
-    "fuente": "https://es.wikipedia.org/wiki/Artxanda",
-    "fuenteTitulo": "Wikipedia: Artxanda"
-   },
-   {
-    "q": "¿En qué distrito se encuentra «Mirador de Artxanda»?",
-    "opts": [
-     "Uribarri",
-     "Abando",
-     "Deustu",
-     "Ibaiondo"
-    ],
-    "ans": 0,
-    "info": "«Mirador de Artxanda» está en Artxanda, distrito Uribarri.",
-    "tipo": "espacioDistrito",
-    "fuente": "https://es.wikipedia.org/wiki/Artxanda",
-    "fuenteTitulo": "Wikipedia: Artxanda"
-   },
-   {
-    "q": "¿Cuál de estos barrios NO pertenece al distrito Uribarri?",
-    "opts": [
-     "Matiko",
-     "San Pedro de Deusto",
-     "Zurbaran",
-     "Castaños"
-    ],
-    "ans": 1,
-    "info": "San Pedro de Deusto no está en Uribarri.",
-    "tipo": "notInDistrict",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_2.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿El hito «Funicular de Artxanda, inaugurado en 1915» está en Artxanda?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 1,
-    "info": "Sí, está en Artxanda.",
-    "tipo": "tfHitoYes",
-    "fuente": "https://es.wikipedia.org/wiki/Artxanda",
-    "fuenteTitulo": "Wikipedia: Artxanda"
-   },
-   {
-    "q": "¿El hito «Iglesia de San Pedro de Deusto, gótico vasco y núcleo originario de la anteiglesia» está en Artxanda?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 0,
-    "info": "No, ese hito no está en Artxanda.",
-    "tipo": "tfHitoNo",
-    "fuente": "https://es.wikipedia.org/wiki/Artxanda",
-    "fuenteTitulo": "Wikipedia: Artxanda"
-   },
-   {
-    "q": "¿El espacio «Mirador de Artxanda» está en Artxanda?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 0,
-    "info": "Sí, está en Artxanda.",
-    "tipo": "tfEspacioYes",
-    "fuente": "https://es.wikipedia.org/wiki/Artxanda",
-    "fuenteTitulo": "Wikipedia: Artxanda"
-   },
-   {
-    "q": "¿El espacio «Plaza de San Pedro» está en Artxanda?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 0,
-    "info": "No, ese espacio no está en Artxanda.",
-    "tipo": "tfEspacioNo",
-    "fuente": "https://es.wikipedia.org/wiki/Artxanda",
-    "fuenteTitulo": "Wikipedia: Artxanda"
-   }
-  ]
- },
- {
   "nombre": "Otxarkoaga",
   "distrito": "Otxarkoaga-Txurdinaga",
   "lema": "Pueblo forjado en mil colinas",
@@ -4166,7 +3574,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿A qué distrito de Bilbao pertenece el barrio de Otxarkoaga?",
     "opts": [
      "Uribarri",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Otxarkoaga-Txurdinaga",
      "Abando"
     ],
@@ -4222,7 +3630,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Qué estación de metro da servicio a Otxarkoaga?",
     "opts": [
      "Otxarkoaga (L3)",
-     "Zazpikaleak/Casco Viejo (L1/L2/L3)",
+     "Casco Viejo/Casco Viejo (L1/L2/L3)",
      "Santutxu (L1/L2)",
      "Indautxu (L1/L2)"
     ],
@@ -4236,7 +3644,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Cómo se accede principalmente al barrio de Otxarkoaga?",
     "opts": [
      "Tren · Renfe Cercanías Olabeaga",
-     "Tren · Renfe Cercanías Zorrotza (C-1/C-2/C-4)",
+     "Tren · Renfe Cercanías Zorroza (C-1/C-2/C-4)",
      "Metro · Sarriko (L1/L2)",
      "Metro · Otxarkoaga (L3)"
     ],
@@ -4319,7 +3727,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao está «Plaza Ugarte»?",
     "opts": [
-     "Masustegi",
+     "Masustegi-Monte Caramelo",
      "San Adrián",
      "Otxarkoaga",
      "Atxuri"
@@ -4414,7 +3822,7 @@ export const BARRIOS_TRIVIA = [
      "Casco Viejo",
      "Miribilla",
      "Otxarkoaga",
-     "Monte Caramelo"
+     "Masustegi-Monte Caramelo-Monte Caramelo"
     ],
     "ans": 2,
     "info": "«Mercado municipal de Otxarkoaga» está en Otxarkoaga.",
@@ -4590,7 +3998,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué barrio de Bilbao está «Parque de Europa (107.000 m², 1988)»?",
     "opts": [
      "Txurdinaga",
-     "Zorrotzaurre",
+     "La Ribera",
      "Abando",
      "Castaños"
     ],
@@ -4632,9 +4040,9 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Qué otro barrio pertenece al mismo distrito que Txurdinaga?",
     "opts": [
      "Otxarkoaga",
-     "Masustegi",
+     "Masustegi-Monte Caramelo",
      "Abando",
-     "Monte Caramelo"
+     "Masustegi-Monte Caramelo-Monte Caramelo"
     ],
     "ans": 0,
     "info": "Txurdinaga y Otxarkoaga están en el distrito Otxarkoaga-Txurdinaga.",
@@ -4723,7 +4131,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao está «Jardines de Mrs. Leah Manning»?",
     "opts": [
-     "Iturralde",
+     "Iturrialde",
      "Santutxu",
      "Txurdinaga",
      "Errekaldeberri"
@@ -4820,7 +4228,7 @@ export const BARRIOS_TRIVIA = [
      "Metro (Indautxu)"
     ],
     "ans": 1,
-    "info": "Begoña: Solo autobús. Solo autobús; próximas: Santutxu (L1/L2) y salida Mallona de Zazpikaleak/Casco Viejo",
+    "info": "Begoña: Solo autobús. Solo autobús; próximas: Santutxu (L1/L2) y salida Mallona de Casco Viejo/Casco Viejo",
     "tipo": "access",
     "fuente": "http://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
     "fuenteTitulo": "Ayuntamiento de Bilbao: nomenclátor 2022"
@@ -4843,8 +4251,8 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Basílica de Begoña, santuario de la 'Amatxu', patrona de Bizkaia»?",
     "opts": [
      "Matiko",
-     "Ribera de Deusto",
-     "Zorrotzaurre",
+     "La Ribera",
+     "Bolueta",
      "Begoña"
     ],
     "ans": 3,
@@ -4983,7 +4391,7 @@ export const BARRIOS_TRIVIA = [
      "Begoña",
      "Betolaza",
      "Zurbaran",
-     "Monte Caramelo"
+     "Masustegi-Monte Caramelo-Monte Caramelo"
     ],
     "ans": 0,
     "info": "«Plaza Makua» pertenece a Begoña.",
@@ -5024,11 +4432,11 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Abando",
      "Txurdinaga",
-     "Zorrotza",
+     "Zorroza",
      "Begoña"
     ],
     "ans": 2,
-    "info": "Zorrotza era el más extenso del grupo.",
+    "info": "Zorroza era el más extenso del grupo.",
     "tipo": "surfaceCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_4.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -5184,8 +4592,8 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao está «Parque Etxebarria (170.000 m², el mayor parque urbano de Bilbao)»?",
     "opts": [
-     "Zorrotza",
-     "Iturralde",
+     "Zorroza",
+     "Iturrialde",
      "Santutxu",
      "San Pedro de Deusto"
     ],
@@ -5304,7 +4712,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Campa de Basarrate como plaza mayor del barrio»?",
     "opts": [
-     "Masustegi",
+     "Masustegi-Monte Caramelo",
      "San Francisco",
      "Solokoetxe",
      "Santutxu"
@@ -5452,7 +4860,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Santa Ana de Bolueta, primera planta moderna de transformación de acero de Bizkaia (1840)»?",
     "opts": [
-     "Monte Caramelo",
+     "Masustegi-Monte Caramelo-Monte Caramelo",
      "San Mamés",
      "Bolueta",
      "Indautxu"
@@ -5483,7 +4891,7 @@ export const BARRIOS_TRIVIA = [
      "Begoña",
      "Bolueta",
      "Ibarrekolanda",
-     "Zorrotza"
+     "Zorroza"
     ],
     "ans": 1,
     "info": "«Entorno fluvial y zonas de paseo junto al Nervión y al parque de la ría» pertenece a Bolueta.",
@@ -5509,8 +4917,8 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Qué otro barrio pertenece al mismo distrito que Bolueta?",
     "opts": [
      "Ciudad Jardín",
-     "Ribera de Deusto",
-     "Zorrotza",
+     "La Ribera",
+     "Zorroza",
      "Begoña"
     ],
     "ans": 3,
@@ -5524,7 +4932,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Zurbaran",
      "Bolueta",
-     "Ribera de Deusto",
+     "La Ribera",
      "Elorrieta"
     ],
     "ans": 1,
@@ -5628,299 +5036,6 @@ export const BARRIOS_TRIVIA = [
   ]
  },
  {
-  "nombre": "Zazpikaleak",
-  "distrito": "Ibaiondo",
-  "lema": "Siete calles, siete secretos",
-  "pintxo": {
-   "nombre": "Pintxo de jamón de Zazpikaleak",
-   "ingrediente": "jamón",
-   "color": "#d9c37a",
-   "forma": 1
-  },
-  "fuentes": [
-   "http://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
-   "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-   "https://cms.metrobilbao.eus/sites/default/files/2025-03/METRO%20accesibilidad-cast_1.pdf",
-   "https://es.wikipedia.org/wiki/Casco_Viejo_(Bilbao)",
-   "https://es.wikipedia.org/wiki/Ibaiondo",
-   "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
-   "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv",
-   "https://www.bilbaoturismo.net/BilbaoTurismo/es/espacio-casco-viejo_2",
-   "https://www.euskotren.eus/es/tranvia/bilbao",
-   "https://www.euskotren.eus/sites/default/files/horarios/tranvia%20bilbao_horizontal-A3-%20Verano%202025_0.pdf"
-  ],
-  "preguntas": [
-   {
-    "q": "¿A qué distrito de Bilbao pertenece el barrio de Zazpikaleak?",
-    "opts": [
-     "Uribarri",
-     "Ibaiondo",
-     "Errekalde",
-     "Begoña"
-    ],
-    "ans": 1,
-    "info": "Zazpikaleak forma parte del distrito Ibaiondo.",
-    "tipo": "district",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Cuántos habitantes tenía Zazpikaleak en el padrón de 2023?",
-    "opts": [
-     "12.897",
-     "5103",
-     "388",
-     "7331"
-    ],
-    "ans": 3,
-    "info": "El padrón municipal de 2023 registraba 7331 habitantes en Zazpikaleak.",
-    "tipo": "population",
-    "fuente": "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: padrón por barrio 2023"
-   },
-   {
-    "q": "¿Qué superficie aproximada tiene Zazpikaleak?",
-    "opts": [
-     "25 ha",
-     "51 ha",
-     "15 ha",
-     "129 ha"
-    ],
-    "ans": 1,
-    "info": "Zazpikaleak ocupa aproximadamente 51 ha.",
-    "tipo": "surface",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Cuál es la densidad de población aproximada de Zazpikaleak?",
-    "opts": [
-     "143,7 hab/ha",
-     "123,5 hab/ha",
-     "135 hab/ha",
-     "403 hab/ha"
-    ],
-    "ans": 0,
-    "info": "La densidad de Zazpikaleak ronda los 143,7 hab/ha.",
-    "tipo": "density",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Qué estación de metro da servicio a Zazpikaleak?",
-    "opts": [
-     "Zurbaranbarri (L3)",
-     "Abando (L1/L2)",
-     "Zazpikaleak/Casco Viejo (L1/L2/L3)",
-     "Moyua (L1/L2)"
-    ],
-    "ans": 2,
-    "info": "La estación de metro más próxima es Zazpikaleak/Casco Viejo (L1/L2/L3).",
-    "tipo": "metro",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿Cómo se accede principalmente al barrio de Zazpikaleak?",
-    "opts": [
-     "Metro, tranvía, tren y autobús",
-     "Metro · San Inazio (L1/L2)",
-     "Tren · Renfe Cercanías Zabalburu (C-1/C-2)",
-     "Metro · Zazpikaleak/Casco Viejo (L1/L2/L3)"
-    ],
-    "ans": 3,
-    "info": "Zazpikaleak: Metro · Zazpikaleak/Casco Viejo (L1/L2/L3). Intercambiador de las tres líneas de metro; tranvía en Arriaga y Ribera",
-    "tipo": "access",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿Cuál de estos hitos es característico de Zazpikaleak?",
-    "opts": [
-     "Basílica de Begoña, referencia del entorno",
-     "Las Siete Calles: Somera, Artekale, Tendería, Belostikale, Carnicería Vieja, Barrenkale y Barrenkale Barrena",
-     "Escultura 'Minotauro' en el Parque de Europa",
-     "Monumento a Marx y Lenin en la plaza Kepa Enbeita, inaugurado en 1993 ('Lenin Eguna')"
-    ],
-    "ans": 1,
-    "info": "«Las Siete Calles: Somera, Artekale, Tendería, Belostikale, Carnicería Vieja, Barrenkale y Barrenkale Barrena» es un hito de Zazpikaleak.",
-    "tipo": "hitoId",
-    "fuente": "https://es.wikipedia.org/wiki/Casco_Viejo_(Bilbao)",
-    "fuenteTitulo": "Wikipedia: Casco Viejo (Bilbao)"
-   },
-   {
-    "q": "¿Cuál de estas plazas o parques pertenece a Zazpikaleak?",
-    "opts": [
-     "Plaza Elíptica (Moyúa)",
-     "Plaza Nueva",
-     "Plaza de Zorrotzaurre",
-     "Skatepark de Olabeaga"
-    ],
-    "ans": 1,
-    "info": "«Plaza Nueva» está en Zazpikaleak.",
-    "tipo": "espacioId",
-    "fuente": "https://es.wikipedia.org/wiki/Casco_Viejo_(Bilbao)",
-    "fuenteTitulo": "Wikipedia: Casco Viejo (Bilbao)"
-   },
-   {
-    "q": "¿Qué otro barrio pertenece al mismo distrito que Zazpikaleak?",
-    "opts": [
-     "Gurtubay",
-     "Ribera de Deusto",
-     "Begoña",
-     "Casco Viejo"
-    ],
-    "ans": 3,
-    "info": "Zazpikaleak y Casco Viejo están en el distrito Ibaiondo.",
-    "tipo": "sameDistrict",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Qué barrio pertenece al distrito Ibaiondo?",
-    "opts": [
-     "Zazpikaleak",
-     "Albia",
-     "Matiko",
-     "Ribera de Deusto"
-    ],
-    "ans": 0,
-    "info": "Zazpikaleak está en el distrito Ibaiondo.",
-    "tipo": "distritoRev",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Tiene Zazpikaleak estación de metro propia?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 1,
-    "info": "Sí: Zazpikaleak/Casco Viejo (L1/L2/L3).",
-    "tipo": "metroTF",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿La estación de metro Zazpikaleak/Casco Viejo (L1/L2/L3) da servicio a Zazpikaleak?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 0,
-    "info": "Sí, Zazpikaleak/Casco Viejo (L1/L2/L3) es la estación de metro de Zazpikaleak.",
-    "tipo": "metroStationTF",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿La estación de metro Deustu (L1/L2) da servicio a Zazpikaleak?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 0,
-    "info": "No, Deustu (L1/L2) no es la estación de Zazpikaleak.",
-    "tipo": "metroStationTFNo",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿Cuál de estos barrios tenía más habitantes en 2023?",
-    "opts": [
-     "Abando",
-     "Santutxu",
-     "Zazpikaleak",
-     "Indautxu"
-    ],
-    "ans": 1,
-    "info": "Santutxu era el más poblado del grupo en 2023.",
-    "tipo": "popCompare",
-    "fuente": "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: padrón por barrio 2023"
-   },
-   {
-    "q": "¿Cuál de estos barrios es más extenso?",
-    "opts": [
-     "Txurdinaga",
-     "Zorrotza",
-     "Zazpikaleak",
-     "Abando"
-    ],
-    "ans": 1,
-    "info": "Zorrotza era el más extenso del grupo.",
-    "tipo": "surfaceCompare",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Cuál de estos barrios tiene mayor densidad de población?",
-    "opts": [
-     "Zazpikaleak",
-     "Ametzola",
-     "Iturralde",
-     "Solokoetxe"
-    ],
-    "ans": 2,
-    "info": "Iturralde tenía la mayor densidad del grupo.",
-    "tipo": "densityCompare",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Cuál de estos barrios NO pertenece al distrito Ibaiondo?",
-    "opts": [
-     "Zabala",
-     "San Francisco",
-     "Iturralde",
-     "San Pedro de Deusto"
-    ],
-    "ans": 3,
-    "info": "San Pedro de Deusto no está en Ibaiondo.",
-    "tipo": "notInDistrict",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Tiene Zazpikaleak parada de tranvía?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 1,
-    "info": "Sí, Zazpikaleak cuenta con parada de tranvía.",
-    "tipo": "tranviaTF",
-    "fuente": "https://www.euskotren.eus/es/tranvia/bilbao",
-    "fuenteTitulo": "Euskotren"
-   },
-   {
-    "q": "¿El hito «Las Siete Calles: Somera, Artekale, Tendería, Belostikale, Carnicería Vieja, Barrenkale y Barrenkale Barrena» está en Zazpikaleak?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 1,
-    "info": "Sí, está en Zazpikaleak.",
-    "tipo": "tfHitoYes",
-    "fuente": "https://es.wikipedia.org/wiki/Casco_Viejo_(Bilbao)",
-    "fuenteTitulo": "Wikipedia: Casco Viejo (Bilbao)"
-   },
-   {
-    "q": "¿El hito «Iglesia de San Pedro de Deusto, gótico vasco y núcleo originario de la anteiglesia» está en Zazpikaleak?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 1,
-    "info": "No, ese hito no está en Zazpikaleak.",
-    "tipo": "tfHitoNo",
-    "fuente": "https://es.wikipedia.org/wiki/Casco_Viejo_(Bilbao)",
-    "fuenteTitulo": "Wikipedia: Casco Viejo (Bilbao)"
-   }
-  ]
- },
- {
   "nombre": "Casco Viejo",
   "distrito": "Ibaiondo",
   "lema": "El origen de todas las leyendas",
@@ -5946,7 +5061,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿A qué distrito de Bilbao pertenece el barrio de Casco Viejo?",
     "opts": [
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Errekalde",
      "Ibaiondo",
      "Begoña"
@@ -6003,12 +5118,12 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Qué estación de metro da servicio a Casco Viejo?",
     "opts": [
      "Uribarri (L3)",
-     "Zazpikaleak/Casco Viejo (L1/L2/L3)",
+     "Casco Viejo/Casco Viejo (L1/L2/L3)",
      "Zurbaranbarri (L3)",
      "Sarriko (L1/L2)"
     ],
     "ans": 1,
-    "info": "La estación de metro más próxima es Zazpikaleak/Casco Viejo (L1/L2/L3).",
+    "info": "La estación de metro más próxima es Casco Viejo/Casco Viejo (L1/L2/L3).",
     "tipo": "metro",
     "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
     "fuenteTitulo": "Metro Bilbao: datos de estaciones"
@@ -6018,11 +5133,11 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Metro · Santutxu (L1/L2)",
      "Tren · Renfe Cercanías Olabeaga",
-     "Metro · Zazpikaleak/Casco Viejo (L1/L2/L3)",
+     "Metro · Casco Viejo/Casco Viejo (L1/L2/L3)",
      "Metro · Zurbaranbarri (L3)"
     ],
     "ans": 2,
-    "info": "Casco Viejo: Metro · Zazpikaleak/Casco Viejo (L1/L2/L3). Intercambiador de las tres líneas de metro; tranvía en Arriaga y Ribera",
+    "info": "Casco Viejo: Metro · Casco Viejo/Casco Viejo (L1/L2/L3). Intercambiador de las tres líneas de metro; tranvía en Arriaga y Ribera",
     "tipo": "access",
     "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
     "fuenteTitulo": "Metro Bilbao: datos de estaciones"
@@ -6061,10 +5176,10 @@ export const BARRIOS_TRIVIA = [
      "San Ignacio",
      "Otxarkoaga",
      "Castaños",
-     "Zazpikaleak"
+     "Casco Viejo"
     ],
     "ans": 3,
-    "info": "Casco Viejo y Zazpikaleak están en el distrito Ibaiondo.",
+    "info": "Casco Viejo y Casco Viejo están en el distrito Ibaiondo.",
     "tipo": "sameDistrict",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -6090,19 +5205,19 @@ export const BARRIOS_TRIVIA = [
      "Sí"
     ],
     "ans": 1,
-    "info": "Sí: Zazpikaleak/Casco Viejo (L1/L2/L3).",
+    "info": "Sí: Casco Viejo/Casco Viejo (L1/L2/L3).",
     "tipo": "metroTF",
     "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
     "fuenteTitulo": "Metro Bilbao: datos de estaciones"
    },
    {
-    "q": "¿La estación de metro Zazpikaleak/Casco Viejo (L1/L2/L3) da servicio a Casco Viejo?",
+    "q": "¿La estación de metro Casco Viejo/Casco Viejo (L1/L2/L3) da servicio a Casco Viejo?",
     "opts": [
      "No",
      "Sí"
     ],
     "ans": 1,
-    "info": "Sí, Zazpikaleak/Casco Viejo (L1/L2/L3) es la estación de metro de Casco Viejo.",
+    "info": "Sí, Casco Viejo/Casco Viejo (L1/L2/L3) es la estación de metro de Casco Viejo.",
     "tipo": "metroStationTF",
     "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
     "fuenteTitulo": "Metro Bilbao: datos de estaciones"
@@ -6136,13 +5251,13 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Cuál de estos barrios es más extenso?",
     "opts": [
-     "Zorrotza",
+     "Zorroza",
      "Abando",
      "Casco Viejo",
      "Txurdinaga"
     ],
     "ans": 0,
-    "info": "Zorrotza era el más extenso del grupo.",
+    "info": "Zorroza era el más extenso del grupo.",
     "tipo": "surfaceCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -6151,12 +5266,12 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Cuál de estos barrios tiene mayor densidad de población?",
     "opts": [
      "Casco Viejo",
-     "Ametzola",
-     "Iturralde",
+     "Amezola",
+     "Iturrialde",
      "Solokoetxe"
     ],
     "ans": 2,
-    "info": "Iturralde tenía la mayor densidad del grupo.",
+    "info": "Iturrialde tenía la mayor densidad del grupo.",
     "tipo": "densityCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -6164,9 +5279,9 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Cuál de estos barrios NO pertenece al distrito Ibaiondo?",
     "opts": [
-     "Zazpikaleak",
+     "Casco Viejo",
      "San Pedro de Deusto",
-     "Iturralde",
+     "Iturrialde",
      "La Peña"
     ],
     "ans": 1,
@@ -6235,7 +5350,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿A qué distrito de Bilbao pertenece el barrio de Bilbao La Vieja?",
     "opts": [
      "Otxarkoaga-Txurdinaga",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Ibaiondo",
      "Errekalde"
     ],
@@ -6389,12 +5504,12 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Qué otro barrio pertenece al mismo distrito que Bilbao La Vieja?",
     "opts": [
      "Castaños",
-     "Zazpikaleak",
+     "Casco Viejo",
      "Kastrexana",
      "Artxanda"
     ],
     "ans": 1,
-    "info": "Bilbao La Vieja y Zazpikaleak están en el distrito Ibaiondo.",
+    "info": "Bilbao La Vieja y Casco Viejo están en el distrito Ibaiondo.",
     "tipo": "sameDistrict",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -6403,8 +5518,8 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Qué barrio pertenece al distrito Ibaiondo?",
     "opts": [
      "Bilbao La Vieja",
-     "Zorrotzaurre",
-     "Zorrotza",
+     "La Ribera",
+     "Zorroza",
      "Basurto"
     ],
     "ans": 0,
@@ -6457,7 +5572,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué barrio de Bilbao está «Plaza de Martzana»?",
     "opts": [
      "Bilbao La Vieja",
-     "Iturrigorri - Peñascal",
+     "Iturrigorri-Peñascal",
      "Mina del Morro",
      "San Ignacio"
     ],
@@ -6499,12 +5614,12 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Cuál de estos barrios es más extenso?",
     "opts": [
      "Bilbao La Vieja",
-     "Zorrotza",
+     "Zorroza",
      "Txurdinaga",
      "Abando"
     ],
     "ans": 1,
-    "info": "Zorrotza era el más extenso del grupo.",
+    "info": "Zorroza era el más extenso del grupo.",
     "tipo": "surfaceCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -6590,7 +5705,7 @@ export const BARRIOS_TRIVIA = [
      "Metro · Uribarri (L3)",
      "Solo autobús",
      "Metro (Indautxu)",
-     "Metro · Zazpikaleak/Casco Viejo (L1/L2/L3)"
+     "Metro · Casco Viejo/Casco Viejo (L1/L2/L3)"
     ],
     "ans": 1,
     "info": "San Francisco: Solo autobús. Solo autobús; próxima la estación de Zabálburu",
@@ -6617,8 +5732,8 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Ciudad Jardín",
      "San Francisco",
-     "Masustegi",
-     "Monte Caramelo"
+     "Masustegi-Monte Caramelo",
+     "Masustegi-Monte Caramelo-Monte Caramelo"
     ],
     "ans": 1,
     "info": "«Memoria del convento de San Francisco (bula de 1475), que da nombre al barrio» está en San Francisco.",
@@ -6674,7 +5789,7 @@ export const BARRIOS_TRIVIA = [
      "Arabella",
      "San Francisco",
      "Santutxu",
-     "Ametzola"
+     "Amezola"
     ],
     "ans": 1,
     "info": "«Plaza Corazón de María» pertenece a San Francisco.",
@@ -6686,12 +5801,12 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Qué otro barrio pertenece al mismo distrito que San Francisco?",
     "opts": [
      "Guggenheim - Ensanche",
-     "Zazpikaleak",
-     "Masustegi",
+     "Casco Viejo",
+     "Masustegi-Monte Caramelo",
      "Albia"
     ],
     "ans": 1,
-    "info": "San Francisco y Zazpikaleak están en el distrito Ibaiondo.",
+    "info": "San Francisco y Casco Viejo están en el distrito Ibaiondo.",
     "tipo": "sameDistrict",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -6699,10 +5814,10 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Qué barrio pertenece al distrito Ibaiondo?",
     "opts": [
-     "Ametzola",
+     "Amezola",
      "San Francisco",
      "Abando",
-     "Masustegi"
+     "Masustegi-Monte Caramelo"
     ],
     "ans": 1,
     "info": "San Francisco está en el distrito Ibaiondo.",
@@ -6768,7 +5883,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué distrito se encuentra el hito «Memoria del convento de San Francisco (bula de 1475), que da nombre al barrio»?",
     "opts": [
      "Ibaiondo",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Deustu",
      "Uribarri"
     ],
@@ -6797,11 +5912,11 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "San Francisco",
      "Txurdinaga",
-     "Zorrotza",
+     "Zorroza",
      "Abando"
     ],
     "ans": 2,
-    "info": "Zorrotza era el más extenso del grupo.",
+    "info": "Zorroza era el más extenso del grupo.",
     "tipo": "surfaceCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -6900,7 +6015,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Cuál de estos hitos es característico de Zabala?",
     "opts": [
-     "Estación de Ametzola, cubierta por la galería del parque",
+     "Estación de Amezola, cubierta por la galería del parque",
      "Casas ferroviarias de 1922: siete grupos con 275 viviendas",
      "Jardines de Albia, en el Ensanche",
      "Antiguo lavadero de Castaños, obra de Ricardo Bastida"
@@ -6944,7 +6059,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Iralabarri",
      "Zabala",
-     "Iturrigorri - Peñascal",
+     "Iturrigorri-Peñascal",
      "Indautxu"
     ],
     "ans": 1,
@@ -6956,9 +6071,9 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Calle Bruno Mauricio de Zabala, arteria del barrio»?",
     "opts": [
-     "Ribera de Deusto",
+     "La Ribera",
      "Zabala",
-     "Zorrotza",
+     "Zorroza",
      "Artxanda"
     ],
     "ans": 1,
@@ -6971,12 +6086,12 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Qué otro barrio pertenece al mismo distrito que Zabala?",
     "opts": [
      "Uribarri",
-     "Zazpikaleak",
+     "Casco Viejo",
      "Uretamendi",
      "Elorrieta"
     ],
     "ans": 1,
-    "info": "Zabala y Zazpikaleak están en el distrito Ibaiondo.",
+    "info": "Zabala y Casco Viejo están en el distrito Ibaiondo.",
     "tipo": "sameDistrict",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -6986,8 +6101,8 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Zabala",
      "Iralabarri",
-     "Zorrotza",
-     "Iturrigorri - Peñascal"
+     "Zorroza",
+     "Iturrigorri-Peñascal"
     ],
     "ans": 0,
     "info": "Zabala está en el distrito Ibaiondo.",
@@ -7066,13 +6181,13 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Cuál de estos barrios es más extenso?",
     "opts": [
-     "Zorrotza",
+     "Zorroza",
      "Abando",
      "Txurdinaga",
      "Zabala"
     ],
     "ans": 0,
-    "info": "Zorrotza era el más extenso del grupo.",
+    "info": "Zorroza era el más extenso del grupo.",
     "tipo": "surfaceCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -7081,12 +6196,12 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Cuál de estos barrios tiene mayor densidad de población?",
     "opts": [
      "Solokoetxe",
-     "Iturralde",
+     "Iturrialde",
      "Zabala",
-     "Ametzola"
+     "Amezola"
     ],
     "ans": 1,
-    "info": "Iturralde tenía la mayor densidad del grupo.",
+    "info": "Iturrialde tenía la mayor densidad del grupo.",
     "tipo": "densityCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -7097,7 +6212,7 @@ export const BARRIOS_TRIVIA = [
      "Bilbao La Vieja",
      "Miribilla",
      "San Pedro de Deusto",
-     "Iturralde"
+     "Iturrialde"
     ],
     "ans": 2,
     "info": "San Pedro de Deusto no está en Ibaiondo.",
@@ -7130,7 +6245,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿A qué distrito de Bilbao pertenece el barrio de Atxuri?",
     "opts": [
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Begoña",
      "Abando",
      "Ibaiondo"
@@ -7284,13 +6399,13 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Qué otro barrio pertenece al mismo distrito que Atxuri?",
     "opts": [
-     "Zazpikaleak",
+     "Casco Viejo",
      "Ibarrekolanda",
-     "Ribera de Deusto",
-     "Masustegi"
+     "La Ribera",
+     "Masustegi-Monte Caramelo"
     ],
     "ans": 0,
-    "info": "Atxuri y Zazpikaleak están en el distrito Ibaiondo.",
+    "info": "Atxuri y Casco Viejo están en el distrito Ibaiondo.",
     "tipo": "sameDistrict",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -7341,7 +6456,7 @@ export const BARRIOS_TRIVIA = [
      "San Mamés",
      "Atxuri",
      "Otxarkoaga",
-     "Zorrotzaurre"
+     "La Ribera"
     ],
     "ans": 1,
     "info": "«Antiguo hospital de Bilbao, primera sede del Museo de Bellas Artes (1914) y hoy instituto Emilio Campuzano» está en Atxuri.",
@@ -7382,7 +6497,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Otxarkoaga-Txurdinaga",
      "Errekalde",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Ibaiondo"
     ],
     "ans": 3,
@@ -7394,13 +6509,13 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Cuál de estos barrios es más extenso?",
     "opts": [
-     "Zorrotza",
+     "Zorroza",
      "Txurdinaga",
      "Atxuri",
      "Abando"
     ],
     "ans": 0,
-    "info": "Zorrotza era el más extenso del grupo.",
+    "info": "Zorroza era el más extenso del grupo.",
     "tipo": "surfaceCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -7408,11 +6523,11 @@ export const BARRIOS_TRIVIA = [
   ]
  },
  {
-  "nombre": "Iturralde",
+  "nombre": "Iturrialde",
   "distrito": "Ibaiondo",
   "lema": "Fuentes tranquilas junto al Casco",
   "pintxo": {
-   "nombre": "Pintxo de pimiento verde de Iturralde",
+   "nombre": "Pintxo de pimiento verde de Iturrialde",
    "ingrediente": "pimiento verde",
    "color": "#d9c37a",
    "forma": 1
@@ -7425,7 +6540,7 @@ export const BARRIOS_TRIVIA = [
   ],
   "preguntas": [
    {
-    "q": "¿A qué distrito de Bilbao pertenece el barrio de Iturralde?",
+    "q": "¿A qué distrito de Bilbao pertenece el barrio de Iturrialde?",
     "opts": [
      "Uribarri",
      "Ibaiondo",
@@ -7433,13 +6548,13 @@ export const BARRIOS_TRIVIA = [
      "Deustu"
     ],
     "ans": 1,
-    "info": "Iturralde forma parte del distrito Ibaiondo.",
+    "info": "Iturrialde forma parte del distrito Ibaiondo.",
     "tipo": "district",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Cuántos habitantes tenía Iturralde en el padrón de 2023?",
+    "q": "¿Cuántos habitantes tenía Iturrialde en el padrón de 2023?",
     "opts": [
      "5737",
      "19.961",
@@ -7447,13 +6562,13 @@ export const BARRIOS_TRIVIA = [
      "1685"
     ],
     "ans": 0,
-    "info": "El padrón municipal de 2023 registraba 5737 habitantes en Iturralde.",
+    "info": "El padrón municipal de 2023 registraba 5737 habitantes en Iturrialde.",
     "tipo": "population",
     "fuente": "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv",
     "fuenteTitulo": "Ayuntamiento de Bilbao: padrón por barrio 2023"
    },
    {
-    "q": "¿Qué superficie aproximada tiene Iturralde?",
+    "q": "¿Qué superficie aproximada tiene Iturrialde?",
     "opts": [
      "77 ha",
      "26 ha",
@@ -7461,13 +6576,13 @@ export const BARRIOS_TRIVIA = [
      "41 ha"
     ],
     "ans": 2,
-    "info": "Iturralde ocupa aproximadamente 12 ha.",
+    "info": "Iturrialde ocupa aproximadamente 12 ha.",
     "tipo": "surface",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Cuál es la densidad de población aproximada de Iturralde?",
+    "q": "¿Cuál es la densidad de población aproximada de Iturrialde?",
     "opts": [
      "315,3 hab/ha",
      "218,2 hab/ha",
@@ -7475,13 +6590,13 @@ export const BARRIOS_TRIVIA = [
      "478,1 hab/ha"
     ],
     "ans": 3,
-    "info": "La densidad de Iturralde ronda los 478,1 hab/ha.",
+    "info": "La densidad de Iturrialde ronda los 478,1 hab/ha.",
     "tipo": "density",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Cómo se accede principalmente al barrio de Iturralde?",
+    "q": "¿Cómo se accede principalmente al barrio de Iturrialde?",
     "opts": [
      "Metro · Santutxu (L1/L2)",
      "Solo autobús",
@@ -7489,13 +6604,13 @@ export const BARRIOS_TRIVIA = [
      "Metro · Uribarri (L3)"
     ],
     "ans": 1,
-    "info": "Iturralde: Solo autobús. Solo autobús; entre Casco Viejo y Santutxu por Iturribide",
+    "info": "Iturrialde: Solo autobús. Solo autobús; entre Casco Viejo y Santutxu por Iturribide",
     "tipo": "access",
     "fuente": "http://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
     "fuenteTitulo": "Ayuntamiento de Bilbao: nomenclátor 2022"
    },
    {
-    "q": "¿Cuál de estos hitos es característico de Iturralde?",
+    "q": "¿Cuál de estos hitos es característico de Iturrialde?",
     "opts": [
      "Estación de Atxuri (1913, Manuel María Smith), hoy cabecera del tranvía",
      "Restaurante El Amparo, antiguo caserío",
@@ -7503,7 +6618,7 @@ export const BARRIOS_TRIVIA = [
      "Estadio San Mamés, inaugurado en 2013"
     ],
     "ans": 2,
-    "info": "«Museo de Pasos de Semana Santa de Bilbao» es un hito de Iturralde.",
+    "info": "«Museo de Pasos de Semana Santa de Bilbao» es un hito de Iturrialde.",
     "tipo": "hitoId",
     "fuente": "https://ca.wikipedia.org/wiki/Iturrialde",
     "fuenteTitulo": "Wikipedia (ca): Iturrialde"
@@ -7514,16 +6629,16 @@ export const BARRIOS_TRIVIA = [
      "San Adrián",
      "Zabala",
      "San Mamés",
-     "Iturralde"
+     "Iturrialde"
     ],
     "ans": 3,
-    "info": "«Museo de Pasos de Semana Santa de Bilbao» está en Iturralde.",
+    "info": "«Museo de Pasos de Semana Santa de Bilbao» está en Iturrialde.",
     "tipo": "hitoRev",
     "fuente": "https://ca.wikipedia.org/wiki/Iturrialde",
     "fuenteTitulo": "Wikipedia (ca): Iturrialde"
    },
    {
-    "q": "¿Cuál de estas plazas o parques pertenece a Iturralde?",
+    "q": "¿Cuál de estas plazas o parques pertenece a Iturrialde?",
     "opts": [
      "Jardines de Intxaurtxueta",
      "Plaza Tomás Meabe",
@@ -7531,7 +6646,7 @@ export const BARRIOS_TRIVIA = [
      "Parque de Miribilla (50.000 m²), atalaya sobre Bilbao"
     ],
     "ans": 1,
-    "info": "«Plaza Tomás Meabe» está en Iturralde.",
+    "info": "«Plaza Tomás Meabe» está en Iturrialde.",
     "tipo": "espacioId",
     "fuente": "https://ca.wikipedia.org/wiki/Iturrialde",
     "fuenteTitulo": "Wikipedia (ca): Iturrialde"
@@ -7540,12 +6655,12 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué barrio de Bilbao está «Plaza Tomás Meabe»?",
     "opts": [
      "Iralabarri",
-     "Zorrotza",
-     "Iturralde",
+     "Zorroza",
+     "Iturrialde",
      "Basurto"
     ],
     "ans": 2,
-    "info": "«Plaza Tomás Meabe» pertenece a Iturralde.",
+    "info": "«Plaza Tomás Meabe» pertenece a Iturrialde.",
     "tipo": "espacioRev",
     "fuente": "https://ca.wikipedia.org/wiki/Iturrialde",
     "fuenteTitulo": "Wikipedia (ca): Iturrialde"
@@ -7556,24 +6671,24 @@ export const BARRIOS_TRIVIA = [
      "Kastrexana",
      "Ibarrekolanda",
      "Guggenheim - Ensanche",
-     "Iturralde"
+     "Iturrialde"
     ],
     "ans": 3,
-    "info": "«Calle Iturribide, eje entre Casco Viejo y Santutxu» está en Iturralde.",
+    "info": "«Calle Iturribide, eje entre Casco Viejo y Santutxu» está en Iturrialde.",
     "tipo": "hitoRev",
     "fuente": "https://ca.wikipedia.org/wiki/Iturrialde",
     "fuenteTitulo": "Wikipedia (ca): Iturrialde"
    },
    {
-    "q": "¿Qué otro barrio pertenece al mismo distrito que Iturralde?",
+    "q": "¿Qué otro barrio pertenece al mismo distrito que Iturrialde?",
     "opts": [
-     "Zazpikaleak",
+     "Casco Viejo",
      "Castaños",
      "San Mamés",
-     "Monte Caramelo"
+     "Masustegi-Monte Caramelo-Monte Caramelo"
     ],
     "ans": 0,
-    "info": "Iturralde y Zazpikaleak están en el distrito Ibaiondo.",
+    "info": "Iturrialde y Casco Viejo están en el distrito Ibaiondo.",
     "tipo": "sameDistrict",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -7581,25 +6696,25 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Qué barrio pertenece al distrito Ibaiondo?",
     "opts": [
-     "Ribera de Deusto",
+     "La Ribera",
      "Zurbaran",
-     "Zorrotza",
-     "Iturralde"
+     "Zorroza",
+     "Iturrialde"
     ],
     "ans": 3,
-    "info": "Iturralde está en el distrito Ibaiondo.",
+    "info": "Iturrialde está en el distrito Ibaiondo.",
     "tipo": "distritoRev",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Tiene Iturralde estación de metro propia?",
+    "q": "¿Tiene Iturrialde estación de metro propia?",
     "opts": [
      "Sí",
      "No"
     ],
     "ans": 1,
-    "info": "Iturralde no tiene estación de metro.",
+    "info": "Iturrialde no tiene estación de metro.",
     "tipo": "metroTF",
     "fuente": "http://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
     "fuenteTitulo": "Ayuntamiento de Bilbao: nomenclátor 2022"
@@ -7607,7 +6722,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Cuál de estos barrios tenía más habitantes en 2023?",
     "opts": [
-     "Iturralde",
+     "Iturrialde",
      "Santutxu",
      "Indautxu",
      "Abando"
@@ -7627,7 +6742,7 @@ export const BARRIOS_TRIVIA = [
      "Uribarri"
     ],
     "ans": 0,
-    "info": "«Museo de Pasos de Semana Santa de Bilbao» está en Iturralde, distrito Ibaiondo.",
+    "info": "«Museo de Pasos de Semana Santa de Bilbao» está en Iturrialde, distrito Ibaiondo.",
     "tipo": "hitoDistrito",
     "fuente": "https://ca.wikipedia.org/wiki/Iturrialde",
     "fuenteTitulo": "Wikipedia (ca): Iturrialde"
@@ -7637,11 +6752,11 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Abando",
      "Errekalde",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Ibaiondo"
     ],
     "ans": 3,
-    "info": "«Plaza Tomás Meabe» está en Iturralde, distrito Ibaiondo.",
+    "info": "«Plaza Tomás Meabe» está en Iturrialde, distrito Ibaiondo.",
     "tipo": "espacioDistrito",
     "fuente": "https://ca.wikipedia.org/wiki/Iturrialde",
     "fuenteTitulo": "Wikipedia (ca): Iturrialde"
@@ -7651,11 +6766,11 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Abando",
      "Txurdinaga",
-     "Iturralde",
-     "Zorrotza"
+     "Iturrialde",
+     "Zorroza"
     ],
     "ans": 3,
-    "info": "Zorrotza era el más extenso del grupo.",
+    "info": "Zorroza era el más extenso del grupo.",
     "tipo": "surfaceCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -7664,12 +6779,12 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Cuál de estos barrios tiene mayor densidad de población?",
     "opts": [
      "Zabala",
-     "Ametzola",
-     "Iturralde",
+     "Amezola",
+     "Iturrialde",
      "Solokoetxe"
     ],
     "ans": 2,
-    "info": "Iturralde tenía la mayor densidad del grupo.",
+    "info": "Iturrialde tenía la mayor densidad del grupo.",
     "tipo": "densityCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -7689,13 +6804,13 @@ export const BARRIOS_TRIVIA = [
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿El hito «Museo de Pasos de Semana Santa de Bilbao» está en Iturralde?",
+    "q": "¿El hito «Museo de Pasos de Semana Santa de Bilbao» está en Iturrialde?",
     "opts": [
      "Sí",
      "No"
     ],
     "ans": 0,
-    "info": "Sí, está en Iturralde.",
+    "info": "Sí, está en Iturrialde.",
     "tipo": "tfHitoYes",
     "fuente": "https://ca.wikipedia.org/wiki/Iturrialde",
     "fuenteTitulo": "Wikipedia (ca): Iturrialde"
@@ -7779,7 +6894,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Cómo se accede principalmente al barrio de Solokoetxe?",
     "opts": [
-     "Metro · Zazpikaleak/Casco Viejo (L1/L2/L3)",
+     "Metro · Casco Viejo/Casco Viejo (L1/L2/L3)",
      "Metro · Santutxu (L1/L2)",
      "Solo autobús",
      "Tren · Renfe Cercanías Olabeaga"
@@ -7877,13 +6992,13 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Qué otro barrio pertenece al mismo distrito que Solokoetxe?",
     "opts": [
-     "Zorrotzaurre",
+     "La Ribera",
      "Betolaza",
      "Abando",
-     "Zazpikaleak"
+     "Casco Viejo"
     ],
     "ans": 3,
-    "info": "Solokoetxe y Zazpikaleak están en el distrito Ibaiondo.",
+    "info": "Solokoetxe y Casco Viejo están en el distrito Ibaiondo.",
     "tipo": "sameDistrict",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -7961,11 +7076,11 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Abando",
      "Txurdinaga",
-     "Zorrotza",
+     "Zorroza",
      "Solokoetxe"
     ],
     "ans": 2,
-    "info": "Zorrotza era el más extenso del grupo.",
+    "info": "Zorroza era el más extenso del grupo.",
     "tipo": "surfaceCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -7973,13 +7088,13 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Cuál de estos barrios tiene mayor densidad de población?",
     "opts": [
-     "Iturralde",
+     "Iturrialde",
      "Solokoetxe",
-     "Ametzola",
+     "Amezola",
      "Zabala"
     ],
     "ans": 0,
-    "info": "Iturralde tenía la mayor densidad del grupo.",
+    "info": "Iturrialde tenía la mayor densidad del grupo.",
     "tipo": "densityCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -7988,7 +7103,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Cuál de estos barrios NO pertenece al distrito Ibaiondo?",
     "opts": [
      "Miribilla",
-     "Iturralde",
+     "Iturrialde",
      "San Pedro de Deusto",
      "Atxuri"
     ],
@@ -8111,7 +7226,7 @@ export const BARRIOS_TRIVIA = [
      "San Mamés",
      "La Peña",
      "Iralabarri",
-     "Zorrotza"
+     "Zorroza"
     ],
     "ans": 1,
     "info": "«Ermita de Nuestra Señora de La Peña de Francia, que da nombre al barrio» está en La Peña.",
@@ -8167,7 +7282,7 @@ export const BARRIOS_TRIVIA = [
      "La Peña",
      "Albia",
      "San Ignacio",
-     "Masustegi"
+     "Masustegi-Monte Caramelo"
     ],
     "ans": 0,
     "info": "«Campa de Ibaizabal» pertenece a La Peña.",
@@ -8180,11 +7295,11 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "San Pedro de Deusto",
      "Olabeaga",
-     "Zazpikaleak",
+     "Casco Viejo",
      "San Ignacio"
     ],
     "ans": 2,
-    "info": "La Peña y Zazpikaleak están en el distrito Ibaiondo.",
+    "info": "La Peña y Casco Viejo están en el distrito Ibaiondo.",
     "tipo": "sameDistrict",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -8195,7 +7310,7 @@ export const BARRIOS_TRIVIA = [
      "Arabella",
      "Ciudad Jardín",
      "La Peña",
-     "Ribera de Deusto"
+     "La Ribera"
     ],
     "ans": 2,
     "info": "La Peña está en el distrito Ibaiondo.",
@@ -8234,7 +7349,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Altamira",
      "Uretamendi",
-     "Masustegi",
+     "Masustegi-Monte Caramelo",
      "La Peña"
     ],
     "ans": 3,
@@ -8246,7 +7361,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué distrito se encuentra el hito «Ermita de Nuestra Señora de La Peña de Francia, que da nombre al barrio»?",
     "opts": [
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Ibaiondo",
      "Deustu",
      "Begoña"
@@ -8263,7 +7378,7 @@ export const BARRIOS_TRIVIA = [
      "Otxarkoaga-Txurdinaga",
      "Ibaiondo",
      "Uribarri",
-     "Basurtu-Zorrotza"
+     "Basurtu-Zorroza"
     ],
     "ans": 1,
     "info": "«Parque de Ibaieder, con tirolina y zona de skate» está en La Peña, distrito Ibaiondo.",
@@ -8277,10 +7392,10 @@ export const BARRIOS_TRIVIA = [
      "Abando",
      "Txurdinaga",
      "La Peña",
-     "Zorrotza"
+     "Zorroza"
     ],
     "ans": 3,
-    "info": "Zorrotza era el más extenso del grupo.",
+    "info": "Zorroza era el más extenso del grupo.",
     "tipo": "surfaceCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -8288,13 +7403,13 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Cuál de estos barrios tiene mayor densidad de población?",
     "opts": [
-     "Iturralde",
-     "Ametzola",
+     "Iturrialde",
+     "Amezola",
      "Solokoetxe",
      "La Peña"
     ],
     "ans": 0,
-    "info": "Iturralde tenía la mayor densidad del grupo.",
+    "info": "Iturrialde tenía la mayor densidad del grupo.",
     "tipo": "densityCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -8324,7 +7439,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Abando",
      "Ibaiondo",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Uribarri"
     ],
     "ans": 1,
@@ -8379,8 +7494,8 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Cómo se accede principalmente al barrio de Miribilla?",
     "opts": [
      "Solo autobús",
-     "Metro · Zazpikaleak/Casco Viejo (L1/L2/L3)",
-     "Tren · Renfe Cercanías Ametzola",
+     "Metro · Casco Viejo/Casco Viejo (L1/L2/L3)",
+     "Tren · Renfe Cercanías Amezola",
      "Tren · Renfe Cercanías Miribilla"
     ],
     "ans": 3,
@@ -8408,7 +7523,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Campuzano",
      "Ibarrekolanda",
-     "Ribera de Deusto",
+     "La Ribera",
      "Miribilla"
     ],
     "ans": 3,
@@ -8463,7 +7578,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué barrio de Bilbao está «Parque de Miribilla (50.000 m²), atalaya sobre Bilbao»?",
     "opts": [
      "Elorrieta",
-     "Iturrigorri - Peñascal",
+     "Iturrigorri-Peñascal",
      "Miribilla",
      "Albia"
     ],
@@ -8478,11 +7593,11 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Ciudad Jardín",
      "Albia",
-     "Zazpikaleak",
+     "Casco Viejo",
      "Uretamendi"
     ],
     "ans": 2,
-    "info": "Miribilla y Zazpikaleak están en el distrito Ibaiondo.",
+    "info": "Miribilla y Casco Viejo están en el distrito Ibaiondo.",
     "tipo": "sameDistrict",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -8533,7 +7648,7 @@ export const BARRIOS_TRIVIA = [
      "Basurto",
      "Miribilla",
      "Otxarkoaga",
-     "Zorrotzaurre"
+     "La Ribera"
     ],
     "ans": 1,
     "info": "«Antiguas minas de hierro sobre las que se levantó el barrio» está en Miribilla.",
@@ -8574,7 +7689,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Errekalde",
      "Abando",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Ibaiondo"
     ],
     "ans": 3,
@@ -8586,13 +7701,13 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Cuál de estos barrios es más extenso?",
     "opts": [
-     "Zorrotza",
+     "Zorroza",
      "Abando",
      "Txurdinaga",
      "Miribilla"
     ],
     "ans": 0,
-    "info": "Zorrotza era el más extenso del grupo.",
+    "info": "Zorroza era el más extenso del grupo.",
     "tipo": "surfaceCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -8705,8 +7820,8 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Jardines Emiliano Arriaga como espacio deportivo de referencia»?",
     "opts": [
      "Arabella",
-     "Ametzola",
-     "Zazpikaleak",
+     "Amezola",
+     "Casco Viejo",
      "San Adrián"
     ],
     "ans": 3,
@@ -8733,7 +7848,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué barrio de Bilbao está «Jardines Emiliano Arriaga, con cancha de baloncesto»?",
     "opts": [
      "San Adrián",
-     "Zorrotzaurre",
+     "La Ribera",
      "Errekaldeberri",
      "Ibarrekolanda"
     ],
@@ -8761,12 +7876,12 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Qué otro barrio pertenece al mismo distrito que San Adrián?",
     "opts": [
      "Abando",
-     "Zorrotzaurre",
-     "Zazpikaleak",
+     "La Ribera",
+     "Casco Viejo",
      "Zurbaran"
     ],
     "ans": 2,
-    "info": "San Adrián y Zazpikaleak están en el distrito Ibaiondo.",
+    "info": "San Adrián y Casco Viejo están en el distrito Ibaiondo.",
     "tipo": "sameDistrict",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -8815,7 +7930,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué distrito se encuentra el hito «Jardines Emiliano Arriaga como espacio deportivo de referencia»?",
     "opts": [
      "Ibaiondo",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Uribarri",
      "Errekalde"
     ],
@@ -8831,7 +7946,7 @@ export const BARRIOS_TRIVIA = [
      "Ibaiondo",
      "Abando",
      "Otxarkoaga-Txurdinaga",
-     "Basurtu-Zorrotza"
+     "Basurtu-Zorroza"
     ],
     "ans": 0,
     "info": "«Jardines Emiliano Arriaga, con cancha de baloncesto» está en San Adrián, distrito Ibaiondo.",
@@ -8844,11 +7959,11 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Txurdinaga",
      "Abando",
-     "Zorrotza",
+     "Zorroza",
      "San Adrián"
     ],
     "ans": 2,
-    "info": "Zorrotza era el más extenso del grupo.",
+    "info": "Zorroza era el más extenso del grupo.",
     "tipo": "surfaceCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -8856,13 +7971,13 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Cuál de estos barrios tiene mayor densidad de población?",
     "opts": [
-     "Ametzola",
-     "Iturralde",
+     "Amezola",
+     "Iturrialde",
      "Solokoetxe",
      "San Adrián"
     ],
     "ans": 1,
-    "info": "Iturralde tenía la mayor densidad del grupo.",
+    "info": "Iturrialde tenía la mayor densidad del grupo.",
     "tipo": "densityCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_5.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -8870,7 +7985,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Cuál de estos barrios NO pertenece al distrito Ibaiondo?",
     "opts": [
-     "Iturralde",
+     "Iturrialde",
      "Atxuri",
      "San Pedro de Deusto",
      "Casco Viejo"
@@ -8892,295 +8007,6 @@ export const BARRIOS_TRIVIA = [
     "tipo": "tfHitoYes",
     "fuente": "https://es.wikipedia.org/wiki/San_Adri%C3%A1n_(Bilbao)",
     "fuenteTitulo": "Wikipedia: San Adrián (Bilbao)"
-   }
-  ]
- },
- {
-  "nombre": "Mina del Morro",
-  "distrito": "Begoña",
-  "lema": "Ecos subterráneos de mineros",
-  "pintxo": {
-   "nombre": "Pintxo de pimiento asado de Mina del Morro",
-   "ingrediente": "pimiento asado",
-   "color": "#e08a4a",
-   "forma": 0
-  },
-  "fuentes": [
-   "https://www.bizkaia.eus/documents/26740887/27190404/industry-and-heritage-01.pdf",
-   "https://bilbaogazte.bilbao.eus/wp-content/uploads/2016/06/montes_distrito4.pdf",
-   "https://es.wikipedia.org/wiki/Bego%C3%B1a",
-   "https://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
-   "https://www.bilbao.eus/bilbaoencifras2011/1_2_4.asp",
-   "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv"
-  ],
-  "preguntas": [
-   {
-    "q": "¿A qué distrito de Bilbao pertenece el barrio de Mina del Morro?",
-    "opts": [
-     "Otxarkoaga-Txurdinaga",
-     "Basurtu-Zorrotza",
-     "Ibaiondo",
-     "Begoña"
-    ],
-    "ans": 3,
-    "info": "Mina del Morro forma parte del distrito Begoña.",
-    "tipo": "district",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_4.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Cómo se accede principalmente al barrio de Mina del Morro?",
-    "opts": [
-     "Metro · Uribarri (L3)",
-     "Metro · Santutxu (L1/L2)",
-     "Metro · Otxarkoaga (L3)",
-     "Solo autobús"
-    ],
-    "ans": 3,
-    "info": "Mina del Morro: Solo autobús. Solo autobús",
-    "tipo": "access",
-    "fuente": "https://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: nomenclátor 2022"
-   },
-   {
-    "q": "¿Cuál de estos hitos es característico de Mina del Morro?",
-    "opts": [
-     "Memoria de la cantera de la mina 'Rosita' (catástrofe de 1899)",
-     "Memoria del antiguo barrio y caseríos de Goiri y del convento de Capuchinos (s. XVIII)",
-     "Antiguo coto minero de El Morro, activo hasta 1970",
-     "Teatro Arriaga (1890, Joaquín Rucoba)"
-    ],
-    "ans": 2,
-    "info": "«Antiguo coto minero de El Morro, activo hasta 1970» es un hito de Mina del Morro. El coto minero de El Morro formó parte de la explotación histórica de hierro de la zona y se mantuvo activo hasta alrededor de 1970.",
-    "tipo": "hitoId",
-    "fuente": "https://es.wikipedia.org/wiki/Bego%C3%B1a",
-    "fuenteTitulo": "Wikipedia: Begoña"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Antiguo coto minero de El Morro, activo hasta 1970»?",
-    "opts": [
-     "Mina del Morro",
-     "Campuzano",
-     "San Mamés",
-     "Uretamendi"
-    ],
-    "ans": 0,
-    "info": "«Antiguo coto minero de El Morro, activo hasta 1970» está en Mina del Morro. El coto minero de El Morro formó parte de la explotación histórica de hierro de la zona y se mantuvo activo hasta alrededor de 1970.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/Bego%C3%B1a",
-    "fuenteTitulo": "Wikipedia: Begoña"
-   },
-   {
-    "q": "¿Cuál de estas plazas o parques pertenece a Mina del Morro?",
-    "opts": [
-     "Fuente de los Jardines de Albia",
-     "Parque de Mina del Morro",
-     "Plaza de Martzana",
-     "Plaza de Garellano"
-    ],
-    "ans": 1,
-    "info": "«Parque de Mina del Morro» está en Mina del Morro.",
-    "tipo": "espacioId",
-    "fuente": "https://es.wikipedia.org/wiki/Bego%C3%B1a",
-    "fuenteTitulo": "Wikipedia: Begoña"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao está «Parque de Mina del Morro»?",
-    "opts": [
-     "Mina del Morro",
-     "Arangoiti",
-     "Zazpikaleak",
-     "Olabeaga"
-    ],
-    "ans": 0,
-    "info": "«Parque de Mina del Morro» pertenece a Mina del Morro.",
-    "tipo": "espacioRev",
-    "fuente": "https://es.wikipedia.org/wiki/Bego%C3%B1a",
-    "fuenteTitulo": "Wikipedia: Begoña"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Galerías y restos de la minería del hierro»?",
-    "opts": [
-     "Solokoetxe",
-     "Mina del Morro",
-     "Abando",
-     "Ribera de Deusto"
-    ],
-    "ans": 1,
-    "info": "«Galerías y restos de la minería del hierro» está en Mina del Morro.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/Bego%C3%B1a",
-    "fuenteTitulo": "Wikipedia: Begoña"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao está «Ladera verde de Santutxu»?",
-    "opts": [
-     "Begoña",
-     "Uribarri",
-     "Elorrieta",
-     "Mina del Morro"
-    ],
-    "ans": 3,
-    "info": "«Ladera verde de Santutxu» pertenece a Mina del Morro.",
-    "tipo": "espacioRev",
-    "fuente": "https://es.wikipedia.org/wiki/Bego%C3%B1a",
-    "fuenteTitulo": "Wikipedia: Begoña"
-   },
-   {
-    "q": "¿Qué otro barrio pertenece al mismo distrito que Mina del Morro?",
-    "opts": [
-     "Larraskitu",
-     "Begoña",
-     "San Adrián",
-     "Iturrigorri - Peñascal"
-    ],
-    "ans": 1,
-    "info": "Mina del Morro y Begoña están en el distrito Begoña.",
-    "tipo": "sameDistrict",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_4.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Qué barrio pertenece al distrito Begoña?",
-    "opts": [
-     "Iturrigorri - Peñascal",
-     "Ibarrekolanda",
-     "San Adrián",
-     "Mina del Morro"
-    ],
-    "ans": 3,
-    "info": "Mina del Morro está en el distrito Begoña.",
-    "tipo": "distritoRev",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_4.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Tiene Mina del Morro estación de metro propia?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 0,
-    "info": "Mina del Morro no tiene estación de metro.",
-    "tipo": "metroTF",
-    "fuente": "https://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: nomenclátor 2022"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Parque de Mina del Morro, en la ladera de Santutxu»?",
-    "opts": [
-     "Elorrieta",
-     "Basurto",
-     "San Francisco",
-     "Mina del Morro"
-    ],
-    "ans": 3,
-    "info": "«Parque de Mina del Morro, en la ladera de Santutxu» está en Mina del Morro.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/Bego%C3%B1a",
-    "fuenteTitulo": "Wikipedia: Begoña"
-   },
-   {
-    "q": "¿En qué distrito se encuentra el hito «Antiguo coto minero de El Morro, activo hasta 1970»?",
-    "opts": [
-     "Deustu",
-     "Begoña",
-     "Uribarri",
-     "Otxarkoaga-Txurdinaga"
-    ],
-    "ans": 1,
-    "info": "«Antiguo coto minero de El Morro, activo hasta 1970» está en Mina del Morro, distrito Begoña. El coto minero de El Morro formó parte de la explotación histórica de hierro de la zona y se mantuvo activo hasta alrededor de 1970.",
-    "tipo": "hitoDistrito",
-    "fuente": "https://es.wikipedia.org/wiki/Bego%C3%B1a",
-    "fuenteTitulo": "Wikipedia: Begoña"
-   },
-   {
-    "q": "¿En qué distrito se encuentra «Parque de Mina del Morro»?",
-    "opts": [
-     "Begoña",
-     "Errekalde",
-     "Deustu",
-     "Uribarri"
-    ],
-    "ans": 0,
-    "info": "«Parque de Mina del Morro» está en Mina del Morro, distrito Begoña.",
-    "tipo": "espacioDistrito",
-    "fuente": "https://es.wikipedia.org/wiki/Bego%C3%B1a",
-    "fuenteTitulo": "Wikipedia: Begoña"
-   },
-   {
-    "q": "¿Cuál de estos barrios NO pertenece al distrito Begoña?",
-    "opts": [
-     "San Pedro de Deusto",
-     "Begoña",
-     "Bolueta",
-     "Santutxu"
-    ],
-    "ans": 0,
-    "info": "San Pedro de Deusto no está en Begoña.",
-    "tipo": "notInDistrict",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_4.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿El hito «Antiguo coto minero de El Morro, activo hasta 1970» está en Mina del Morro?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 0,
-    "info": "Sí, está en Mina del Morro. El coto minero de El Morro formó parte de la explotación histórica de hierro de la zona y se mantuvo activo hasta alrededor de 1970.",
-    "tipo": "tfHitoYes",
-    "fuente": "https://es.wikipedia.org/wiki/Bego%C3%B1a",
-    "fuenteTitulo": "Wikipedia: Begoña"
-   },
-   {
-    "q": "¿El hito «Iglesia de San Pedro de Deusto, gótico vasco y núcleo originario de la anteiglesia» está en Mina del Morro?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 1,
-    "info": "No, ese hito no está en Mina del Morro.",
-    "tipo": "tfHitoNo",
-    "fuente": "https://es.wikipedia.org/wiki/Bego%C3%B1a",
-    "fuenteTitulo": "Wikipedia: Begoña"
-   },
-   {
-    "q": "¿El espacio «Parque de Mina del Morro» está en Mina del Morro?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 1,
-    "info": "Sí, está en Mina del Morro.",
-    "tipo": "tfEspacioYes",
-    "fuente": "https://es.wikipedia.org/wiki/Bego%C3%B1a",
-    "fuenteTitulo": "Wikipedia: Begoña"
-   },
-   {
-    "q": "¿El espacio «Plaza de San Pedro» está en Mina del Morro?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 1,
-    "info": "No, ese espacio no está en Mina del Morro.",
-    "tipo": "tfEspacioNo",
-    "fuente": "https://es.wikipedia.org/wiki/Bego%C3%B1a",
-    "fuenteTitulo": "Wikipedia: Begoña"
-   },
-   {
-    "q": "¿El barrio de Mina del Morro está en el distrito Begoña?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 0,
-    "info": "Sí, pertenece a Begoña.",
-    "tipo": "districtTF",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_4.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    }
   ]
  },
@@ -9350,7 +8176,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Torre Iberdrola, Torre Bizkaia y torres Isozaki Atea»?",
     "opts": [
      "Indautxu",
-     "Zorrotzaurre",
+     "La Ribera",
      "Abando",
      "La Peña"
     ],
@@ -9377,9 +8203,9 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Qué otro barrio pertenece al mismo distrito que Abando?",
     "opts": [
-     "Ribera de Deusto",
+     "La Ribera",
      "Indautxu",
-     "Masustegi",
+     "Masustegi-Monte Caramelo",
      "Arabella"
     ],
     "ans": 1,
@@ -9469,7 +8295,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao está «Parque de la República de Abando»?",
     "opts": [
-     "Iturralde",
+     "Iturrialde",
      "Abando",
      "Iralabarri",
      "San Francisco"
@@ -9508,7 +8334,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿A qué distrito de Bilbao pertenece el barrio de Indautxu?",
     "opts": [
      "Abando",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Begoña",
      "Ibaiondo"
     ],
@@ -9578,7 +8404,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Cómo se accede principalmente al barrio de Indautxu?",
     "opts": [
      "Tren (FEVE) y autobús",
-     "Tren · Renfe Cercanías Ametzola",
+     "Tren · Renfe Cercanías Amezola",
      "Metro · Indautxu (L1/L2)",
      "Tranvía · T1 Atxuri"
     ],
@@ -9633,9 +8459,9 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao está «Plaza de Indautxu»?",
     "opts": [
-     "Zorrotza",
+     "Zorroza",
      "Olabeaga",
-     "Ametzola",
+     "Amezola",
      "Indautxu"
     ],
     "ans": 3,
@@ -9692,7 +8518,7 @@ export const BARRIOS_TRIVIA = [
      "Indautxu",
      "Basurto",
      "Arangoiti",
-     "Masustegi"
+     "Masustegi-Monte Caramelo"
     ],
     "ans": 0,
     "info": "Indautxu está en el distrito Abando.",
@@ -9781,883 +8607,6 @@ export const BARRIOS_TRIVIA = [
   ]
  },
  {
-  "nombre": "Albia",
-  "distrito": "Abando",
-  "lema": "Jardines de sombra y pláticas sabias",
-  "pintxo": {
-   "nombre": "Pintxo de setas de Albia",
-   "ingrediente": "setas",
-   "color": "#f0d27a",
-   "forma": 3
-  },
-  "fuentes": [
-   "https://es.wikipedia.org/wiki/Jardines_de_Albia",
-   "https://www.bilbaoturismo.net/BilbaoTurismo/es/arquitectura/el-ensanche",
-   "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-   "https://www.euskotren.eus/es/tranvia/bilbao",
-   "https://www.bizkaia.eus/Home2/Archivos/DPTO4/Temas/Patrimonio_Cultural/publicaciones/pdf/Ensanches.pdf",
-   "https://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
-   "https://www.bilbao.eus/bilbaoencifras2011/1_2_6.asp",
-   "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv"
-  ],
-  "preguntas": [
-   {
-    "q": "¿A qué distrito de Bilbao pertenece el barrio de Albia?",
-    "opts": [
-     "Basurtu-Zorrotza",
-     "Errekalde",
-     "Deustu",
-     "Abando"
-    ],
-    "ans": 3,
-    "info": "Albia forma parte del distrito Abando.",
-    "tipo": "district",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_6.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Qué estación de metro da servicio a Albia?",
-    "opts": [
-     "Abando (L1/L2)",
-     "Txurdinaga (L3)",
-     "Zazpikaleak/Casco Viejo (L1/L2/L3)",
-     "Otxarkoaga (L3)"
-    ],
-    "ans": 0,
-    "info": "La estación de metro más próxima es Abando (L1/L2).",
-    "tipo": "metro",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿Cómo se accede principalmente al barrio de Albia?",
-    "opts": [
-     "Metro · Sarriko (L1/L2)",
-     "Metro · Txurdinaga (L3)",
-     "Metro · San Inazio (L1/L2)",
-     "Metro (Abando y Moyua)"
-    ],
-    "ans": 3,
-    "info": "Albia: Metro (Abando y Moyua). Metro, tranvía y tren de cercanías",
-    "tipo": "access",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿Cuál de estos hitos es característico de Albia?",
-    "opts": [
-     "Calle Zabalbide, la más larga y alta de Bilbao",
-     "Jardines de Albia, en el Ensanche",
-     "Santa Ana de Bolueta, primera planta moderna de transformación de acero de Bizkaia (1840)",
-     "Restaurante El Amparo, antiguo caserío"
-    ],
-    "ans": 1,
-    "info": "«Jardines de Albia, en el Ensanche» es un hito de Albia.",
-    "tipo": "hitoId",
-    "fuente": "https://es.wikipedia.org/wiki/Jardines_de_Albia",
-    "fuenteTitulo": "Wikipedia: Jardines de Albia"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Jardines de Albia, en el Ensanche»?",
-    "opts": [
-     "Albia",
-     "Arangoiti",
-     "Ibarrekolanda",
-     "Arabella"
-    ],
-    "ans": 0,
-    "info": "«Jardines de Albia, en el Ensanche» está en Albia.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/Jardines_de_Albia",
-    "fuenteTitulo": "Wikipedia: Jardines de Albia"
-   },
-   {
-    "q": "¿Cuál de estas plazas o parques pertenece a Albia?",
-    "opts": [
-     "Área deportiva de la plaza de Rekalde",
-     "Mirador de Uretamendi",
-     "Entorno de la calle Gurtubay",
-     "Jardines de Albia"
-    ],
-    "ans": 3,
-    "info": "«Jardines de Albia» está en Albia.",
-    "tipo": "espacioId",
-    "fuente": "https://es.wikipedia.org/wiki/Jardines_de_Albia",
-    "fuenteTitulo": "Wikipedia: Jardines de Albia"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao está «Fuente de los Jardines de Albia»?",
-    "opts": [
-     "Kastrexana",
-     "Betolaza",
-     "Albia",
-     "Elorrieta"
-    ],
-    "ans": 2,
-    "info": "«Fuente de los Jardines de Albia» pertenece a Albia.",
-    "tipo": "espacioRev",
-    "fuente": "https://es.wikipedia.org/wiki/Jardines_de_Albia",
-    "fuenteTitulo": "Wikipedia: Jardines de Albia"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Estatua de Antonio Trueba en los jardines»?",
-    "opts": [
-     "Indautxu",
-     "La Peña",
-     "Begoña",
-     "Albia"
-    ],
-    "ans": 3,
-    "info": "«Estatua de Antonio Trueba en los jardines» está en Albia.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/Jardines_de_Albia",
-    "fuenteTitulo": "Wikipedia: Jardines de Albia"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao está «Plaza de San Vicente»?",
-    "opts": [
-     "San Mamés",
-     "Castaños",
-     "Albia",
-     "Zorrotza"
-    ],
-    "ans": 2,
-    "info": "«Plaza de San Vicente» pertenece a Albia.",
-    "tipo": "espacioRev",
-    "fuente": "https://es.wikipedia.org/wiki/Jardines_de_Albia",
-    "fuenteTitulo": "Wikipedia: Jardines de Albia"
-   },
-   {
-    "q": "¿Qué otro barrio pertenece al mismo distrito que Albia?",
-    "opts": [
-     "Kastrexana",
-     "Iturrigorri - Peñascal",
-     "Abando",
-     "Gurtubay"
-    ],
-    "ans": 2,
-    "info": "Albia y Abando están en el distrito Abando.",
-    "tipo": "sameDistrict",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_6.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Qué barrio pertenece al distrito Abando?",
-    "opts": [
-     "San Adrián",
-     "San Mamés",
-     "Arangoiti",
-     "Albia"
-    ],
-    "ans": 3,
-    "info": "Albia está en el distrito Abando.",
-    "tipo": "distritoRev",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_6.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Tiene Albia estación de metro propia?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 1,
-    "info": "Sí: Abando (L1/L2).",
-    "tipo": "metroTF",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿La estación de metro Abando (L1/L2) da servicio a Albia?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 0,
-    "info": "Sí, Abando (L1/L2) es la estación de metro de Albia.",
-    "tipo": "metroStationTF",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿La estación de metro Deustu (L1/L2) da servicio a Albia?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 1,
-    "info": "No, Deustu (L1/L2) no es la estación de Albia.",
-    "tipo": "metroStationTFNo",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Fuente de los Jardines de Albia»?",
-    "opts": [
-     "Betolaza",
-     "Ametzola",
-     "Artxanda",
-     "Albia"
-    ],
-    "ans": 3,
-    "info": "«Fuente de los Jardines de Albia» está en Albia.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/Jardines_de_Albia",
-    "fuenteTitulo": "Wikipedia: Jardines de Albia"
-   },
-   {
-    "q": "¿En qué distrito se encuentra el hito «Jardines de Albia, en el Ensanche»?",
-    "opts": [
-     "Ibaiondo",
-     "Begoña",
-     "Abando",
-     "Uribarri"
-    ],
-    "ans": 2,
-    "info": "«Jardines de Albia, en el Ensanche» está en Albia, distrito Abando.",
-    "tipo": "hitoDistrito",
-    "fuente": "https://es.wikipedia.org/wiki/Jardines_de_Albia",
-    "fuenteTitulo": "Wikipedia: Jardines de Albia"
-   },
-   {
-    "q": "¿En qué distrito se encuentra «Fuente de los Jardines de Albia»?",
-    "opts": [
-     "Errekalde",
-     "Deustu",
-     "Abando",
-     "Uribarri"
-    ],
-    "ans": 2,
-    "info": "«Fuente de los Jardines de Albia» está en Albia, distrito Abando.",
-    "tipo": "espacioDistrito",
-    "fuente": "https://es.wikipedia.org/wiki/Jardines_de_Albia",
-    "fuenteTitulo": "Wikipedia: Jardines de Albia"
-   },
-   {
-    "q": "¿Cuál de estos barrios NO pertenece al distrito Abando?",
-    "opts": [
-     "Abando",
-     "Campuzano",
-     "San Pedro de Deusto",
-     "Indautxu"
-    ],
-    "ans": 2,
-    "info": "San Pedro de Deusto no está en Abando.",
-    "tipo": "notInDistrict",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_6.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Tiene Albia parada de tranvía?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 1,
-    "info": "Sí, Albia cuenta con parada de tranvía.",
-    "tipo": "tranviaTF",
-    "fuente": "https://www.euskotren.eus/es/tranvia/bilbao",
-    "fuenteTitulo": "Euskotren"
-   },
-   {
-    "q": "¿El hito «Jardines de Albia, en el Ensanche» está en Albia?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 0,
-    "info": "Sí, está en Albia.",
-    "tipo": "tfHitoYes",
-    "fuente": "https://es.wikipedia.org/wiki/Jardines_de_Albia",
-    "fuenteTitulo": "Wikipedia: Jardines de Albia"
-   }
-  ]
- },
- {
-  "nombre": "Guggenheim - Ensanche",
-  "distrito": "Abando",
-  "lema": "Titanio brillante junto al agua",
-  "pintxo": {
-   "nombre": "Pintxo de txangurro de Guggenheim - Ensanche",
-   "ingrediente": "txangurro",
-   "color": "#a5d8ff",
-   "forma": 4
-  },
-  "fuentes": [
-   "https://www.guggenheim-bilbao.eus/",
-   "https://es.wikipedia.org/wiki/Museo_Guggenheim_Bilbao",
-   "https://es.wikipedia.org/wiki/Abando_(barrio)",
-   "https://www.bilbaoturismo.net/BilbaoTurismo/es/que-ver/museo-guggenheim-bilbao",
-   "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-   "https://www.euskotren.eus/es/tranvia/bilbao",
-   "https://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
-   "https://www.bilbao.eus/bilbaoencifras2011/1_2_6.asp",
-   "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv"
-  ],
-  "preguntas": [
-   {
-    "q": "¿A qué distrito de Bilbao pertenece el barrio de Guggenheim - Ensanche?",
-    "opts": [
-     "Abando",
-     "Begoña",
-     "Otxarkoaga-Txurdinaga",
-     "Uribarri"
-    ],
-    "ans": 0,
-    "info": "Guggenheim - Ensanche forma parte del distrito Abando.",
-    "tipo": "district",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_6.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Qué estación de metro da servicio a Guggenheim - Ensanche?",
-    "opts": [
-     "Zazpikaleak/Casco Viejo (L1/L2/L3)",
-     "Santimami/San Mamés (L1/L2)",
-     "Moyua (L1/L2)",
-     "Deustu (L1/L2)"
-    ],
-    "ans": 2,
-    "info": "La estación de metro más próxima es Moyua (L1/L2).",
-    "tipo": "metro",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿Cómo se accede principalmente al barrio de Guggenheim - Ensanche?",
-    "opts": [
-     "Tren (FEVE) y autobús",
-     "Metro · Santimami/San Mamés (L1/L2)",
-     "Metro (Moyua y Abando)",
-     "Tren · Renfe Cercanías Olabeaga"
-    ],
-    "ans": 2,
-    "info": "Guggenheim - Ensanche: Metro (Moyua y Abando). Metro, tranvía y tren",
-    "tipo": "access",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿Cuál de estos hitos es característico de Guggenheim - Ensanche?",
-    "opts": [
-     "Escuelas de Tomás Camacho (1921, Pedro Ispizua)",
-     "Mercado municipal de Otxarkoaga",
-     "Iglesia de San Gabriel, patrón de las fiestas del barrio",
-     "Museo Guggenheim, obra de Frank Gehry inaugurada en 1997"
-    ],
-    "ans": 3,
-    "info": "«Museo Guggenheim, obra de Frank Gehry inaugurada en 1997» es un hito de Guggenheim - Ensanche.",
-    "tipo": "hitoId",
-    "fuente": "https://es.wikipedia.org/wiki/Museo_Guggenheim_Bilbao",
-    "fuenteTitulo": "Wikipedia: Museo Guggenheim Bilbao"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Museo Guggenheim, obra de Frank Gehry inaugurada en 1997»?",
-    "opts": [
-     "Abando",
-     "Guggenheim - Ensanche",
-     "Matiko",
-     "Indautxu"
-    ],
-    "ans": 1,
-    "info": "«Museo Guggenheim, obra de Frank Gehry inaugurada en 1997» está en Guggenheim - Ensanche.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/Museo_Guggenheim_Bilbao",
-    "fuenteTitulo": "Wikipedia: Museo Guggenheim Bilbao"
-   },
-   {
-    "q": "¿Cuál de estas plazas o parques pertenece a Guggenheim - Ensanche?",
-    "opts": [
-     "Parque de Mina del Morro",
-     "Plaza de La Casilla",
-     "Parque de Doña Casilda",
-     "Plaza de Martzana"
-    ],
-    "ans": 2,
-    "info": "«Parque de Doña Casilda» está en Guggenheim - Ensanche.",
-    "tipo": "espacioId",
-    "fuente": "https://es.wikipedia.org/wiki/Museo_Guggenheim_Bilbao",
-    "fuenteTitulo": "Wikipedia: Museo Guggenheim Bilbao"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao está «Parque de Doña Casilda»?",
-    "opts": [
-     "Guggenheim - Ensanche",
-     "Miribilla",
-     "Zorrotza",
-     "Matiko"
-    ],
-    "ans": 0,
-    "info": "«Parque de Doña Casilda» pertenece a Guggenheim - Ensanche.",
-    "tipo": "espacioRev",
-    "fuente": "https://es.wikipedia.org/wiki/Museo_Guggenheim_Bilbao",
-    "fuenteTitulo": "Wikipedia: Museo Guggenheim Bilbao"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Palacio Euskalduna»?",
-    "opts": [
-     "Bilbao La Vieja",
-     "Zazpikaleak",
-     "Guggenheim - Ensanche",
-     "Ribera de Deusto"
-    ],
-    "ans": 2,
-    "info": "«Palacio Euskalduna» está en Guggenheim - Ensanche.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/Museo_Guggenheim_Bilbao",
-    "fuenteTitulo": "Wikipedia: Museo Guggenheim Bilbao"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao está «Paseo de Abandoibarra»?",
-    "opts": [
-     "Guggenheim - Ensanche",
-     "Txurdinaga",
-     "Begoña",
-     "Basurto"
-    ],
-    "ans": 0,
-    "info": "«Paseo de Abandoibarra» pertenece a Guggenheim - Ensanche.",
-    "tipo": "espacioRev",
-    "fuente": "https://es.wikipedia.org/wiki/Museo_Guggenheim_Bilbao",
-    "fuenteTitulo": "Wikipedia: Museo Guggenheim Bilbao"
-   },
-   {
-    "q": "¿Qué otro barrio pertenece al mismo distrito que Guggenheim - Ensanche?",
-    "opts": [
-     "Ibarrekolanda",
-     "San Mamés",
-     "Abando",
-     "Arangoiti"
-    ],
-    "ans": 2,
-    "info": "Guggenheim - Ensanche y Abando están en el distrito Abando.",
-    "tipo": "sameDistrict",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_6.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Qué barrio pertenece al distrito Abando?",
-    "opts": [
-     "Basurto",
-     "Guggenheim - Ensanche",
-     "Gurtubay",
-     "Kastrexana"
-    ],
-    "ans": 1,
-    "info": "Guggenheim - Ensanche está en el distrito Abando.",
-    "tipo": "distritoRev",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_6.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Tiene Guggenheim - Ensanche estación de metro propia?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 1,
-    "info": "Sí: Moyua (L1/L2).",
-    "tipo": "metroTF",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿La estación de metro Moyua (L1/L2) da servicio a Guggenheim - Ensanche?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 1,
-    "info": "Sí, Moyua (L1/L2) es la estación de metro de Guggenheim - Ensanche.",
-    "tipo": "metroStationTF",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿La estación de metro Deustu (L1/L2) da servicio a Guggenheim - Ensanche?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 0,
-    "info": "No, Deustu (L1/L2) no es la estación de Guggenheim - Ensanche.",
-    "tipo": "metroStationTFNo",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Museo de Bellas Artes de Bilbao»?",
-    "opts": [
-     "Kastrexana",
-     "San Adrián",
-     "Guggenheim - Ensanche",
-     "Zurbaran"
-    ],
-    "ans": 2,
-    "info": "«Museo de Bellas Artes de Bilbao» está en Guggenheim - Ensanche.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/Museo_Guggenheim_Bilbao",
-    "fuenteTitulo": "Wikipedia: Museo Guggenheim Bilbao"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao está «Explanada del Guggenheim»?",
-    "opts": [
-     "Olabeaga",
-     "Otxarkoaga",
-     "Guggenheim - Ensanche",
-     "La Peña"
-    ],
-    "ans": 2,
-    "info": "«Explanada del Guggenheim» pertenece a Guggenheim - Ensanche.",
-    "tipo": "espacioRev",
-    "fuente": "https://es.wikipedia.org/wiki/Museo_Guggenheim_Bilbao",
-    "fuenteTitulo": "Wikipedia: Museo Guggenheim Bilbao"
-   },
-   {
-    "q": "¿En qué distrito se encuentra el hito «Museo Guggenheim, obra de Frank Gehry inaugurada en 1997»?",
-    "opts": [
-     "Otxarkoaga-Txurdinaga",
-     "Abando",
-     "Deustu",
-     "Basurtu-Zorrotza"
-    ],
-    "ans": 1,
-    "info": "«Museo Guggenheim, obra de Frank Gehry inaugurada en 1997» está en Guggenheim - Ensanche, distrito Abando.",
-    "tipo": "hitoDistrito",
-    "fuente": "https://es.wikipedia.org/wiki/Museo_Guggenheim_Bilbao",
-    "fuenteTitulo": "Wikipedia: Museo Guggenheim Bilbao"
-   },
-   {
-    "q": "¿En qué distrito se encuentra «Parque de Doña Casilda»?",
-    "opts": [
-     "Uribarri",
-     "Abando",
-     "Ibaiondo",
-     "Errekalde"
-    ],
-    "ans": 1,
-    "info": "«Parque de Doña Casilda» está en Guggenheim - Ensanche, distrito Abando.",
-    "tipo": "espacioDistrito",
-    "fuente": "https://es.wikipedia.org/wiki/Museo_Guggenheim_Bilbao",
-    "fuenteTitulo": "Wikipedia: Museo Guggenheim Bilbao"
-   },
-   {
-    "q": "¿Cuál de estos barrios NO pertenece al distrito Abando?",
-    "opts": [
-     "San Pedro de Deusto",
-     "Albia",
-     "Indautxu",
-     "Abando"
-    ],
-    "ans": 0,
-    "info": "San Pedro de Deusto no está en Abando.",
-    "tipo": "notInDistrict",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_6.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Tiene Guggenheim - Ensanche parada de tranvía?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 1,
-    "info": "Sí, Guggenheim - Ensanche cuenta con parada de tranvía.",
-    "tipo": "tranviaTF",
-    "fuente": "https://www.euskotren.eus/es/tranvia/bilbao",
-    "fuenteTitulo": "Euskotren"
-   }
-  ]
- },
- {
-  "nombre": "Campuzano",
-  "distrito": "Abando",
-  "lema": "Fuente serena del buen compás",
-  "pintxo": {
-   "nombre": "Pintxo de anchoa del Cantábrico de Campuzano",
-   "ingrediente": "anchoa del Cantábrico",
-   "color": "#ffd166",
-   "forma": 5
-  },
-  "fuentes": [
-   "https://es.wikipedia.org/wiki/Plaza_Emilio_Campuzano",
-   "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-   "https://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
-   "https://www.bilbao.eus/bilbaoencifras2011/1_2_6.asp",
-   "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv"
-  ],
-  "preguntas": [
-   {
-    "q": "¿A qué distrito de Bilbao pertenece el barrio de Campuzano?",
-    "opts": [
-     "Abando",
-     "Otxarkoaga-Txurdinaga",
-     "Ibaiondo",
-     "Deustu"
-    ],
-    "ans": 0,
-    "info": "Campuzano forma parte del distrito Abando.",
-    "tipo": "district",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_6.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Qué estación de metro da servicio a Campuzano?",
-    "opts": [
-     "Indautxu (L1/L2)",
-     "Bolueta (L1/L2)",
-     "San Inazio (L1/L2)",
-     "Zurbaranbarri (L3)"
-    ],
-    "ans": 0,
-    "info": "La estación de metro más próxima es Indautxu (L1/L2).",
-    "tipo": "metro",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿Cómo se accede principalmente al barrio de Campuzano?",
-    "opts": [
-     "Tren · Renfe Cercanías Zabalburu (C-1/C-2)",
-     "Metro · Santimami/San Mamés (L1/L2)",
-     "Metro (Moyua y Abando)",
-     "Metro (Indautxu)"
-    ],
-    "ans": 3,
-    "info": "Campuzano: Metro (Indautxu). Metro L1 y L2 en Indautxu",
-    "tipo": "access",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿Cuál de estos hitos es característico de Campuzano?",
-    "opts": [
-     "Plaza proyectada en 1930 en honor a Emilio Campuzano",
-     "Memoria del convento de San Francisco (bula de 1475), que da nombre al barrio",
-     "Poblado Dirigido de Otxarkoaga, construido en los años 60 para erradicar el chabolismo",
-     "Iglesia de Nuestra Señora de Belén"
-    ],
-    "ans": 0,
-    "info": "«Plaza proyectada en 1930 en honor a Emilio Campuzano» es un hito de Campuzano.",
-    "tipo": "hitoId",
-    "fuente": "https://es.wikipedia.org/wiki/Plaza_Emilio_Campuzano",
-    "fuenteTitulo": "Wikipedia: Plaza Emilio Campuzano"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Plaza proyectada en 1930 en honor a Emilio Campuzano»?",
-    "opts": [
-     "Iralabarri",
-     "Matiko",
-     "Elorrieta",
-     "Campuzano"
-    ],
-    "ans": 3,
-    "info": "«Plaza proyectada en 1930 en honor a Emilio Campuzano» está en Campuzano.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/Plaza_Emilio_Campuzano",
-    "fuenteTitulo": "Wikipedia: Plaza Emilio Campuzano"
-   },
-   {
-    "q": "¿Cuál de estas plazas o parques pertenece a Campuzano?",
-    "opts": [
-     "Plaza de Ametzola",
-     "Plaza de Emilio Campuzano",
-     "Punta de Zorrotzaurre",
-     "Calles particulares ajardinadas de la cooperativa"
-    ],
-    "ans": 1,
-    "info": "«Plaza de Emilio Campuzano» está en Campuzano.",
-    "tipo": "espacioId",
-    "fuente": "https://es.wikipedia.org/wiki/Plaza_Emilio_Campuzano",
-    "fuenteTitulo": "Wikipedia: Plaza Emilio Campuzano"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao está «Plaza de Emilio Campuzano»?",
-    "opts": [
-     "Artxanda",
-     "Campuzano",
-     "Masustegi",
-     "Santutxu"
-    ],
-    "ans": 1,
-    "info": "«Plaza de Emilio Campuzano» pertenece a Campuzano.",
-    "tipo": "espacioRev",
-    "fuente": "https://es.wikipedia.org/wiki/Plaza_Emilio_Campuzano",
-    "fuenteTitulo": "Wikipedia: Plaza Emilio Campuzano"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Fuente central diseñada por Germán Aguirre»?",
-    "opts": [
-     "Larraskitu",
-     "Campuzano",
-     "Uribarri",
-     "Uretamendi"
-    ],
-    "ans": 1,
-    "info": "«Fuente central diseñada por Germán Aguirre» está en Campuzano.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/Plaza_Emilio_Campuzano",
-    "fuenteTitulo": "Wikipedia: Plaza Emilio Campuzano"
-   },
-   {
-    "q": "¿Qué otro barrio pertenece al mismo distrito que Campuzano?",
-    "opts": [
-     "San Mamés",
-     "Abando",
-     "Zorrotzaurre",
-     "Txurdinaga"
-    ],
-    "ans": 1,
-    "info": "Campuzano y Abando están en el distrito Abando.",
-    "tipo": "sameDistrict",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_6.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Qué barrio pertenece al distrito Abando?",
-    "opts": [
-     "Campuzano",
-     "Uretamendi",
-     "Atxuri",
-     "Ibarrekolanda"
-    ],
-    "ans": 0,
-    "info": "Campuzano está en el distrito Abando.",
-    "tipo": "distritoRev",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_6.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Tiene Campuzano estación de metro propia?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 0,
-    "info": "Sí: Indautxu (L1/L2).",
-    "tipo": "metroTF",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿La estación de metro Indautxu (L1/L2) da servicio a Campuzano?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 0,
-    "info": "Sí, Indautxu (L1/L2) es la estación de metro de Campuzano.",
-    "tipo": "metroStationTF",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿La estación de metro Deustu (L1/L2) da servicio a Campuzano?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 1,
-    "info": "No, Deustu (L1/L2) no es la estación de Campuzano.",
-    "tipo": "metroStationTFNo",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Reforma de la plaza en 2006»?",
-    "opts": [
-     "Abando",
-     "Campuzano",
-     "Errekaldeberri",
-     "Santutxu"
-    ],
-    "ans": 1,
-    "info": "«Reforma de la plaza en 2006» está en Campuzano.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/Plaza_Emilio_Campuzano",
-    "fuenteTitulo": "Wikipedia: Plaza Emilio Campuzano"
-   },
-   {
-    "q": "¿En qué distrito se encuentra el hito «Plaza proyectada en 1930 en honor a Emilio Campuzano»?",
-    "opts": [
-     "Deustu",
-     "Basurtu-Zorrotza",
-     "Abando",
-     "Begoña"
-    ],
-    "ans": 2,
-    "info": "«Plaza proyectada en 1930 en honor a Emilio Campuzano» está en Campuzano, distrito Abando.",
-    "tipo": "hitoDistrito",
-    "fuente": "https://es.wikipedia.org/wiki/Plaza_Emilio_Campuzano",
-    "fuenteTitulo": "Wikipedia: Plaza Emilio Campuzano"
-   },
-   {
-    "q": "¿En qué distrito se encuentra «Plaza de Emilio Campuzano»?",
-    "opts": [
-     "Otxarkoaga-Txurdinaga",
-     "Abando",
-     "Basurtu-Zorrotza",
-     "Uribarri"
-    ],
-    "ans": 1,
-    "info": "«Plaza de Emilio Campuzano» está en Campuzano, distrito Abando.",
-    "tipo": "espacioDistrito",
-    "fuente": "https://es.wikipedia.org/wiki/Plaza_Emilio_Campuzano",
-    "fuenteTitulo": "Wikipedia: Plaza Emilio Campuzano"
-   },
-   {
-    "q": "¿Cuál de estos barrios NO pertenece al distrito Abando?",
-    "opts": [
-     "San Pedro de Deusto",
-     "Albia",
-     "Abando",
-     "Indautxu"
-    ],
-    "ans": 0,
-    "info": "San Pedro de Deusto no está en Abando.",
-    "tipo": "notInDistrict",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_6.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿El hito «Plaza proyectada en 1930 en honor a Emilio Campuzano» está en Campuzano?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 0,
-    "info": "Sí, está en Campuzano.",
-    "tipo": "tfHitoYes",
-    "fuente": "https://es.wikipedia.org/wiki/Plaza_Emilio_Campuzano",
-    "fuenteTitulo": "Wikipedia: Plaza Emilio Campuzano"
-   },
-   {
-    "q": "¿El hito «Iglesia de San Pedro de Deusto, gótico vasco y núcleo originario de la anteiglesia» está en Campuzano?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 0,
-    "info": "No, ese hito no está en Campuzano.",
-    "tipo": "tfHitoNo",
-    "fuente": "https://es.wikipedia.org/wiki/Plaza_Emilio_Campuzano",
-    "fuenteTitulo": "Wikipedia: Plaza Emilio Campuzano"
-   },
-   {
-    "q": "¿El espacio «Plaza de Emilio Campuzano» está en Campuzano?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 1,
-    "info": "Sí, está en Campuzano.",
-    "tipo": "tfEspacioYes",
-    "fuente": "https://es.wikipedia.org/wiki/Plaza_Emilio_Campuzano",
-    "fuenteTitulo": "Wikipedia: Plaza Emilio Campuzano"
-   }
-  ]
- },
- {
   "nombre": "Errekaldeberri",
   "distrito": "Errekalde",
   "lema": "Fuerza vecinal y orgullo de barrio",
@@ -10680,7 +8629,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿A qué distrito de Bilbao pertenece el barrio de Errekaldeberri?",
     "opts": [
      "Begoña",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Errekalde",
      "Uribarri"
     ],
@@ -10708,8 +8657,8 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Cómo se accede principalmente al barrio de Errekaldeberri?",
     "opts": [
      "Tranvía · T1 Abusu",
-     "Tren · Renfe Cercanías Ametzola",
-     "Tren · Renfe Cercanías Zorrotza (C-1/C-2/C-4)",
+     "Tren · Renfe Cercanías Amezola",
+     "Tren · Renfe Cercanías Zorroza (C-1/C-2/C-4)",
      "Solo autobús"
     ],
     "ans": 3,
@@ -10721,7 +8670,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Cuál de estos hitos es característico de Errekaldeberri?",
     "opts": [
-     "Estación de Ametzola, cubierta por la galería del parque",
+     "Estación de Amezola, cubierta por la galería del parque",
      "Errekatartalo, personaje festivo que cuida el barrio desde el Pagasarri",
      "Estatua de Antonio Trueba en los jardines",
      "Fuente de Iturrigorri, la 'fuente roja' que da nombre a la zona"
@@ -10780,7 +8729,7 @@ export const BARRIOS_TRIVIA = [
      "Santutxu",
      "Abando",
      "Errekaldeberri",
-     "Ametzola"
+     "Amezola"
     ],
     "ans": 2,
     "info": "«Universidad Popular y biblioteca de Errekalde» está en Errekaldeberri.",
@@ -10859,7 +8808,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Asociación de Familias de Rekalde (1966), referencia del movimiento vecinal»?",
     "opts": [
-     "Ametzola",
+     "Amezola",
      "Atxuri",
      "Guggenheim - Ensanche",
      "Errekaldeberri"
@@ -10918,7 +8867,7 @@ export const BARRIOS_TRIVIA = [
      "San Pedro de Deusto",
      "Uretamendi",
      "Betolaza",
-     "Iturrigorri - Peñascal"
+     "Iturrigorri-Peñascal"
     ],
     "ans": 0,
     "info": "San Pedro de Deusto no está en Errekalde.",
@@ -11057,7 +9006,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao está «Plaza de Matos»?",
     "opts": [
-     "Monte Caramelo",
+     "Masustegi-Monte Caramelo-Monte Caramelo",
      "Olabeaga",
      "Larraskitu",
      "Txurdinaga"
@@ -11154,7 +9103,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué distrito se encuentra el hito «Torre de Arane»?",
     "opts": [
      "Otxarkoaga-Txurdinaga",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Errekalde",
      "Begoña"
     ],
@@ -11243,11 +9192,11 @@ export const BARRIOS_TRIVIA = [
   ]
  },
  {
-  "nombre": "Iturrigorri - Peñascal",
+  "nombre": "Iturrigorri-Peñascal",
   "distrito": "Errekalde",
   "lema": "Fuente roja al pie del precipicio",
   "pintxo": {
-   "nombre": "Pintxo de queso idiazabal de Iturrigorri - Peñascal",
+   "nombre": "Pintxo de queso idiazabal de Iturrigorri-Peñascal",
    "ingrediente": "queso idiazabal",
    "color": "#ffd166",
    "forma": 2
@@ -11261,7 +9210,7 @@ export const BARRIOS_TRIVIA = [
   ],
   "preguntas": [
    {
-    "q": "¿A qué distrito de Bilbao pertenece el barrio de Iturrigorri - Peñascal?",
+    "q": "¿A qué distrito de Bilbao pertenece el barrio de Iturrigorri-Peñascal?",
     "opts": [
      "Errekalde",
      "Uribarri",
@@ -11269,13 +9218,13 @@ export const BARRIOS_TRIVIA = [
      "Otxarkoaga-Txurdinaga"
     ],
     "ans": 0,
-    "info": "Iturrigorri - Peñascal forma parte del distrito Errekalde.",
+    "info": "Iturrigorri-Peñascal forma parte del distrito Errekalde.",
     "tipo": "district",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_7.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Cuántos habitantes tenía Iturrigorri - Peñascal en el padrón de 2023?",
+    "q": "¿Cuántos habitantes tenía Iturrigorri-Peñascal en el padrón de 2023?",
     "opts": [
      "9679",
      "12.897",
@@ -11283,13 +9232,13 @@ export const BARRIOS_TRIVIA = [
      "1812"
     ],
     "ans": 2,
-    "info": "El padrón municipal de 2023 registraba 1679 habitantes en Iturrigorri - Peñascal.",
+    "info": "El padrón municipal de 2023 registraba 1679 habitantes en Iturrigorri-Peñascal.",
     "tipo": "population",
     "fuente": "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv",
     "fuenteTitulo": "Ayuntamiento de Bilbao: padrón por barrio 2023"
    },
    {
-    "q": "¿Qué superficie aproximada tiene Iturrigorri - Peñascal?",
+    "q": "¿Qué superficie aproximada tiene Iturrigorri-Peñascal?",
     "opts": [
      "13 ha",
      "18 ha",
@@ -11297,13 +9246,13 @@ export const BARRIOS_TRIVIA = [
      "11 ha"
     ],
     "ans": 1,
-    "info": "Iturrigorri - Peñascal ocupa aproximadamente 18 ha.",
+    "info": "Iturrigorri-Peñascal ocupa aproximadamente 18 ha.",
     "tipo": "surface",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_7.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Cuál es la densidad de población aproximada de Iturrigorri - Peñascal?",
+    "q": "¿Cuál es la densidad de población aproximada de Iturrigorri-Peñascal?",
     "opts": [
      "143,7 hab/ha",
      "278,8 hab/ha",
@@ -11311,13 +9260,13 @@ export const BARRIOS_TRIVIA = [
      "93,3 hab/ha"
     ],
     "ans": 3,
-    "info": "La densidad de Iturrigorri - Peñascal ronda los 93,3 hab/ha.",
+    "info": "La densidad de Iturrigorri-Peñascal ronda los 93,3 hab/ha.",
     "tipo": "density",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_7.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Cómo se accede principalmente al barrio de Iturrigorri - Peñascal?",
+    "q": "¿Cómo se accede principalmente al barrio de Iturrigorri-Peñascal?",
     "opts": [
      "Solo autobús",
      "Tren · Renfe Cercanías Miribilla",
@@ -11325,13 +9274,13 @@ export const BARRIOS_TRIVIA = [
      "Tren · Renfe Cercanías Zabalburu (C-1/C-2)"
     ],
     "ans": 0,
-    "info": "Iturrigorri - Peñascal: Solo autobús. Solo autobús, con buena conexión al centro",
+    "info": "Iturrigorri-Peñascal: Solo autobús. Solo autobús, con buena conexión al centro",
     "tipo": "access",
     "fuente": "https://aunamendi.eusko-ikaskuntza.eus/es/el-penascal/ar-48683/",
     "fuenteTitulo": "Auñamendi Eusko Entziklopedia"
    },
    {
-    "q": "¿Cuál de estos hitos es característico de Iturrigorri - Peñascal?",
+    "q": "¿Cuál de estos hitos es característico de Iturrigorri-Peñascal?",
     "opts": [
      "Mirador de Uretamendi sobre los tejados de Errekalde",
      "Fuente de Iturrigorri, la 'fuente roja' que da nombre a la zona",
@@ -11339,7 +9288,7 @@ export const BARRIOS_TRIVIA = [
      "Mirador con vistas panorámicas sobre Bilbao"
     ],
     "ans": 1,
-    "info": "«Fuente de Iturrigorri, la 'fuente roja' que da nombre a la zona» es un hito de Iturrigorri - Peñascal.",
+    "info": "«Fuente de Iturrigorri, la 'fuente roja' que da nombre a la zona» es un hito de Iturrigorri-Peñascal.",
     "tipo": "hitoId",
     "fuente": "https://es.wikipedia.org/wiki/Iturrigorri-El_Pe%C3%B1ascal",
     "fuenteTitulo": "Wikipedia: Iturrigorri-El Peñascal"
@@ -11348,18 +9297,18 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Fuente de Iturrigorri, la 'fuente roja' que da nombre a la zona»?",
     "opts": [
      "Mina del Morro",
-     "Iturrigorri - Peñascal",
+     "Iturrigorri-Peñascal",
      "Guggenheim - Ensanche",
      "Iralabarri"
     ],
     "ans": 1,
-    "info": "«Fuente de Iturrigorri, la 'fuente roja' que da nombre a la zona» está en Iturrigorri - Peñascal.",
+    "info": "«Fuente de Iturrigorri, la 'fuente roja' que da nombre a la zona» está en Iturrigorri-Peñascal.",
     "tipo": "hitoRev",
     "fuente": "https://es.wikipedia.org/wiki/Iturrigorri-El_Pe%C3%B1ascal",
     "fuenteTitulo": "Wikipedia: Iturrigorri-El Peñascal"
    },
    {
-    "q": "¿Cuál de estas plazas o parques pertenece a Iturrigorri - Peñascal?",
+    "q": "¿Cuál de estas plazas o parques pertenece a Iturrigorri-Peñascal?",
     "opts": [
      "Jardines de Mrs. Leah Manning",
      "Plaza del Funicular",
@@ -11367,7 +9316,7 @@ export const BARRIOS_TRIVIA = [
      "Plaza Belate"
     ],
     "ans": 3,
-    "info": "«Plaza Belate» está en Iturrigorri - Peñascal.",
+    "info": "«Plaza Belate» está en Iturrigorri-Peñascal.",
     "tipo": "espacioId",
     "fuente": "https://es.wikipedia.org/wiki/Iturrigorri-El_Pe%C3%B1ascal",
     "fuenteTitulo": "Wikipedia: Iturrigorri-El Peñascal"
@@ -11378,10 +9327,10 @@ export const BARRIOS_TRIVIA = [
      "San Mamés",
      "Bolueta",
      "Solokoetxe",
-     "Iturrigorri - Peñascal"
+     "Iturrigorri-Peñascal"
     ],
     "ans": 3,
-    "info": "«Plaza Belate» pertenece a Iturrigorri - Peñascal.",
+    "info": "«Plaza Belate» pertenece a Iturrigorri-Peñascal.",
     "tipo": "espacioRev",
     "fuente": "https://es.wikipedia.org/wiki/Iturrigorri-El_Pe%C3%B1ascal",
     "fuenteTitulo": "Wikipedia: Iturrigorri-El Peñascal"
@@ -11390,12 +9339,12 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Memoria de la cantera de la mina 'Rosita' (catástrofe de 1899)»?",
     "opts": [
      "San Pedro de Deusto",
-     "Iturrigorri - Peñascal",
-     "Zorrotzaurre",
-     "Ametzola"
+     "Iturrigorri-Peñascal",
+     "La Ribera",
+     "Amezola"
     ],
     "ans": 1,
-    "info": "«Memoria de la cantera de la mina 'Rosita' (catástrofe de 1899)» está en Iturrigorri - Peñascal.",
+    "info": "«Memoria de la cantera de la mina 'Rosita' (catástrofe de 1899)» está en Iturrigorri-Peñascal.",
     "tipo": "hitoRev",
     "fuente": "https://es.wikipedia.org/wiki/Iturrigorri-El_Pe%C3%B1ascal",
     "fuenteTitulo": "Wikipedia: Iturrigorri-El Peñascal"
@@ -11403,19 +9352,19 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao está «Parque Gaztelupiko (Uretamendi)»?",
     "opts": [
-     "Monte Caramelo",
+     "Masustegi-Monte Caramelo-Monte Caramelo",
      "Atxuri",
-     "Iturrigorri - Peñascal",
-     "Zazpikaleak"
+     "Iturrigorri-Peñascal",
+     "Casco Viejo"
     ],
     "ans": 2,
-    "info": "«Parque Gaztelupiko (Uretamendi)» pertenece a Iturrigorri - Peñascal.",
+    "info": "«Parque Gaztelupiko (Uretamendi)» pertenece a Iturrigorri-Peñascal.",
     "tipo": "espacioRev",
     "fuente": "https://es.wikipedia.org/wiki/Iturrigorri-El_Pe%C3%B1ascal",
     "fuenteTitulo": "Wikipedia: Iturrigorri-El Peñascal"
    },
    {
-    "q": "¿Qué otro barrio pertenece al mismo distrito que Iturrigorri - Peñascal?",
+    "q": "¿Qué otro barrio pertenece al mismo distrito que Iturrigorri-Peñascal?",
     "opts": [
      "Otxarkoaga",
      "Errekaldeberri",
@@ -11423,7 +9372,7 @@ export const BARRIOS_TRIVIA = [
      "Casco Viejo"
     ],
     "ans": 1,
-    "info": "Iturrigorri - Peñascal y Errekaldeberri están en el distrito Errekalde.",
+    "info": "Iturrigorri-Peñascal y Errekaldeberri están en el distrito Errekalde.",
     "tipo": "sameDistrict",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_7.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -11433,23 +9382,23 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Indautxu",
      "Gurtubay",
-     "Iturrigorri - Peñascal",
+     "Iturrigorri-Peñascal",
      "Altamira"
     ],
     "ans": 2,
-    "info": "Iturrigorri - Peñascal está en el distrito Errekalde.",
+    "info": "Iturrigorri-Peñascal está en el distrito Errekalde.",
     "tipo": "distritoRev",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_7.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Tiene Iturrigorri - Peñascal estación de metro propia?",
+    "q": "¿Tiene Iturrigorri-Peñascal estación de metro propia?",
     "opts": [
      "No",
      "Sí"
     ],
     "ans": 0,
-    "info": "Iturrigorri - Peñascal no tiene estación de metro.",
+    "info": "Iturrigorri-Peñascal no tiene estación de metro.",
     "tipo": "metroTF",
     "fuente": "https://aunamendi.eusko-ikaskuntza.eus/es/el-penascal/ar-48683/",
     "fuenteTitulo": "Auñamendi Eusko Entziklopedia"
@@ -11459,7 +9408,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Santutxu",
      "Abando",
-     "Iturrigorri - Peñascal",
+     "Iturrigorri-Peñascal",
      "Indautxu"
     ],
     "ans": 0,
@@ -11471,13 +9420,13 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Zonas históricas de Gardeazabal, Iturrigorri, Camino de Arraiz y Peñascal Alto»?",
     "opts": [
-     "Iturrigorri - Peñascal",
+     "Iturrigorri-Peñascal",
      "Uretamendi",
      "Olabeaga",
      "Arabella"
     ],
     "ans": 0,
-    "info": "«Zonas históricas de Gardeazabal, Iturrigorri, Camino de Arraiz y Peñascal Alto» está en Iturrigorri - Peñascal.",
+    "info": "«Zonas históricas de Gardeazabal, Iturrigorri, Camino de Arraiz y Peñascal Alto» está en Iturrigorri-Peñascal.",
     "tipo": "hitoRev",
     "fuente": "https://es.wikipedia.org/wiki/Iturrigorri-El_Pe%C3%B1ascal",
     "fuenteTitulo": "Wikipedia: Iturrigorri-El Peñascal"
@@ -11491,7 +9440,7 @@ export const BARRIOS_TRIVIA = [
      "Otxarkoaga-Txurdinaga"
     ],
     "ans": 1,
-    "info": "«Fuente de Iturrigorri, la 'fuente roja' que da nombre a la zona» está en Iturrigorri - Peñascal, distrito Errekalde.",
+    "info": "«Fuente de Iturrigorri, la 'fuente roja' que da nombre a la zona» está en Iturrigorri-Peñascal, distrito Errekalde.",
     "tipo": "hitoDistrito",
     "fuente": "https://es.wikipedia.org/wiki/Iturrigorri-El_Pe%C3%B1ascal",
     "fuenteTitulo": "Wikipedia: Iturrigorri-El Peñascal"
@@ -11505,7 +9454,7 @@ export const BARRIOS_TRIVIA = [
      "Begoña"
     ],
     "ans": 1,
-    "info": "«Plaza Belate» está en Iturrigorri - Peñascal, distrito Errekalde.",
+    "info": "«Plaza Belate» está en Iturrigorri-Peñascal, distrito Errekalde.",
     "tipo": "espacioDistrito",
     "fuente": "https://es.wikipedia.org/wiki/Iturrigorri-El_Pe%C3%B1ascal",
     "fuenteTitulo": "Wikipedia: Iturrigorri-El Peñascal"
@@ -11514,12 +9463,12 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Cuál de estos barrios es más extenso?",
     "opts": [
      "Abando",
-     "Zorrotza",
-     "Iturrigorri - Peñascal",
+     "Zorroza",
+     "Iturrigorri-Peñascal",
      "Txurdinaga"
     ],
     "ans": 1,
-    "info": "Zorrotza era el más extenso del grupo.",
+    "info": "Zorroza era el más extenso del grupo.",
     "tipo": "surfaceCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_7.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -11527,311 +9476,16 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Cuál de estos barrios tiene mayor densidad de población?",
     "opts": [
-     "Iturralde",
+     "Iturrialde",
      "Solokoetxe",
-     "Ametzola",
-     "Iturrigorri - Peñascal"
+     "Amezola",
+     "Iturrigorri-Peñascal"
     ],
     "ans": 0,
-    "info": "Iturralde tenía la mayor densidad del grupo.",
+    "info": "Iturrialde tenía la mayor densidad del grupo.",
     "tipo": "densityCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_7.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   }
-  ]
- },
- {
-  "nombre": "Betolaza",
-  "distrito": "Errekalde",
-  "lema": "Atalaya sobre los tejados",
-  "pintxo": {
-   "nombre": "Pintxo de nuez de Betolaza",
-   "ingrediente": "nuez",
-   "color": "#a5d8ff",
-   "forma": 3
-  },
-  "fuentes": [
-   "https://www.deia.eus/bizkaia/2019/09/30/betolaza-barrio-bilbao-pleno-derecho-4754123.html",
-   "https://www.euskadi.eus/contenidos/informacion/eaes_179_betolaza_uretamendi/es_def/adjuntos/Borrador%20del%20Plan.pdf",
-   "https://es.wikipedia.org/wiki/Recaldeberri-Larrasquitu",
-   "https://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
-   "https://www.bilbao.eus/bilbaoencifras2011/1_2_7.asp",
-   "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv"
-  ],
-  "preguntas": [
-   {
-    "q": "¿A qué distrito de Bilbao pertenece el barrio de Betolaza?",
-    "opts": [
-     "Begoña",
-     "Deustu",
-     "Errekalde",
-     "Otxarkoaga-Txurdinaga"
-    ],
-    "ans": 2,
-    "info": "Betolaza forma parte del distrito Errekalde.",
-    "tipo": "district",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_7.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Cuántos habitantes tenía Betolaza en el padrón de 2023?",
-    "opts": [
-     "3882",
-     "17.167",
-     "12.304",
-     "171"
-    ],
-    "ans": 3,
-    "info": "El padrón municipal de 2023 registraba 171 habitantes en Betolaza.",
-    "tipo": "population",
-    "fuente": "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: padrón por barrio 2023"
-   },
-   {
-    "q": "¿Cómo se accede principalmente al barrio de Betolaza?",
-    "opts": [
-     "Tranvía · T1 Abusu",
-     "Tren · Renfe Cercanías Olabeaga",
-     "Solo autobús",
-     "Metro · Zurbaranbarri (L3)"
-    ],
-    "ans": 2,
-    "info": "Betolaza: Solo autobús. Solo autobús; ladera alta de Errekalde",
-    "tipo": "access",
-    "fuente": "https://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: nomenclátor 2022"
-   },
-   {
-    "q": "¿Cuál de estos hitos es característico de Betolaza?",
-    "opts": [
-     "Acceso al monte Pagasarri",
-     "Plan urbanístico de Zaha Hadid para la isla",
-     "Casas autoconstruidas en los años sesenta sobre antiguas minas de hierro",
-     "Estatua de Antonio Trueba en los jardines"
-    ],
-    "ans": 2,
-    "info": "«Casas autoconstruidas en los años sesenta sobre antiguas minas de hierro» es un hito de Betolaza.",
-    "tipo": "hitoId",
-    "fuente": "https://es.wikipedia.org/wiki/Recaldeberri-Larrasquitu",
-    "fuenteTitulo": "Wikipedia: Recaldeberri-Larrasquitu"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Casas autoconstruidas en los años sesenta sobre antiguas minas de hierro»?",
-    "opts": [
-     "Albia",
-     "Betolaza",
-     "Guggenheim - Ensanche",
-     "Monte Caramelo"
-    ],
-    "ans": 1,
-    "info": "«Casas autoconstruidas en los años sesenta sobre antiguas minas de hierro» está en Betolaza.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/Recaldeberri-Larrasquitu",
-    "fuenteTitulo": "Wikipedia: Recaldeberri-Larrasquitu"
-   },
-   {
-    "q": "¿Cuál de estas plazas o parques pertenece a Betolaza?",
-    "opts": [
-     "Parque Etxebarria (170.000 m², el mayor parque urbano de Bilbao)",
-     "Nueva plaza de Betolaza",
-     "Jardines de La Floresta",
-     "Plaza de los Profesionales Sanitarios"
-    ],
-    "ans": 1,
-    "info": "«Nueva plaza de Betolaza» está en Betolaza.",
-    "tipo": "espacioId",
-    "fuente": "https://es.wikipedia.org/wiki/Recaldeberri-Larrasquitu",
-    "fuenteTitulo": "Wikipedia: Recaldeberri-Larrasquitu"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao está «Nueva plaza de Betolaza»?",
-    "opts": [
-     "Zazpikaleak",
-     "Elorrieta",
-     "Betolaza",
-     "Mina del Morro"
-    ],
-    "ans": 2,
-    "info": "«Nueva plaza de Betolaza» pertenece a Betolaza.",
-    "tipo": "espacioRev",
-    "fuente": "https://es.wikipedia.org/wiki/Recaldeberri-Larrasquitu",
-    "fuenteTitulo": "Wikipedia: Recaldeberri-Larrasquitu"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Barrio oficial de Bilbao desde 2019»?",
-    "opts": [
-     "Matiko",
-     "Betolaza",
-     "Indautxu",
-     "Olabeaga"
-    ],
-    "ans": 1,
-    "info": "«Barrio oficial de Bilbao desde 2019» está en Betolaza.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/Recaldeberri-Larrasquitu",
-    "fuenteTitulo": "Wikipedia: Recaldeberri-Larrasquitu"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao está «Mirador de Uretamendi»?",
-    "opts": [
-     "Betolaza",
-     "San Adrián",
-     "Arabella",
-     "San Mamés"
-    ],
-    "ans": 0,
-    "info": "«Mirador de Uretamendi» pertenece a Betolaza.",
-    "tipo": "espacioRev",
-    "fuente": "https://es.wikipedia.org/wiki/Recaldeberri-Larrasquitu",
-    "fuenteTitulo": "Wikipedia: Recaldeberri-Larrasquitu"
-   },
-   {
-    "q": "¿Qué otro barrio pertenece al mismo distrito que Betolaza?",
-    "opts": [
-     "Zorrotzaurre",
-     "Errekaldeberri",
-     "San Pedro de Deusto",
-     "Mina del Morro"
-    ],
-    "ans": 1,
-    "info": "Betolaza y Errekaldeberri están en el distrito Errekalde.",
-    "tipo": "sameDistrict",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_7.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Qué barrio pertenece al distrito Errekalde?",
-    "opts": [
-     "Betolaza",
-     "Albia",
-     "La Peña",
-     "Ciudad Jardín"
-    ],
-    "ans": 0,
-    "info": "Betolaza está en el distrito Errekalde.",
-    "tipo": "distritoRev",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_7.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Tiene Betolaza estación de metro propia?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 0,
-    "info": "Betolaza no tiene estación de metro.",
-    "tipo": "metroTF",
-    "fuente": "https://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: nomenclátor 2022"
-   },
-   {
-    "q": "¿Cuál de estos barrios tenía más habitantes en 2023?",
-    "opts": [
-     "Abando",
-     "Betolaza",
-     "Indautxu",
-     "Santutxu"
-    ],
-    "ans": 3,
-    "info": "Santutxu era el más poblado del grupo en 2023.",
-    "tipo": "popCompare",
-    "fuente": "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: padrón por barrio 2023"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Mirador de Uretamendi sobre los tejados de Errekalde»?",
-    "opts": [
-     "Bolueta",
-     "Betolaza",
-     "San Francisco",
-     "Iturrigorri - Peñascal"
-    ],
-    "ans": 1,
-    "info": "«Mirador de Uretamendi sobre los tejados de Errekalde» está en Betolaza.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/Recaldeberri-Larrasquitu",
-    "fuenteTitulo": "Wikipedia: Recaldeberri-Larrasquitu"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao está «Ladera del monte Kobeta»?",
-    "opts": [
-     "Kastrexana",
-     "Ciudad Jardín",
-     "Betolaza",
-     "Uretamendi"
-    ],
-    "ans": 2,
-    "info": "«Ladera del monte Kobeta» pertenece a Betolaza.",
-    "tipo": "espacioRev",
-    "fuente": "https://es.wikipedia.org/wiki/Recaldeberri-Larrasquitu",
-    "fuenteTitulo": "Wikipedia: Recaldeberri-Larrasquitu"
-   },
-   {
-    "q": "¿En qué distrito se encuentra el hito «Casas autoconstruidas en los años sesenta sobre antiguas minas de hierro»?",
-    "opts": [
-     "Begoña",
-     "Otxarkoaga-Txurdinaga",
-     "Errekalde",
-     "Uribarri"
-    ],
-    "ans": 2,
-    "info": "«Casas autoconstruidas en los años sesenta sobre antiguas minas de hierro» está en Betolaza, distrito Errekalde.",
-    "tipo": "hitoDistrito",
-    "fuente": "https://es.wikipedia.org/wiki/Recaldeberri-Larrasquitu",
-    "fuenteTitulo": "Wikipedia: Recaldeberri-Larrasquitu"
-   },
-   {
-    "q": "¿En qué distrito se encuentra «Nueva plaza de Betolaza»?",
-    "opts": [
-     "Begoña",
-     "Errekalde",
-     "Basurtu-Zorrotza",
-     "Abando"
-    ],
-    "ans": 1,
-    "info": "«Nueva plaza de Betolaza» está en Betolaza, distrito Errekalde.",
-    "tipo": "espacioDistrito",
-    "fuente": "https://es.wikipedia.org/wiki/Recaldeberri-Larrasquitu",
-    "fuenteTitulo": "Wikipedia: Recaldeberri-Larrasquitu"
-   },
-   {
-    "q": "¿Cuál de estos barrios NO pertenece al distrito Errekalde?",
-    "opts": [
-     "Uretamendi",
-     "Iralabarri",
-     "San Pedro de Deusto",
-     "Errekaldeberri"
-    ],
-    "ans": 2,
-    "info": "San Pedro de Deusto no está en Errekalde.",
-    "tipo": "notInDistrict",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_7.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿El hito «Casas autoconstruidas en los años sesenta sobre antiguas minas de hierro» está en Betolaza?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 0,
-    "info": "Sí, está en Betolaza.",
-    "tipo": "tfHitoYes",
-    "fuente": "https://es.wikipedia.org/wiki/Recaldeberri-Larrasquitu",
-    "fuenteTitulo": "Wikipedia: Recaldeberri-Larrasquitu"
-   },
-   {
-    "q": "¿El hito «Iglesia de San Pedro de Deusto, gótico vasco y núcleo originario de la anteiglesia» está en Betolaza?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 1,
-    "info": "No, ese hito no está en Betolaza.",
-    "tipo": "tfHitoNo",
-    "fuente": "https://es.wikipedia.org/wiki/Recaldeberri-Larrasquitu",
-    "fuenteTitulo": "Wikipedia: Recaldeberri-Larrasquitu"
    }
   ]
  },
@@ -11941,7 +9595,7 @@ export const BARRIOS_TRIVIA = [
      "Uretamendi",
      "Guggenheim - Ensanche",
      "Otxarkoaga",
-     "Zorrotza"
+     "Zorroza"
     ],
     "ans": 0,
     "info": "«Iglesia de Nuestra Señora de Belén» está en Uretamendi.",
@@ -12062,7 +9716,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Carretera hacia Arraiz, Pagasarri y Ganekogorta»?",
     "opts": [
-     "Ribera de Deusto",
+     "La Ribera",
      "Uretamendi",
      "Atxuri",
      "Txurdinaga"
@@ -12077,7 +9731,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué distrito se encuentra el hito «Iglesia de Nuestra Señora de Belén»?",
     "opts": [
      "Errekalde",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Begoña",
      "Ibaiondo"
     ],
@@ -12104,13 +9758,13 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Cuál de estos barrios es más extenso?",
     "opts": [
-     "Zorrotza",
+     "Zorroza",
      "Uretamendi",
      "Abando",
      "Txurdinaga"
     ],
     "ans": 0,
-    "info": "Zorrotza era el más extenso del grupo.",
+    "info": "Zorroza era el más extenso del grupo.",
     "tipo": "surfaceCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_7.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -12118,13 +9772,13 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Cuál de estos barrios tiene mayor densidad de población?",
     "opts": [
-     "Ametzola",
+     "Amezola",
      "Uretamendi",
      "Solokoetxe",
-     "Iturralde"
+     "Iturrialde"
     ],
     "ans": 3,
-    "info": "Iturralde tenía la mayor densidad del grupo.",
+    "info": "Iturrialde tenía la mayor densidad del grupo.",
     "tipo": "densityCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_7.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -12132,11 +9786,11 @@ export const BARRIOS_TRIVIA = [
   ]
  },
  {
-  "nombre": "Ametzola",
+  "nombre": "Amezola",
   "distrito": "Errekalde",
   "lema": "El parque donde antes silbaban trenes",
   "pintxo": {
-   "nombre": "Pintxo de txaka de Ametzola",
+   "nombre": "Pintxo de txaka de Amezola",
    "ingrediente": "txaka",
    "color": "#f0d27a",
    "forma": 5
@@ -12151,21 +9805,21 @@ export const BARRIOS_TRIVIA = [
   ],
   "preguntas": [
    {
-    "q": "¿A qué distrito de Bilbao pertenece el barrio de Ametzola?",
+    "q": "¿A qué distrito de Bilbao pertenece el barrio de Amezola?",
     "opts": [
      "Deustu",
      "Errekalde",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Begoña"
     ],
     "ans": 1,
-    "info": "Ametzola forma parte del distrito Errekalde.",
+    "info": "Amezola forma parte del distrito Errekalde.",
     "tipo": "district",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_7.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Cuántos habitantes tenía Ametzola en el padrón de 2023?",
+    "q": "¿Cuántos habitantes tenía Amezola en el padrón de 2023?",
     "opts": [
      "7331",
      "12.135",
@@ -12173,13 +9827,13 @@ export const BARRIOS_TRIVIA = [
      "10.999"
     ],
     "ans": 1,
-    "info": "El padrón municipal de 2023 registraba 12.135 habitantes en Ametzola.",
+    "info": "El padrón municipal de 2023 registraba 12.135 habitantes en Amezola.",
     "tipo": "population",
     "fuente": "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv",
     "fuenteTitulo": "Ayuntamiento de Bilbao: padrón por barrio 2023"
    },
    {
-    "q": "¿Qué superficie aproximada tiene Ametzola?",
+    "q": "¿Qué superficie aproximada tiene Amezola?",
     "opts": [
      "26 ha",
      "20 ha",
@@ -12187,13 +9841,13 @@ export const BARRIOS_TRIVIA = [
      "79 ha"
     ],
     "ans": 0,
-    "info": "Ametzola ocupa aproximadamente 26 ha.",
+    "info": "Amezola ocupa aproximadamente 26 ha.",
     "tipo": "surface",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_7.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Cuál es la densidad de población aproximada de Ametzola?",
+    "q": "¿Cuál es la densidad de población aproximada de Amezola?",
     "opts": [
      "97,5 hab/ha",
      "466,7 hab/ha",
@@ -12201,77 +9855,77 @@ export const BARRIOS_TRIVIA = [
      "403 hab/ha"
     ],
     "ans": 1,
-    "info": "La densidad de Ametzola ronda los 466,7 hab/ha.",
+    "info": "La densidad de Amezola ronda los 466,7 hab/ha.",
     "tipo": "density",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_7.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Cómo se accede principalmente al barrio de Ametzola?",
+    "q": "¿Cómo se accede principalmente al barrio de Amezola?",
     "opts": [
      "Tren · Renfe Cercanías Zabalburu (C-1/C-2)",
-     "Tren · Renfe Cercanías Ametzola",
+     "Tren · Renfe Cercanías Amezola",
      "Funicular de Artxanda y autobús",
      "Metro · Zurbaranbarri (L3)"
     ],
     "ans": 1,
-    "info": "Ametzola: Tren · Renfe Cercanías Ametzola. Estación de Ametzola, cubierta por el parque",
+    "info": "Amezola: Tren · Renfe Cercanías Amezola. Estación de Amezola, cubierta por el parque",
     "tipo": "access",
     "fuente": "https://data.renfe.com/dataset/0356d125-ddd2-4db2-9f10-3083c91f3e2a/resource/3254a1ed-a2b7-4fd1-9e9e-23eefe35f162/download/listado-estaciones-cercanias-bilbao.csv",
     "fuenteTitulo": "Renfe"
    },
    {
-    "q": "¿Cuál de estos hitos es característico de Ametzola?",
+    "q": "¿Cuál de estos hitos es característico de Amezola?",
     "opts": [
      "Iglesia del Corazón de María",
-     "Estación de Ametzola, cubierta por la galería del parque",
+     "Estación de Amezola, cubierta por la galería del parque",
      "Canal de Deusto (en servicio desde 1968)",
      "Puente de La Salve"
     ],
     "ans": 1,
-    "info": "«Estación de Ametzola, cubierta por la galería del parque» es un hito de Ametzola.",
+    "info": "«Estación de Amezola, cubierta por la galería del parque» es un hito de Amezola.",
     "tipo": "hitoId",
     "fuente": "https://es.wikipedia.org/wiki/Am%C3%A9zola",
     "fuenteTitulo": "Wikipedia: Amézola"
    },
    {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Estación de Ametzola, cubierta por la galería del parque»?",
+    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Estación de Amezola, cubierta por la galería del parque»?",
     "opts": [
-     "Iturrigorri - Peñascal",
+     "Iturrigorri-Peñascal",
      "Altamira",
-     "Ametzola",
+     "Amezola",
      "Ibarrekolanda"
     ],
     "ans": 2,
-    "info": "«Estación de Ametzola, cubierta por la galería del parque» está en Ametzola.",
+    "info": "«Estación de Amezola, cubierta por la galería del parque» está en Amezola.",
     "tipo": "hitoRev",
     "fuente": "https://es.wikipedia.org/wiki/Am%C3%A9zola",
     "fuenteTitulo": "Wikipedia: Amézola"
    },
    {
-    "q": "¿Cuál de estas plazas o parques pertenece a Ametzola?",
+    "q": "¿Cuál de estas plazas o parques pertenece a Amezola?",
     "opts": [
-     "Parque de Ametzola",
+     "Parque de Amezola",
      "Ribera del Cadagua",
      "Parque de Mina del Morro",
      "Parque de Etxebarria (170.000 m², linde con Santutxu)"
     ],
     "ans": 0,
-    "info": "«Parque de Ametzola» está en Ametzola.",
+    "info": "«Parque de Amezola» está en Amezola.",
     "tipo": "espacioId",
     "fuente": "https://es.wikipedia.org/wiki/Am%C3%A9zola",
     "fuenteTitulo": "Wikipedia: Amézola"
    },
    {
-    "q": "¿En qué barrio de Bilbao está «Parque de Ametzola»?",
+    "q": "¿En qué barrio de Bilbao está «Parque de Amezola»?",
     "opts": [
      "Larraskitu",
      "Ibarrekolanda",
      "San Ignacio",
-     "Ametzola"
+     "Amezola"
     ],
     "ans": 3,
-    "info": "«Parque de Ametzola» pertenece a Ametzola.",
+    "info": "«Parque de Amezola» pertenece a Amezola.",
     "tipo": "espacioRev",
     "fuente": "https://es.wikipedia.org/wiki/Am%C3%A9zola",
     "fuenteTitulo": "Wikipedia: Amézola"
@@ -12279,33 +9933,33 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Paseo-mirador y pérgolas con cilindros-linterna sobre el trazado ferroviario»?",
     "opts": [
-     "Ametzola",
+     "Amezola",
      "San Ignacio",
      "San Adrián",
      "Betolaza"
     ],
     "ans": 0,
-    "info": "«Paseo-mirador y pérgolas con cilindros-linterna sobre el trazado ferroviario» está en Ametzola.",
+    "info": "«Paseo-mirador y pérgolas con cilindros-linterna sobre el trazado ferroviario» está en Amezola.",
     "tipo": "hitoRev",
     "fuente": "https://es.wikipedia.org/wiki/Am%C3%A9zola",
     "fuenteTitulo": "Wikipedia: Amézola"
    },
    {
-    "q": "¿En qué barrio de Bilbao está «Plaza de Ametzola»?",
+    "q": "¿En qué barrio de Bilbao está «Plaza de Amezola»?",
     "opts": [
      "Campuzano",
      "Txurdinaga",
-     "Ametzola",
+     "Amezola",
      "Uribarri"
     ],
     "ans": 2,
-    "info": "«Plaza de Ametzola» pertenece a Ametzola.",
+    "info": "«Plaza de Amezola» pertenece a Amezola.",
     "tipo": "espacioRev",
     "fuente": "https://es.wikipedia.org/wiki/Am%C3%A9zola",
     "fuenteTitulo": "Wikipedia: Amézola"
    },
    {
-    "q": "¿Qué otro barrio pertenece al mismo distrito que Ametzola?",
+    "q": "¿Qué otro barrio pertenece al mismo distrito que Amezola?",
     "opts": [
      "La Peña",
      "Begoña",
@@ -12313,7 +9967,7 @@ export const BARRIOS_TRIVIA = [
      "Errekaldeberri"
     ],
     "ans": 3,
-    "info": "Ametzola y Errekaldeberri están en el distrito Errekalde.",
+    "info": "Amezola y Errekaldeberri están en el distrito Errekalde.",
     "tipo": "sameDistrict",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_7.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -12323,23 +9977,23 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Ciudad Jardín",
      "Zabala",
-     "Ametzola",
+     "Amezola",
      "Bilbao La Vieja"
     ],
     "ans": 2,
-    "info": "Ametzola está en el distrito Errekalde.",
+    "info": "Amezola está en el distrito Errekalde.",
     "tipo": "distritoRev",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_7.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Tiene Ametzola estación de metro propia?",
+    "q": "¿Tiene Amezola estación de metro propia?",
     "opts": [
      "Sí",
      "No"
     ],
     "ans": 1,
-    "info": "Ametzola no tiene estación de metro.",
+    "info": "Amezola no tiene estación de metro.",
     "tipo": "metroTF",
     "fuente": "http://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
     "fuenteTitulo": "Ayuntamiento de Bilbao: nomenclátor 2022"
@@ -12349,7 +10003,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Indautxu",
      "Santutxu",
-     "Ametzola",
+     "Amezola",
      "Abando"
     ],
     "ans": 1,
@@ -12363,11 +10017,11 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Atxuri",
      "Castaños",
-     "Ametzola",
+     "Amezola",
      "Abando"
     ],
     "ans": 2,
-    "info": "«Puente de Gordóniz» está en Ametzola.",
+    "info": "«Puente de Gordóniz» está en Amezola.",
     "tipo": "hitoRev",
     "fuente": "https://es.wikipedia.org/wiki/Am%C3%A9zola",
     "fuenteTitulo": "Wikipedia: Amézola"
@@ -12375,33 +10029,33 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao está «Plaza de La Casilla»?",
     "opts": [
-     "Ametzola",
+     "Amezola",
      "Santutxu",
      "Bilbao La Vieja",
      "Betolaza"
     ],
     "ans": 0,
-    "info": "«Plaza de La Casilla» pertenece a Ametzola.",
+    "info": "«Plaza de La Casilla» pertenece a Amezola.",
     "tipo": "espacioRev",
     "fuente": "https://es.wikipedia.org/wiki/Am%C3%A9zola",
     "fuenteTitulo": "Wikipedia: Amézola"
    },
    {
-    "q": "¿En qué distrito se encuentra el hito «Estación de Ametzola, cubierta por la galería del parque»?",
+    "q": "¿En qué distrito se encuentra el hito «Estación de Amezola, cubierta por la galería del parque»?",
     "opts": [
      "Abando",
      "Errekalde",
      "Otxarkoaga-Txurdinaga",
-     "Basurtu-Zorrotza"
+     "Basurtu-Zorroza"
     ],
     "ans": 1,
-    "info": "«Estación de Ametzola, cubierta por la galería del parque» está en Ametzola, distrito Errekalde.",
+    "info": "«Estación de Amezola, cubierta por la galería del parque» está en Amezola, distrito Errekalde.",
     "tipo": "hitoDistrito",
     "fuente": "https://es.wikipedia.org/wiki/Am%C3%A9zola",
     "fuenteTitulo": "Wikipedia: Amézola"
    },
    {
-    "q": "¿En qué distrito se encuentra «Parque de Ametzola»?",
+    "q": "¿En qué distrito se encuentra «Parque de Amezola»?",
     "opts": [
      "Deustu",
      "Errekalde",
@@ -12409,7 +10063,7 @@ export const BARRIOS_TRIVIA = [
      "Uribarri"
     ],
     "ans": 1,
-    "info": "«Parque de Ametzola» está en Ametzola, distrito Errekalde.",
+    "info": "«Parque de Amezola» está en Amezola, distrito Errekalde.",
     "tipo": "espacioDistrito",
     "fuente": "https://es.wikipedia.org/wiki/Am%C3%A9zola",
     "fuenteTitulo": "Wikipedia: Amézola"
@@ -12417,13 +10071,13 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Cuál de estos barrios es más extenso?",
     "opts": [
-     "Zorrotza",
-     "Ametzola",
+     "Zorroza",
+     "Amezola",
      "Abando",
      "Txurdinaga"
     ],
     "ans": 0,
-    "info": "Zorrotza era el más extenso del grupo.",
+    "info": "Zorroza era el más extenso del grupo.",
     "tipo": "surfaceCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_7.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -12452,7 +10106,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿A qué distrito de Bilbao pertenece el barrio de Iralabarri?",
     "opts": [
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Uribarri",
      "Begoña",
      "Errekalde"
@@ -12514,7 +10168,7 @@ export const BARRIOS_TRIVIA = [
      "Metro · San Inazio (L1/L2)"
     ],
     "ans": 2,
-    "info": "Iralabarri: Solo autobús. Sin metro ni tren en el barrio; próximas Zabálburu y Ametzola",
+    "info": "Iralabarri: Solo autobús. Sin metro ni tren en el barrio; próximas Zabálburu y Amezola",
     "tipo": "access",
     "fuente": "http://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
     "fuenteTitulo": "Ayuntamiento de Bilbao: nomenclátor 2022"
@@ -12537,7 +10191,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Barriada de Torre Urizar (275 viviendas, proyecto de 1919 de Ricardo Bastida)»?",
     "opts": [
      "Ciudad Jardín",
-     "Masustegi",
+     "Masustegi-Monte Caramelo",
      "Elorrieta",
      "Iralabarri"
     ],
@@ -12688,7 +10342,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué distrito se encuentra el hito «Barriada de Torre Urizar (275 viviendas, proyecto de 1919 de Ricardo Bastida)»?",
     "opts": [
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Begoña",
      "Errekalde",
      "Otxarkoaga-Txurdinaga"
@@ -12719,10 +10373,10 @@ export const BARRIOS_TRIVIA = [
      "Abando",
      "Iralabarri",
      "Txurdinaga",
-     "Zorrotza"
+     "Zorroza"
     ],
     "ans": 3,
-    "info": "Zorrotza era el más extenso del grupo.",
+    "info": "Zorroza era el más extenso del grupo.",
     "tipo": "surfaceCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_7.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -12757,11 +10411,11 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Abando",
      "Begoña",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Errekalde"
     ],
     "ans": 2,
-    "info": "Basurto forma parte del distrito Basurtu-Zorrotza.",
+    "info": "Basurto forma parte del distrito Basurtu-Zorroza.",
     "tipo": "district",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -12856,7 +10510,7 @@ export const BARRIOS_TRIVIA = [
      "Zabala",
      "Begoña",
      "Basurto",
-     "Ribera de Deusto"
+     "La Ribera"
     ],
     "ans": 2,
     "info": "«Estadio de San Mamés, 'La Catedral'» está en Basurto.",
@@ -12923,19 +10577,19 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Qué otro barrio pertenece al mismo distrito que Basurto?",
     "opts": [
-     "San Mamés",
+     "Altamira",
      "Santutxu",
-     "Zazpikaleak",
+     "Casco Viejo",
      "Txurdinaga"
     ],
     "ans": 0,
-    "info": "Basurto y San Mamés están en el distrito Basurtu-Zorrotza.",
+    "info": "Basurto y Altamira están en el distrito Basurtu-Zorroza.",
     "tipo": "sameDistrict",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Qué barrio pertenece al distrito Basurtu-Zorrotza?",
+    "q": "¿Qué barrio pertenece al distrito Basurtu-Zorroza?",
     "opts": [
      "San Francisco",
      "Basurto",
@@ -12943,7 +10597,7 @@ export const BARRIOS_TRIVIA = [
      "Bilbao La Vieja"
     ],
     "ans": 1,
-    "info": "Basurto está en el distrito Basurtu-Zorrotza.",
+    "info": "Basurto está en el distrito Basurtu-Zorroza.",
     "tipo": "distritoRev",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -13029,300 +10683,6 @@ export const BARRIOS_TRIVIA = [
   ]
  },
  {
-  "nombre": "San Mamés",
-  "distrito": "Basurtu-Zorrotza",
-  "lema": "La catedral del rugido eterno",
-  "pintxo": {
-   "nombre": "Pintxo de chuleta de buey de San Mamés",
-   "ingrediente": "chuleta de buey",
-   "color": "#ffd166",
-   "forma": 2
-  },
-  "fuentes": [
-   "https://es.wikipedia.org/wiki/San_Mam%C3%A9s_(Bilbao)",
-   "https://es.wikipedia.org/wiki/Estadio_de_San_Mam%C3%A9s",
-   "https://en.wikipedia.org/wiki/San_Mam%C3%A9s_Stadium_(2013)",
-   "https://www.athletic-club.eus/",
-   "https://www.bilbaointermodal.eus/es/contacto.html",
-   "https://www.bilbaoturismo.net/BilbaoTurismo/es/bus/bilbaointermodal",
-   "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-   "https://www.euskotren.eus/es/tranvia/bilbao",
-   "https://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
-   "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-   "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv"
-  ],
-  "preguntas": [
-   {
-    "q": "¿A qué distrito de Bilbao pertenece el barrio de San Mamés?",
-    "opts": [
-     "Uribarri",
-     "Deustu",
-     "Basurtu-Zorrotza",
-     "Otxarkoaga-Txurdinaga"
-    ],
-    "ans": 2,
-    "info": "San Mamés forma parte del distrito Basurtu-Zorrotza.",
-    "tipo": "district",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Qué estación de metro da servicio a San Mamés?",
-    "opts": [
-     "Txurdinaga (L3)",
-     "Otxarkoaga (L3)",
-     "Basarrate (L1/L2)",
-     "Santimami/San Mamés (L1/L2)"
-    ],
-    "ans": 3,
-    "info": "La estación de metro más próxima es Santimami/San Mamés (L1/L2).",
-    "tipo": "metro",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿Cómo se accede principalmente al barrio de San Mamés?",
-    "opts": [
-     "Metro, tranvía, tren y autobús",
-     "Tren · Renfe Cercanías Ametzola",
-     "Metro · Zazpikaleak/Casco Viejo (L1/L2/L3)",
-     "Tranvía · T1 Atxuri"
-    ],
-    "ans": 0,
-    "info": "San Mamés: Metro, tranvía, tren y autobús. Intermodal de San Mamés: metro, tranvía, tren y autobuses",
-    "tipo": "access",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿Cuál de estos hitos es característico de San Mamés?",
-    "opts": [
-     "Carretera hacia Arraiz, Pagasarri y Ganekogorta",
-     "Estadio San Mamés, inaugurado en 2013",
-     "Colegio Alemán",
-     "Ermita de San Francisco de Paula, 'San Francisquito' (1737), origen del nombre del barrio"
-    ],
-    "ans": 1,
-    "info": "«Estadio San Mamés, inaugurado en 2013» es un hito de San Mamés.",
-    "tipo": "hitoId",
-    "fuente": "https://es.wikipedia.org/wiki/San_Mam%C3%A9s_(Bilbao)",
-    "fuenteTitulo": "Wikipedia: San Mamés (Bilbao)"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Estadio San Mamés, inaugurado en 2013»?",
-    "opts": [
-     "Ibarrekolanda",
-     "Iralabarri",
-     "Matiko",
-     "San Mamés"
-    ],
-    "ans": 3,
-    "info": "«Estadio San Mamés, inaugurado en 2013» está en San Mamés.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/San_Mam%C3%A9s_(Bilbao)",
-    "fuenteTitulo": "Wikipedia: San Mamés (Bilbao)"
-   },
-   {
-    "q": "¿Cuál de estas plazas o parques pertenece a San Mamés?",
-    "opts": [
-     "Jardines Emiliano Arriaga, con cancha de baloncesto",
-     "Explanada de San Mamés",
-     "Plaza Iturriondo",
-     "Parque Gaztelupiko (Uretamendi)"
-    ],
-    "ans": 1,
-    "info": "«Explanada de San Mamés» está en San Mamés.",
-    "tipo": "espacioId",
-    "fuente": "https://es.wikipedia.org/wiki/San_Mam%C3%A9s_(Bilbao)",
-    "fuenteTitulo": "Wikipedia: San Mamés (Bilbao)"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao está «Explanada de San Mamés»?",
-    "opts": [
-     "Arabella",
-     "San Mamés",
-     "Kastrexana",
-     "Iturrigorri - Peñascal"
-    ],
-    "ans": 1,
-    "info": "«Explanada de San Mamés» pertenece a San Mamés.",
-    "tipo": "espacioRev",
-    "fuente": "https://es.wikipedia.org/wiki/San_Mam%C3%A9s_(Bilbao)",
-    "fuenteTitulo": "Wikipedia: San Mamés (Bilbao)"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Sede del Athletic Club»?",
-    "opts": [
-     "Guggenheim - Ensanche",
-     "Albia",
-     "Masustegi",
-     "San Mamés"
-    ],
-    "ans": 3,
-    "info": "«Sede del Athletic Club» está en San Mamés.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/San_Mam%C3%A9s_(Bilbao)",
-    "fuenteTitulo": "Wikipedia: San Mamés (Bilbao)"
-   },
-   {
-    "q": "¿Qué otro barrio pertenece al mismo distrito que San Mamés?",
-    "opts": [
-     "Betolaza",
-     "Basurto",
-     "Elorrieta",
-     "Matiko"
-    ],
-    "ans": 1,
-    "info": "San Mamés y Basurto están en el distrito Basurtu-Zorrotza.",
-    "tipo": "sameDistrict",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Qué barrio pertenece al distrito Basurtu-Zorrotza?",
-    "opts": [
-     "Ibarrekolanda",
-     "San Mamés",
-     "San Francisco",
-     "Matiko"
-    ],
-    "ans": 1,
-    "info": "San Mamés está en el distrito Basurtu-Zorrotza.",
-    "tipo": "distritoRev",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Tiene San Mamés estación de metro propia?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 0,
-    "info": "Sí: Santimami/San Mamés (L1/L2).",
-    "tipo": "metroTF",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿La estación de metro Santimami/San Mamés (L1/L2) da servicio a San Mamés?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 0,
-    "info": "Sí, Santimami/San Mamés (L1/L2) es la estación de metro de San Mamés.",
-    "tipo": "metroStationTF",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿La estación de metro Deustu (L1/L2) da servicio a San Mamés?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 1,
-    "info": "No, Deustu (L1/L2) no es la estación de San Mamés.",
-    "tipo": "metroStationTFNo",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Estación intermodal Bilbao Intermodal»?",
-    "opts": [
-     "San Mamés",
-     "Uretamendi",
-     "Castaños",
-     "Basurto"
-    ],
-    "ans": 0,
-    "info": "«Estación intermodal Bilbao Intermodal» está en San Mamés.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/San_Mam%C3%A9s_(Bilbao)",
-    "fuenteTitulo": "Wikipedia: San Mamés (Bilbao)"
-   },
-   {
-    "q": "¿En qué distrito se encuentra el hito «Estadio San Mamés, inaugurado en 2013»?",
-    "opts": [
-     "Abando",
-     "Errekalde",
-     "Ibaiondo",
-     "Basurtu-Zorrotza"
-    ],
-    "ans": 3,
-    "info": "«Estadio San Mamés, inaugurado en 2013» está en San Mamés, distrito Basurtu-Zorrotza.",
-    "tipo": "hitoDistrito",
-    "fuente": "https://es.wikipedia.org/wiki/San_Mam%C3%A9s_(Bilbao)",
-    "fuenteTitulo": "Wikipedia: San Mamés (Bilbao)"
-   },
-   {
-    "q": "¿En qué distrito se encuentra «Explanada de San Mamés»?",
-    "opts": [
-     "Ibaiondo",
-     "Errekalde",
-     "Begoña",
-     "Basurtu-Zorrotza"
-    ],
-    "ans": 3,
-    "info": "«Explanada de San Mamés» está en San Mamés, distrito Basurtu-Zorrotza.",
-    "tipo": "espacioDistrito",
-    "fuente": "https://es.wikipedia.org/wiki/San_Mam%C3%A9s_(Bilbao)",
-    "fuenteTitulo": "Wikipedia: San Mamés (Bilbao)"
-   },
-   {
-    "q": "¿Cuál de estos barrios NO pertenece al distrito Basurtu-Zorrotza?",
-    "opts": [
-     "Monte Caramelo",
-     "Gurtubay",
-     "Basurto",
-     "San Pedro de Deusto"
-    ],
-    "ans": 3,
-    "info": "San Pedro de Deusto no está en Basurtu-Zorrotza.",
-    "tipo": "notInDistrict",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Tiene San Mamés parada de tranvía?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 1,
-    "info": "Sí, San Mamés cuenta con parada de tranvía.",
-    "tipo": "tranviaTF",
-    "fuente": "https://www.euskotren.eus/es/tranvia/bilbao",
-    "fuenteTitulo": "Euskotren"
-   },
-   {
-    "q": "¿El hito «Estadio San Mamés, inaugurado en 2013» está en San Mamés?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 1,
-    "info": "Sí, está en San Mamés.",
-    "tipo": "tfHitoYes",
-    "fuente": "https://es.wikipedia.org/wiki/San_Mam%C3%A9s_(Bilbao)",
-    "fuenteTitulo": "Wikipedia: San Mamés (Bilbao)"
-   },
-   {
-    "q": "¿El hito «Iglesia de San Pedro de Deusto, gótico vasco y núcleo originario de la anteiglesia» está en San Mamés?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 0,
-    "info": "No, ese hito no está en San Mamés.",
-    "tipo": "tfHitoNo",
-    "fuente": "https://es.wikipedia.org/wiki/San_Mam%C3%A9s_(Bilbao)",
-    "fuenteTitulo": "Wikipedia: San Mamés (Bilbao)"
-   }
-  ]
- },
- {
   "nombre": "Altamira",
   "distrito": "Basurtu-Zorrotza",
   "lema": "Mirada alta que domina la ría",
@@ -13343,12 +10703,12 @@ export const BARRIOS_TRIVIA = [
     "q": "¿A qué distrito de Bilbao pertenece el barrio de Altamira?",
     "opts": [
      "Otxarkoaga-Txurdinaga",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Ibaiondo",
      "Uribarri"
     ],
     "ans": 1,
-    "info": "Altamira forma parte del distrito Basurtu-Zorrotza.",
+    "info": "Altamira forma parte del distrito Basurtu-Zorroza.",
     "tipo": "district",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -13399,7 +10759,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Cómo se accede principalmente al barrio de Altamira?",
     "opts": [
      "Autobús y pasarelas peatonales",
-     "Tren · Renfe Cercanías Zorrotza (C-1/C-2/C-4)",
+     "Tren · Renfe Cercanías Zorroza (C-1/C-2/C-4)",
      "Metro · Deustu (L1/L2)",
      "Solo autobús"
     ],
@@ -13457,7 +10817,7 @@ export const BARRIOS_TRIVIA = [
      "Altamira",
      "Betolaza",
      "Zurbaran",
-     "Masustegi"
+     "Masustegi-Monte Caramelo"
     ],
     "ans": 0,
     "info": "«Entorno del monte Kobetas y Camino Kobetas» pertenece a Altamira.",
@@ -13468,7 +10828,7 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Albergue municipal de Bilbao, a los pies del barrio»?",
     "opts": [
-     "Masustegi",
+     "Masustegi-Monte Caramelo",
      "Arabella",
      "Guggenheim - Ensanche",
      "Altamira"
@@ -13488,13 +10848,13 @@ export const BARRIOS_TRIVIA = [
      "Basurto"
     ],
     "ans": 3,
-    "info": "Altamira y Basurto están en el distrito Basurtu-Zorrotza.",
+    "info": "Altamira y Basurto están en el distrito Basurtu-Zorroza.",
     "tipo": "sameDistrict",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Qué barrio pertenece al distrito Basurtu-Zorrotza?",
+    "q": "¿Qué barrio pertenece al distrito Basurtu-Zorroza?",
     "opts": [
      "Altamira",
      "Begoña",
@@ -13502,7 +10862,7 @@ export const BARRIOS_TRIVIA = [
      "Bilbao La Vieja"
     ],
     "ans": 0,
-    "info": "Altamira está en el distrito Basurtu-Zorrotza.",
+    "info": "Altamira está en el distrito Basurtu-Zorroza.",
     "tipo": "distritoRev",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -13551,12 +10911,12 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué distrito se encuentra el hito «Albergue de peregrinos del Camino Kobetas»?",
     "opts": [
      "Errekalde",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Otxarkoaga-Txurdinaga",
      "Begoña"
     ],
     "ans": 1,
-    "info": "«Albergue de peregrinos del Camino Kobetas» está en Altamira, distrito Basurtu-Zorrotza.",
+    "info": "«Albergue de peregrinos del Camino Kobetas» está en Altamira, distrito Basurtu-Zorroza.",
     "tipo": "hitoDistrito",
     "fuente": "https://es.wikipedia.org/wiki/Altamira_(Bilbao)",
     "fuenteTitulo": "Wikipedia: Altamira (Bilbao)"
@@ -13566,11 +10926,11 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Ibaiondo",
      "Begoña",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Abando"
     ],
     "ans": 2,
-    "info": "«Entorno del monte Kobetas y Camino Kobetas» está en Altamira, distrito Basurtu-Zorrotza.",
+    "info": "«Entorno del monte Kobetas y Camino Kobetas» está en Altamira, distrito Basurtu-Zorroza.",
     "tipo": "espacioDistrito",
     "fuente": "https://es.wikipedia.org/wiki/Altamira_(Bilbao)",
     "fuenteTitulo": "Wikipedia: Altamira (Bilbao)"
@@ -13579,12 +10939,12 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Cuál de estos barrios es más extenso?",
     "opts": [
      "Txurdinaga",
-     "Zorrotza",
+     "Zorroza",
      "Altamira",
      "Abando"
     ],
     "ans": 1,
-    "info": "Zorrotza era el más extenso del grupo.",
+    "info": "Zorroza era el más extenso del grupo.",
     "tipo": "surfaceCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -13593,26 +10953,26 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Cuál de estos barrios tiene mayor densidad de población?",
     "opts": [
      "Altamira",
-     "Ametzola",
-     "Iturralde",
+     "Amezola",
+     "Iturrialde",
      "Solokoetxe"
     ],
     "ans": 2,
-    "info": "Iturralde tenía la mayor densidad del grupo.",
+    "info": "Iturrialde tenía la mayor densidad del grupo.",
     "tipo": "densityCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Cuál de estos barrios NO pertenece al distrito Basurtu-Zorrotza?",
+    "q": "¿Cuál de estos barrios NO pertenece al distrito Basurtu-Zorroza?",
     "opts": [
-     "Monte Caramelo",
-     "Masustegi",
+     "Masustegi-Monte Caramelo-Monte Caramelo",
+     "Masustegi-Monte Caramelo",
      "San Pedro de Deusto",
-     "Zorrotza"
+     "Zorroza"
     ],
     "ans": 2,
-    "info": "San Pedro de Deusto no está en Basurtu-Zorrotza.",
+    "info": "San Pedro de Deusto no está en Basurtu-Zorroza.",
     "tipo": "notInDistrict",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -13620,11 +10980,11 @@ export const BARRIOS_TRIVIA = [
   ]
  },
  {
-  "nombre": "Masustegi",
+  "nombre": "Masustegi-Monte Caramelo",
   "distrito": "Basurtu-Zorrotza",
   "lema": "Casas en cuesta construidas a mano",
   "pintxo": {
-   "nombre": "Pintxo de ciruela de Masustegi",
+   "nombre": "Pintxo de ciruela de Masustegi-Monte Caramelo",
    "ingrediente": "ciruela",
    "color": "#ffd166",
    "forma": 4
@@ -13638,21 +10998,21 @@ export const BARRIOS_TRIVIA = [
   ],
   "preguntas": [
    {
-    "q": "¿A qué distrito de Bilbao pertenece el barrio de Masustegi?",
+    "q": "¿A qué distrito de Bilbao pertenece el barrio de Masustegi-Monte Caramelo?",
     "opts": [
      "Otxarkoaga-Txurdinaga",
      "Uribarri",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Begoña"
     ],
     "ans": 2,
-    "info": "Masustegi forma parte del distrito Basurtu-Zorrotza.",
+    "info": "Masustegi-Monte Caramelo forma parte del distrito Basurtu-Zorroza.",
     "tipo": "district",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Cuántos habitantes tenía Masustegi en el padrón de 2023?",
+    "q": "¿Cuántos habitantes tenía Masustegi-Monte Caramelo en el padrón de 2023?",
     "opts": [
      "3999",
      "24.135",
@@ -13660,13 +11020,13 @@ export const BARRIOS_TRIVIA = [
      "5103"
     ],
     "ans": 0,
-    "info": "El padrón municipal de 2023 registraba 3999 habitantes en Masustegi.",
+    "info": "El padrón municipal de 2023 registraba 3999 habitantes en Masustegi-Monte Caramelo.",
     "tipo": "population",
     "fuente": "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv",
     "fuenteTitulo": "Ayuntamiento de Bilbao: padrón por barrio 2023"
    },
    {
-    "q": "¿Qué superficie aproximada tiene Masustegi?",
+    "q": "¿Qué superficie aproximada tiene Masustegi-Monte Caramelo?",
     "opts": [
      "97 ha",
      "77 ha",
@@ -13674,13 +11034,13 @@ export const BARRIOS_TRIVIA = [
      "55 ha"
     ],
     "ans": 2,
-    "info": "Masustegi ocupa aproximadamente 41 ha.",
+    "info": "Masustegi-Monte Caramelo ocupa aproximadamente 41 ha.",
     "tipo": "surface",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Cuál es la densidad de población aproximada de Masustegi?",
+    "q": "¿Cuál es la densidad de población aproximada de Masustegi-Monte Caramelo?",
     "opts": [
      "120,8 hab/ha",
      "97,5 hab/ha",
@@ -13688,13 +11048,13 @@ export const BARRIOS_TRIVIA = [
      "238 hab/ha"
     ],
     "ans": 1,
-    "info": "La densidad de Masustegi ronda los 97,5 hab/ha.",
+    "info": "La densidad de Masustegi-Monte Caramelo ronda los 97,5 hab/ha.",
     "tipo": "density",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Cómo se accede principalmente al barrio de Masustegi?",
+    "q": "¿Cómo se accede principalmente al barrio de Masustegi-Monte Caramelo?",
     "opts": [
      "Tren · Renfe Cercanías Zabalburu (C-1/C-2)",
      "Solo autobús",
@@ -13702,27 +11062,27 @@ export const BARRIOS_TRIVIA = [
      "Metro · San Inazio (L1/L2)"
     ],
     "ans": 1,
-    "info": "Masustegi: Solo autobús. Solo autobús",
+    "info": "Masustegi-Monte Caramelo: Solo autobús. Solo autobús",
     "tipo": "access",
     "fuente": "http://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
     "fuenteTitulo": "Ayuntamiento de Bilbao: nomenclátor 2022"
    },
    {
-    "q": "¿Cuál de estos hitos es característico de Masustegi?",
+    "q": "¿Cuál de estos hitos es característico de Masustegi-Monte Caramelo?",
     "opts": [
      "Iglesia de San Gabriel, patrón de las fiestas del barrio",
      "Monte Banderas (223 m), en cuya falda se asienta el barrio",
      "Estación de Olabeaga de Cercanías",
-     "Polideportivo de Zorrotza, sede del Mundial de Hockey en Línea de 2007"
+     "Polideportivo de Zorroza, sede del Mundial de Hockey en Línea de 2007"
     ],
     "ans": 0,
-    "info": "«Iglesia de San Gabriel, patrón de las fiestas del barrio» es un hito de Masustegi.",
+    "info": "«Iglesia de San Gabriel, patrón de las fiestas del barrio» es un hito de Masustegi-Monte Caramelo.",
     "tipo": "hitoId",
     "fuente": "https://es.wikipedia.org/wiki/Monte_Caramelo-Masustegui",
-    "fuenteTitulo": "Wikipedia: Monte Caramelo-Masustegui"
+    "fuenteTitulo": "Wikipedia: Masustegi-Monte Caramelo-Monte Caramelo-Masustegui"
    },
    {
-    "q": "¿Cuál de estas plazas o parques pertenece a Masustegi?",
+    "q": "¿Cuál de estas plazas o parques pertenece a Masustegi-Monte Caramelo?",
     "opts": [
      "Jardines de Solokoetxe",
      "Plaza Eugenio Olabarrieta",
@@ -13730,47 +11090,47 @@ export const BARRIOS_TRIVIA = [
      "Jardines de Garate"
     ],
     "ans": 2,
-    "info": "«Plaza de Los Botijos» está en Masustegi.",
+    "info": "«Plaza de Los Botijos» está en Masustegi-Monte Caramelo.",
     "tipo": "espacioId",
     "fuente": "https://es.wikipedia.org/wiki/Monte_Caramelo-Masustegui",
-    "fuenteTitulo": "Wikipedia: Monte Caramelo-Masustegui"
+    "fuenteTitulo": "Wikipedia: Masustegi-Monte Caramelo-Monte Caramelo-Masustegui"
    },
    {
-    "q": "¿Qué otro barrio pertenece al mismo distrito que Masustegi?",
+    "q": "¿Qué otro barrio pertenece al mismo distrito que Masustegi-Monte Caramelo?",
     "opts": [
      "Uribarri",
      "Basurto",
-     "Iturrigorri - Peñascal",
-     "Ametzola"
+     "Iturrigorri-Peñascal",
+     "Amezola"
     ],
     "ans": 1,
-    "info": "Masustegi y Basurto están en el distrito Basurtu-Zorrotza.",
+    "info": "Masustegi-Monte Caramelo y Basurto están en el distrito Basurtu-Zorroza.",
     "tipo": "sameDistrict",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Qué barrio pertenece al distrito Basurtu-Zorrotza?",
+    "q": "¿Qué barrio pertenece al distrito Basurtu-Zorroza?",
     "opts": [
      "Uretamendi",
      "Zurbaran",
-     "Masustegi",
-     "Zazpikaleak"
+     "Masustegi-Monte Caramelo",
+     "Casco Viejo"
     ],
     "ans": 2,
-    "info": "Masustegi está en el distrito Basurtu-Zorrotza.",
+    "info": "Masustegi-Monte Caramelo está en el distrito Basurtu-Zorroza.",
     "tipo": "distritoRev",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Tiene Masustegi estación de metro propia?",
+    "q": "¿Tiene Masustegi-Monte Caramelo estación de metro propia?",
     "opts": [
      "No",
      "Sí"
     ],
     "ans": 0,
-    "info": "Masustegi no tiene estación de metro.",
+    "info": "Masustegi-Monte Caramelo no tiene estación de metro.",
     "tipo": "metroTF",
     "fuente": "http://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
     "fuenteTitulo": "Ayuntamiento de Bilbao: nomenclátor 2022"
@@ -13780,7 +11140,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Indautxu",
      "Santutxu",
-     "Masustegi",
+     "Masustegi-Monte Caramelo",
      "Abando"
     ],
     "ans": 1,
@@ -13792,13 +11152,13 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Cuál de estos barrios es más extenso?",
     "opts": [
-     "Masustegi",
-     "Zorrotza",
+     "Masustegi-Monte Caramelo",
+     "Zorroza",
      "Abando",
      "Txurdinaga"
     ],
     "ans": 1,
-    "info": "Zorrotza era el más extenso del grupo.",
+    "info": "Zorroza era el más extenso del grupo.",
     "tipo": "surfaceCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -13806,19 +11166,19 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿Cuál de estos barrios tiene mayor densidad de población?",
     "opts": [
-     "Masustegi",
-     "Iturralde",
-     "Ametzola",
+     "Masustegi-Monte Caramelo",
+     "Iturrialde",
+     "Amezola",
      "Solokoetxe"
     ],
     "ans": 1,
-    "info": "Iturralde tenía la mayor densidad del grupo.",
+    "info": "Iturrialde tenía la mayor densidad del grupo.",
     "tipo": "densityCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Cuál de estos barrios NO pertenece al distrito Basurtu-Zorrotza?",
+    "q": "¿Cuál de estos barrios NO pertenece al distrito Basurtu-Zorroza?",
     "opts": [
      "Kastrexana",
      "Olabeaga",
@@ -13826,365 +11186,79 @@ export const BARRIOS_TRIVIA = [
      "Altamira"
     ],
     "ans": 2,
-    "info": "San Pedro de Deusto no está en Basurtu-Zorrotza.",
+    "info": "San Pedro de Deusto no está en Basurtu-Zorroza.",
     "tipo": "notInDistrict",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿El hito «Iglesia de San Gabriel, patrón de las fiestas del barrio» está en Masustegi?",
+    "q": "¿El hito «Iglesia de San Gabriel, patrón de las fiestas del barrio» está en Masustegi-Monte Caramelo?",
     "opts": [
      "Sí",
      "No"
     ],
     "ans": 0,
-    "info": "Sí, está en Masustegi.",
+    "info": "Sí, está en Masustegi-Monte Caramelo.",
     "tipo": "tfHitoYes",
     "fuente": "https://es.wikipedia.org/wiki/Monte_Caramelo-Masustegui",
-    "fuenteTitulo": "Wikipedia: Monte Caramelo-Masustegui"
+    "fuenteTitulo": "Wikipedia: Masustegi-Monte Caramelo-Monte Caramelo-Masustegui"
    },
    {
-    "q": "¿El hito «Iglesia de San Pedro de Deusto, gótico vasco y núcleo originario de la anteiglesia» está en Masustegi?",
+    "q": "¿El hito «Iglesia de San Pedro de Deusto, gótico vasco y núcleo originario de la anteiglesia» está en Masustegi-Monte Caramelo?",
     "opts": [
      "Sí",
      "No"
     ],
     "ans": 1,
-    "info": "No, ese hito no está en Masustegi.",
+    "info": "No, ese hito no está en Masustegi-Monte Caramelo.",
     "tipo": "tfHitoNo",
     "fuente": "https://es.wikipedia.org/wiki/Monte_Caramelo-Masustegui",
-    "fuenteTitulo": "Wikipedia: Monte Caramelo-Masustegui"
+    "fuenteTitulo": "Wikipedia: Masustegi-Monte Caramelo-Monte Caramelo-Masustegui"
    },
    {
-    "q": "¿El espacio «Plaza de Los Botijos» está en Masustegi?",
+    "q": "¿El espacio «Plaza de Los Botijos» está en Masustegi-Monte Caramelo?",
     "opts": [
      "No",
      "Sí"
     ],
     "ans": 1,
-    "info": "Sí, está en Masustegi.",
+    "info": "Sí, está en Masustegi-Monte Caramelo.",
     "tipo": "tfEspacioYes",
     "fuente": "https://es.wikipedia.org/wiki/Monte_Caramelo-Masustegui",
-    "fuenteTitulo": "Wikipedia: Monte Caramelo-Masustegui"
+    "fuenteTitulo": "Wikipedia: Masustegi-Monte Caramelo-Monte Caramelo-Masustegui"
    },
    {
-    "q": "¿El espacio «Plaza de San Pedro» está en Masustegi?",
+    "q": "¿El espacio «Plaza de San Pedro» está en Masustegi-Monte Caramelo?",
     "opts": [
      "No",
      "Sí"
     ],
     "ans": 0,
-    "info": "No, ese espacio no está en Masustegi.",
+    "info": "No, ese espacio no está en Masustegi-Monte Caramelo.",
     "tipo": "tfEspacioNo",
     "fuente": "https://es.wikipedia.org/wiki/Monte_Caramelo-Masustegui",
-    "fuenteTitulo": "Wikipedia: Monte Caramelo-Masustegui"
+    "fuenteTitulo": "Wikipedia: Masustegi-Monte Caramelo-Monte Caramelo-Masustegui"
    },
    {
-    "q": "¿El barrio de Masustegi está en el distrito Basurtu-Zorrotza?",
+    "q": "¿El barrio de Masustegi-Monte Caramelo está en el distrito Basurtu-Zorroza?",
     "opts": [
      "Sí",
      "No"
     ],
     "ans": 0,
-    "info": "Sí, pertenece a Basurtu-Zorrotza.",
+    "info": "Sí, pertenece a Basurtu-Zorroza.",
     "tipo": "districtTF",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿El barrio de Masustegi está en el distrito Deustu?",
+    "q": "¿El barrio de Masustegi-Monte Caramelo está en el distrito Deustu?",
     "opts": [
      "Sí",
      "No"
     ],
     "ans": 1,
-    "info": "No, está en Basurtu-Zorrotza.",
-    "tipo": "districtTFNo",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   }
-  ]
- },
- {
-  "nombre": "Monte Caramelo",
-  "distrito": "Basurtu-Zorrotza",
-  "lema": "Rampa empinada hacia las nubes",
-  "pintxo": {
-   "nombre": "Pintxo de caramelo de Monte Caramelo",
-   "ingrediente": "caramelo",
-   "color": "#e7c15a",
-   "forma": 5
-  },
-  "fuentes": [
-   "http://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
-   "https://almabotxera.com/masustegi/",
-   "https://es.wikipedia.org/wiki/Monte_Caramelo-Masustegui",
-   "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-   "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv"
-  ],
-  "preguntas": [
-   {
-    "q": "¿A qué distrito de Bilbao pertenece el barrio de Monte Caramelo?",
-    "opts": [
-     "Errekalde",
-     "Basurtu-Zorrotza",
-     "Abando",
-     "Otxarkoaga-Txurdinaga"
-    ],
-    "ans": 1,
-    "info": "Monte Caramelo forma parte del distrito Basurtu-Zorrotza.",
-    "tipo": "district",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Cuántos habitantes tenía Monte Caramelo en el padrón de 2023?",
-    "opts": [
-     "2469",
-     "5454",
-     "5103",
-     "3999"
-    ],
-    "ans": 3,
-    "info": "El padrón municipal de 2023 registraba 3999 habitantes en Monte Caramelo.",
-    "tipo": "population",
-    "fuente": "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: padrón por barrio 2023"
-   },
-   {
-    "q": "¿Qué superficie aproximada tiene Monte Caramelo?",
-    "opts": [
-     "97 ha",
-     "41 ha",
-     "25 ha",
-     "17 ha"
-    ],
-    "ans": 1,
-    "info": "Monte Caramelo ocupa aproximadamente 41 ha.",
-    "tipo": "surface",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Cuál es la densidad de población aproximada de Monte Caramelo?",
-    "opts": [
-     "206,3 hab/ha",
-     "97,5 hab/ha",
-     "222,8 hab/ha",
-     "7,5 hab/ha"
-    ],
-    "ans": 1,
-    "info": "La densidad de Monte Caramelo ronda los 97,5 hab/ha.",
-    "tipo": "density",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Cómo se accede principalmente al barrio de Monte Caramelo?",
-    "opts": [
-     "Metro · Bolueta (L1/L2)",
-     "Metro (Moyua y Abando)",
-     "Solo autobús",
-     "Metro · Uribarri (L3)"
-    ],
-    "ans": 2,
-    "info": "Monte Caramelo: Solo autobús. Solo autobús",
-    "tipo": "access",
-    "fuente": "http://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: nomenclátor 2022"
-   },
-   {
-    "q": "¿Cuál de estos hitos es característico de Monte Caramelo?",
-    "opts": [
-     "Fuente de Iturrigorri, la 'fuente roja' que da nombre a la zona",
-     "Memoria del convento de San Francisco (bula de 1475), que da nombre al barrio",
-     "Escultura La Huella y txakolís de la cumbre",
-     "Iglesia de San Gabriel, patrón de las fiestas del barrio"
-    ],
-    "ans": 3,
-    "info": "«Iglesia de San Gabriel, patrón de las fiestas del barrio» es un hito de Monte Caramelo.",
-    "tipo": "hitoId",
-    "fuente": "https://es.wikipedia.org/wiki/Monte_Caramelo-Masustegui",
-    "fuenteTitulo": "Wikipedia: Monte Caramelo-Masustegui"
-   },
-   {
-    "q": "¿Cuál de estas plazas o parques pertenece a Monte Caramelo?",
-    "opts": [
-     "Plaza de Los Botijos",
-     "Plaza Dr. Fleming",
-     "Parque Gaztelupiko (Uretamendi)",
-     "Entorno del monte Kobetas y Camino Kobetas"
-    ],
-    "ans": 0,
-    "info": "«Plaza de Los Botijos» está en Monte Caramelo.",
-    "tipo": "espacioId",
-    "fuente": "https://es.wikipedia.org/wiki/Monte_Caramelo-Masustegui",
-    "fuenteTitulo": "Wikipedia: Monte Caramelo-Masustegui"
-   },
-   {
-    "q": "¿Qué otro barrio pertenece al mismo distrito que Monte Caramelo?",
-    "opts": [
-     "Zazpikaleak",
-     "Ribera de Deusto",
-     "Basurto",
-     "Iturrigorri - Peñascal"
-    ],
-    "ans": 2,
-    "info": "Monte Caramelo y Basurto están en el distrito Basurtu-Zorrotza.",
-    "tipo": "sameDistrict",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Qué barrio pertenece al distrito Basurtu-Zorrotza?",
-    "opts": [
-     "Bolueta",
-     "Monte Caramelo",
-     "Zazpikaleak",
-     "San Ignacio"
-    ],
-    "ans": 1,
-    "info": "Monte Caramelo está en el distrito Basurtu-Zorrotza.",
-    "tipo": "distritoRev",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Tiene Monte Caramelo estación de metro propia?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 0,
-    "info": "Monte Caramelo no tiene estación de metro.",
-    "tipo": "metroTF",
-    "fuente": "http://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: nomenclátor 2022"
-   },
-   {
-    "q": "¿Cuál de estos barrios tenía más habitantes en 2023?",
-    "opts": [
-     "Santutxu",
-     "Abando",
-     "Monte Caramelo",
-     "Indautxu"
-    ],
-    "ans": 0,
-    "info": "Santutxu era el más poblado del grupo en 2023.",
-    "tipo": "popCompare",
-    "fuente": "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: padrón por barrio 2023"
-   },
-   {
-    "q": "¿Cuál de estos barrios es más extenso?",
-    "opts": [
-     "Txurdinaga",
-     "Monte Caramelo",
-     "Abando",
-     "Zorrotza"
-    ],
-    "ans": 3,
-    "info": "Zorrotza era el más extenso del grupo.",
-    "tipo": "surfaceCompare",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Cuál de estos barrios tiene mayor densidad de población?",
-    "opts": [
-     "Iturralde",
-     "Ametzola",
-     "Monte Caramelo",
-     "Solokoetxe"
-    ],
-    "ans": 0,
-    "info": "Iturralde tenía la mayor densidad del grupo.",
-    "tipo": "densityCompare",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Cuál de estos barrios NO pertenece al distrito Basurtu-Zorrotza?",
-    "opts": [
-     "Gurtubay",
-     "Basurto",
-     "Zorrotza",
-     "San Pedro de Deusto"
-    ],
-    "ans": 3,
-    "info": "San Pedro de Deusto no está en Basurtu-Zorrotza.",
-    "tipo": "notInDistrict",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿El hito «Iglesia de San Gabriel, patrón de las fiestas del barrio» está en Monte Caramelo?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 1,
-    "info": "Sí, está en Monte Caramelo.",
-    "tipo": "tfHitoYes",
-    "fuente": "https://es.wikipedia.org/wiki/Monte_Caramelo-Masustegui",
-    "fuenteTitulo": "Wikipedia: Monte Caramelo-Masustegui"
-   },
-   {
-    "q": "¿El hito «Iglesia de San Pedro de Deusto, gótico vasco y núcleo originario de la anteiglesia» está en Monte Caramelo?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 1,
-    "info": "No, ese hito no está en Monte Caramelo.",
-    "tipo": "tfHitoNo",
-    "fuente": "https://es.wikipedia.org/wiki/Monte_Caramelo-Masustegui",
-    "fuenteTitulo": "Wikipedia: Monte Caramelo-Masustegui"
-   },
-   {
-    "q": "¿El espacio «Plaza de Los Botijos» está en Monte Caramelo?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 0,
-    "info": "Sí, está en Monte Caramelo.",
-    "tipo": "tfEspacioYes",
-    "fuente": "https://es.wikipedia.org/wiki/Monte_Caramelo-Masustegui",
-    "fuenteTitulo": "Wikipedia: Monte Caramelo-Masustegui"
-   },
-   {
-    "q": "¿El espacio «Plaza de San Pedro» está en Monte Caramelo?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 0,
-    "info": "No, ese espacio no está en Monte Caramelo.",
-    "tipo": "tfEspacioNo",
-    "fuente": "https://es.wikipedia.org/wiki/Monte_Caramelo-Masustegui",
-    "fuenteTitulo": "Wikipedia: Monte Caramelo-Masustegui"
-   },
-   {
-    "q": "¿El barrio de Monte Caramelo está en el distrito Basurtu-Zorrotza?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 1,
-    "info": "Sí, pertenece a Basurtu-Zorrotza.",
-    "tipo": "districtTF",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿El barrio de Monte Caramelo está en el distrito Deustu?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 1,
-    "info": "No, está en Basurtu-Zorrotza.",
+    "info": "No, está en Basurtu-Zorroza.",
     "tipo": "districtTFNo",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -14214,12 +11288,12 @@ export const BARRIOS_TRIVIA = [
     "q": "¿A qué distrito de Bilbao pertenece el barrio de Olabeaga?",
     "opts": [
      "Deustu",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Begoña",
      "Errekalde"
     ],
     "ans": 1,
-    "info": "Olabeaga forma parte del distrito Basurtu-Zorrotza.",
+    "info": "Olabeaga forma parte del distrito Basurtu-Zorroza.",
     "tipo": "district",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -14327,8 +11401,8 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Uretamendi",
      "Olabeaga",
-     "Zorrotzaurre",
-     "Iturrigorri - Peñascal"
+     "La Ribera",
+     "Iturrigorri-Peñascal"
     ],
     "ans": 1,
     "info": "«Frente de ría y paseo junto al cargadero» pertenece a Olabeaga.",
@@ -14340,7 +11414,7 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué barrio de Bilbao se encuentra este hito: «Estación de Olabeaga de Cercanías»?",
     "opts": [
      "San Ignacio",
-     "Iturrigorri - Peñascal",
+     "Iturrigorri-Peñascal",
      "Solokoetxe",
      "Olabeaga"
     ],
@@ -14373,13 +11447,13 @@ export const BARRIOS_TRIVIA = [
      "San Francisco"
     ],
     "ans": 1,
-    "info": "Olabeaga y Basurto están en el distrito Basurtu-Zorrotza.",
+    "info": "Olabeaga y Basurto están en el distrito Basurtu-Zorroza.",
     "tipo": "sameDistrict",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Qué barrio pertenece al distrito Basurtu-Zorrotza?",
+    "q": "¿Qué barrio pertenece al distrito Basurtu-Zorroza?",
     "opts": [
      "Santutxu",
      "Iralabarri",
@@ -14387,7 +11461,7 @@ export const BARRIOS_TRIVIA = [
      "Betolaza"
     ],
     "ans": 2,
-    "info": "Olabeaga está en el distrito Basurtu-Zorrotza.",
+    "info": "Olabeaga está en el distrito Basurtu-Zorroza.",
     "tipo": "distritoRev",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -14436,12 +11510,12 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué distrito se encuentra el hito «Cargadero de Olabeaga (1894) y cargadero Gandarias»?",
     "opts": [
      "Begoña",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Deustu",
      "Errekalde"
     ],
     "ans": 1,
-    "info": "«Cargadero de Olabeaga (1894) y cargadero Gandarias» está en Olabeaga, distrito Basurtu-Zorrotza.",
+    "info": "«Cargadero de Olabeaga (1894) y cargadero Gandarias» está en Olabeaga, distrito Basurtu-Zorroza.",
     "tipo": "hitoDistrito",
     "fuente": "https://gl.wikipedia.org/wiki/Olabeaga",
     "fuenteTitulo": "Wikipedia (gl): Olabeaga"
@@ -14450,12 +11524,12 @@ export const BARRIOS_TRIVIA = [
     "q": "¿En qué distrito se encuentra «Frente de ría y paseo junto al cargadero»?",
     "opts": [
      "Abando",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Begoña",
      "Deustu"
     ],
     "ans": 1,
-    "info": "«Frente de ría y paseo junto al cargadero» está en Olabeaga, distrito Basurtu-Zorrotza.",
+    "info": "«Frente de ría y paseo junto al cargadero» está en Olabeaga, distrito Basurtu-Zorroza.",
     "tipo": "espacioDistrito",
     "fuente": "https://gl.wikipedia.org/wiki/Olabeaga",
     "fuenteTitulo": "Wikipedia (gl): Olabeaga"
@@ -14464,12 +11538,12 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Cuál de estos barrios es más extenso?",
     "opts": [
      "Abando",
-     "Zorrotza",
+     "Zorroza",
      "Txurdinaga",
      "Olabeaga"
     ],
     "ans": 1,
-    "info": "Zorrotza era el más extenso del grupo.",
+    "info": "Zorroza era el más extenso del grupo.",
     "tipo": "surfaceCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -14478,12 +11552,12 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Cuál de estos barrios tiene mayor densidad de población?",
     "opts": [
      "Solokoetxe",
-     "Iturralde",
-     "Ametzola",
+     "Iturrialde",
+     "Amezola",
      "Olabeaga"
     ],
     "ans": 1,
-    "info": "Iturralde tenía la mayor densidad del grupo.",
+    "info": "Iturrialde tenía la mayor densidad del grupo.",
     "tipo": "densityCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
@@ -14491,11 +11565,11 @@ export const BARRIOS_TRIVIA = [
   ]
  },
  {
-  "nombre": "Zorrotza",
+  "nombre": "Zorroza",
   "distrito": "Basurtu-Zorrotza",
   "lema": "Punta afilada donde se unen los ríos",
   "pintxo": {
-   "nombre": "Pintxo de anchoa en salazón de Zorrotza",
+   "nombre": "Pintxo de anchoa en salazón de Zorroza",
    "ingrediente": "anchoa en salazón",
    "color": "#f2d27a",
    "forma": 1
@@ -14510,21 +11584,21 @@ export const BARRIOS_TRIVIA = [
   ],
   "preguntas": [
    {
-    "q": "¿A qué distrito de Bilbao pertenece el barrio de Zorrotza?",
+    "q": "¿A qué distrito de Bilbao pertenece el barrio de Zorroza?",
     "opts": [
      "Uribarri",
      "Errekalde",
      "Ibaiondo",
-     "Basurtu-Zorrotza"
+     "Basurtu-Zorroza"
     ],
     "ans": 3,
-    "info": "Zorrotza forma parte del distrito Basurtu-Zorrotza.",
+    "info": "Zorroza forma parte del distrito Basurtu-Zorroza.",
     "tipo": "district",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Cuántos habitantes tenía Zorrotza en el padrón de 2023?",
+    "q": "¿Cuántos habitantes tenía Zorroza en el padrón de 2023?",
     "opts": [
      "10.999",
      "6912",
@@ -14532,13 +11606,13 @@ export const BARRIOS_TRIVIA = [
      "12.135"
     ],
     "ans": 0,
-    "info": "El padrón municipal de 2023 registraba 10.999 habitantes en Zorrotza.",
+    "info": "El padrón municipal de 2023 registraba 10.999 habitantes en Zorroza.",
     "tipo": "population",
     "fuente": "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv",
     "fuenteTitulo": "Ayuntamiento de Bilbao: padrón por barrio 2023"
    },
    {
-    "q": "¿Qué superficie aproximada tiene Zorrotza?",
+    "q": "¿Qué superficie aproximada tiene Zorroza?",
     "opts": [
      "17 ha",
      "77 ha",
@@ -14546,13 +11620,13 @@ export const BARRIOS_TRIVIA = [
      "117 ha"
     ],
     "ans": 2,
-    "info": "Zorrotza ocupa aproximadamente 129 ha.",
+    "info": "Zorroza ocupa aproximadamente 129 ha.",
     "tipo": "surface",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Cuál es la densidad de población aproximada de Zorrotza?",
+    "q": "¿Cuál es la densidad de población aproximada de Zorroza?",
     "opts": [
      "447,7 hab/ha",
      "7,5 hab/ha",
@@ -14560,55 +11634,55 @@ export const BARRIOS_TRIVIA = [
      "123,5 hab/ha"
     ],
     "ans": 2,
-    "info": "La densidad de Zorrotza ronda los 85,3 hab/ha.",
+    "info": "La densidad de Zorroza ronda los 85,3 hab/ha.",
     "tipo": "density",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Cómo se accede principalmente al barrio de Zorrotza?",
+    "q": "¿Cómo se accede principalmente al barrio de Zorroza?",
     "opts": [
-     "Metro · Zazpikaleak/Casco Viejo (L1/L2/L3)",
-     "Tren · Renfe Cercanías Zorrotza (C-1/C-2/C-4)",
+     "Metro · Casco Viejo/Casco Viejo (L1/L2/L3)",
+     "Tren · Renfe Cercanías Zorroza (C-1/C-2/C-4)",
      "Metro · San Inazio (L1/L2)",
      "Tren · Renfe Cercanías Zabalburu (C-1/C-2)"
     ],
     "ans": 1,
-    "info": "Zorrotza: Tren · Renfe Cercanías Zorrotza (C-1/C-2/C-4). Doble estación ferroviaria de ancho ibérico y métrico",
+    "info": "Zorroza: Tren · Renfe Cercanías Zorroza (C-1/C-2/C-4). Doble estación ferroviaria de ancho ibérico y métrico",
     "tipo": "access",
     "fuente": "https://data.renfe.com/dataset/0356d125-ddd2-4db2-9f10-3083c91f3e2a/resource/3254a1ed-a2b7-4fd1-9e9e-23eefe35f162/download/listado-estaciones-cercanias-bilbao.csv",
     "fuenteTitulo": "Renfe"
    },
    {
-    "q": "¿Cuál de estos hitos es característico de Zorrotza?",
+    "q": "¿Cuál de estos hitos es característico de Zorroza?",
     "opts": [
      "Restaurante El Amparo, antiguo caserío",
      "Jardines Emiliano Arriaga como espacio deportivo de referencia",
      "Errekatartalo, personaje festivo que cuida el barrio desde el Pagasarri",
-     "Polideportivo de Zorrotza, sede del Mundial de Hockey en Línea de 2007"
+     "Polideportivo de Zorroza, sede del Mundial de Hockey en Línea de 2007"
     ],
     "ans": 3,
-    "info": "«Polideportivo de Zorrotza, sede del Mundial de Hockey en Línea de 2007» es un hito de Zorrotza.",
+    "info": "«Polideportivo de Zorroza, sede del Mundial de Hockey en Línea de 2007» es un hito de Zorroza.",
     "tipo": "hitoId",
     "fuente": "https://es.wikipedia.org/wiki/Zorroza",
     "fuenteTitulo": "Wikipedia: Zorroza"
    },
    {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Polideportivo de Zorrotza, sede del Mundial de Hockey en Línea de 2007»?",
+    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Polideportivo de Zorroza, sede del Mundial de Hockey en Línea de 2007»?",
     "opts": [
      "Zabala",
      "Guggenheim - Ensanche",
-     "Zorrotza",
+     "Zorroza",
      "Arangoiti"
     ],
     "ans": 2,
-    "info": "«Polideportivo de Zorrotza, sede del Mundial de Hockey en Línea de 2007» está en Zorrotza.",
+    "info": "«Polideportivo de Zorroza, sede del Mundial de Hockey en Línea de 2007» está en Zorroza.",
     "tipo": "hitoRev",
     "fuente": "https://es.wikipedia.org/wiki/Zorroza",
     "fuenteTitulo": "Wikipedia: Zorroza"
    },
    {
-    "q": "¿Cuál de estas plazas o parques pertenece a Zorrotza?",
+    "q": "¿Cuál de estas plazas o parques pertenece a Zorroza?",
     "opts": [
      "Plaza Elíptica (Moyúa)",
      "Parque de Mina del Morro",
@@ -14616,7 +11690,7 @@ export const BARRIOS_TRIVIA = [
      "Parque de Etxebarria (acceso por Mallona)"
     ],
     "ans": 2,
-    "info": "«Parque del Ferial» está en Zorrotza.",
+    "info": "«Parque del Ferial» está en Zorroza.",
     "tipo": "espacioId",
     "fuente": "https://es.wikipedia.org/wiki/Zorroza",
     "fuenteTitulo": "Wikipedia: Zorroza"
@@ -14626,11 +11700,11 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Altamira",
      "Guggenheim - Ensanche",
-     "Zorrotza",
+     "Zorroza",
      "San Ignacio"
     ],
     "ans": 2,
-    "info": "«Parque del Ferial» pertenece a Zorrotza.",
+    "info": "«Parque del Ferial» pertenece a Zorroza.",
     "tipo": "espacioRev",
     "fuente": "https://es.wikipedia.org/wiki/Zorroza",
     "fuenteTitulo": "Wikipedia: Zorroza"
@@ -14641,10 +11715,10 @@ export const BARRIOS_TRIVIA = [
      "Betolaza",
      "Abando",
      "Matiko",
-     "Zorrotza"
+     "Zorroza"
     ],
     "ans": 3,
-    "info": "«Mercado de las galerías Omega» está en Zorrotza.",
+    "info": "«Mercado de las galerías Omega» está en Zorroza.",
     "tipo": "hitoRev",
     "fuente": "https://es.wikipedia.org/wiki/Zorroza",
     "fuenteTitulo": "Wikipedia: Zorroza"
@@ -14652,19 +11726,19 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao está «Plaza de San Miguel»?",
     "opts": [
-     "Zorrotza",
+     "Zorroza",
      "Arangoiti",
      "Zurbaran",
      "Zabala"
     ],
     "ans": 0,
-    "info": "«Plaza de San Miguel» pertenece a Zorrotza.",
+    "info": "«Plaza de San Miguel» pertenece a Zorroza.",
     "tipo": "espacioRev",
     "fuente": "https://es.wikipedia.org/wiki/Zorroza",
     "fuenteTitulo": "Wikipedia: Zorroza"
    },
    {
-    "q": "¿Qué otro barrio pertenece al mismo distrito que Zorrotza?",
+    "q": "¿Qué otro barrio pertenece al mismo distrito que Zorroza?",
     "opts": [
      "San Francisco",
      "Miribilla",
@@ -14672,33 +11746,33 @@ export const BARRIOS_TRIVIA = [
      "Basurto"
     ],
     "ans": 3,
-    "info": "Zorrotza y Basurto están en el distrito Basurtu-Zorrotza.",
+    "info": "Zorroza y Basurto están en el distrito Basurtu-Zorroza.",
     "tipo": "sameDistrict",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Qué barrio pertenece al distrito Basurtu-Zorrotza?",
+    "q": "¿Qué barrio pertenece al distrito Basurtu-Zorroza?",
     "opts": [
-     "Iturrigorri - Peñascal",
+     "Iturrigorri-Peñascal",
      "San Pedro de Deusto",
      "Bolueta",
-     "Zorrotza"
+     "Zorroza"
     ],
     "ans": 3,
-    "info": "Zorrotza está en el distrito Basurtu-Zorrotza.",
+    "info": "Zorroza está en el distrito Basurtu-Zorroza.",
     "tipo": "distritoRev",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
    },
    {
-    "q": "¿Tiene Zorrotza estación de metro propia?",
+    "q": "¿Tiene Zorroza estación de metro propia?",
     "opts": [
      "No",
      "Sí"
     ],
     "ans": 0,
-    "info": "Zorrotza no tiene estación de metro.",
+    "info": "Zorroza no tiene estación de metro.",
     "tipo": "metroTF",
     "fuente": "http://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
     "fuenteTitulo": "Ayuntamiento de Bilbao: nomenclátor 2022"
@@ -14708,7 +11782,7 @@ export const BARRIOS_TRIVIA = [
     "opts": [
      "Indautxu",
      "Santutxu",
-     "Zorrotza",
+     "Zorroza",
      "Abando"
     ],
     "ans": 1,
@@ -14718,15 +11792,15 @@ export const BARRIOS_TRIVIA = [
     "fuenteTitulo": "Ayuntamiento de Bilbao: padrón por barrio 2023"
    },
    {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Estaciones ferroviarias de Zorrotza (ancho ibérico y métrico)»?",
+    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Estaciones ferroviarias de Zorroza (ancho ibérico y métrico)»?",
     "opts": [
      "Mina del Morro",
-     "Zorrotza",
-     "Zorrotzaurre",
+     "Zorroza",
+     "La Ribera",
      "Arabella"
     ],
     "ans": 1,
-    "info": "«Estaciones ferroviarias de Zorrotza (ancho ibérico y métrico)» está en Zorrotza.",
+    "info": "«Estaciones ferroviarias de Zorroza (ancho ibérico y métrico)» está en Zorroza.",
     "tipo": "hitoRev",
     "fuente": "https://es.wikipedia.org/wiki/Zorroza",
     "fuenteTitulo": "Wikipedia: Zorroza"
@@ -14734,27 +11808,27 @@ export const BARRIOS_TRIVIA = [
    {
     "q": "¿En qué barrio de Bilbao está «Plaza Azoka»?",
     "opts": [
-     "Zorrotza",
+     "Zorroza",
      "San Francisco",
      "Indautxu",
      "Arabella"
     ],
     "ans": 0,
-    "info": "«Plaza Azoka» pertenece a Zorrotza.",
+    "info": "«Plaza Azoka» pertenece a Zorroza.",
     "tipo": "espacioRev",
     "fuente": "https://es.wikipedia.org/wiki/Zorroza",
     "fuenteTitulo": "Wikipedia: Zorroza"
    },
    {
-    "q": "¿En qué distrito se encuentra el hito «Polideportivo de Zorrotza, sede del Mundial de Hockey en Línea de 2007»?",
+    "q": "¿En qué distrito se encuentra el hito «Polideportivo de Zorroza, sede del Mundial de Hockey en Línea de 2007»?",
     "opts": [
      "Otxarkoaga-Txurdinaga",
      "Abando",
-     "Basurtu-Zorrotza",
+     "Basurtu-Zorroza",
      "Errekalde"
     ],
     "ans": 2,
-    "info": "«Polideportivo de Zorrotza, sede del Mundial de Hockey en Línea de 2007» está en Zorrotza, distrito Basurtu-Zorrotza.",
+    "info": "«Polideportivo de Zorroza, sede del Mundial de Hockey en Línea de 2007» está en Zorroza, distrito Basurtu-Zorroza.",
     "tipo": "hitoDistrito",
     "fuente": "https://es.wikipedia.org/wiki/Zorroza",
     "fuenteTitulo": "Wikipedia: Zorroza"
@@ -14765,10 +11839,10 @@ export const BARRIOS_TRIVIA = [
      "Abando",
      "Uribarri",
      "Begoña",
-     "Basurtu-Zorrotza"
+     "Basurtu-Zorroza"
     ],
     "ans": 3,
-    "info": "«Parque del Ferial» está en Zorrotza, distrito Basurtu-Zorrotza.",
+    "info": "«Parque del Ferial» está en Zorroza, distrito Basurtu-Zorroza.",
     "tipo": "espacioDistrito",
     "fuente": "https://es.wikipedia.org/wiki/Zorroza",
     "fuenteTitulo": "Wikipedia: Zorroza"
@@ -14777,601 +11851,15 @@ export const BARRIOS_TRIVIA = [
     "q": "¿Cuál de estos barrios es más extenso?",
     "opts": [
      "Abando",
-     "Zorrotza",
+     "Zorroza",
      "Txurdinaga",
      "Indautxu"
     ],
     "ans": 1,
-    "info": "Zorrotza era el más extenso del grupo.",
+    "info": "Zorroza era el más extenso del grupo.",
     "tipo": "surfaceCompare",
     "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
     "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   }
-  ]
- },
- {
-  "nombre": "Kastrexana",
-  "distrito": "Basurtu-Zorrotza",
-  "lema": "El puente del diablo en la calzada",
-  "pintxo": {
-   "nombre": "Pintxo de trucha de Kastrexana",
-   "ingrediente": "trucha",
-   "color": "#d9c37a",
-   "forma": 2
-  },
-  "fuentes": [
-   "https://es.wikipedia.org/wiki/Kastrexana",
-   "https://www.gronze.com/etapa/bilbao-bilbo/portugalete/recorrido",
-   "https://turismo.euskadi.eus/contenidos/recurso_tecnico/aa30_folletos/es_def/folletos/2020/camino-santiago-donejakue-pie-07.pdf",
-   "https://www.bizkaia.eus/Home2/Archivos/DPTO4/Temas/Patrimonio_Cultural/Jornadas_Europeas_2010/Ezkerraldea.pdf",
-   "https://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
-   "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-   "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv"
-  ],
-  "preguntas": [
-   {
-    "q": "¿A qué distrito de Bilbao pertenece el barrio de Kastrexana?",
-    "opts": [
-     "Begoña",
-     "Ibaiondo",
-     "Deustu",
-     "Basurtu-Zorrotza"
-    ],
-    "ans": 3,
-    "info": "Kastrexana forma parte del distrito Basurtu-Zorrotza.",
-    "tipo": "district",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Cómo se accede principalmente al barrio de Kastrexana?",
-    "opts": [
-     "Metro, tranvía, tren y autobús",
-     "Tren (FEVE) y autobús",
-     "Tren · Renfe Cercanías Zorrotza (C-1/C-2/C-4)",
-     "Tren · Renfe Cercanías Zabalburu (C-1/C-2)"
-    ],
-    "ans": 1,
-    "info": "Kastrexana: Tren (FEVE) y autobús. Apeadero de FEVE en la línea Bilbao-Balmaseda y autobús",
-    "tipo": "access",
-    "fuente": "https://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: nomenclátor 2022"
-   },
-   {
-    "q": "¿Cuál de estos hitos es característico de Kastrexana?",
-    "opts": [
-     "Sede del Athletic Club",
-     "Canal de Deusto (1950-1968), que convirtió Zorrotzaurre en isla",
-     "Puente del Diablo, de un solo arco sobre el Cadagua",
-     "Antiguo hospital de Bilbao, primera sede del Museo de Bellas Artes (1914) y hoy instituto Emilio Campuzano"
-    ],
-    "ans": 2,
-    "info": "«Puente del Diablo, de un solo arco sobre el Cadagua» es un hito de Kastrexana.",
-    "tipo": "hitoId",
-    "fuente": "https://es.wikipedia.org/wiki/Kastrexana",
-    "fuenteTitulo": "Wikipedia: Kastrexana"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Puente del Diablo, de un solo arco sobre el Cadagua»?",
-    "opts": [
-     "Castaños",
-     "Kastrexana",
-     "Otxarkoaga",
-     "Zorrotza"
-    ],
-    "ans": 1,
-    "info": "«Puente del Diablo, de un solo arco sobre el Cadagua» está en Kastrexana.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/Kastrexana",
-    "fuenteTitulo": "Wikipedia: Kastrexana"
-   },
-   {
-    "q": "¿Cuál de estas plazas o parques pertenece a Kastrexana?",
-    "opts": [
-     "Plaza de Moraza",
-     "Plaza de San Pedro",
-     "Plaza de la Merced",
-     "Ribera del Cadagua"
-    ],
-    "ans": 3,
-    "info": "«Ribera del Cadagua» está en Kastrexana.",
-    "tipo": "espacioId",
-    "fuente": "https://es.wikipedia.org/wiki/Kastrexana",
-    "fuenteTitulo": "Wikipedia: Kastrexana"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao está «Ribera del Cadagua»?",
-    "opts": [
-     "Guggenheim - Ensanche",
-     "Ametzola",
-     "Kastrexana",
-     "Arangoiti"
-    ],
-    "ans": 2,
-    "info": "«Ribera del Cadagua» pertenece a Kastrexana.",
-    "tipo": "espacioRev",
-    "fuente": "https://es.wikipedia.org/wiki/Kastrexana",
-    "fuenteTitulo": "Wikipedia: Kastrexana"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Calzada medieval de Santa Águeda»?",
-    "opts": [
-     "Txurdinaga",
-     "Kastrexana",
-     "La Peña",
-     "Iralabarri"
-    ],
-    "ans": 1,
-    "info": "«Calzada medieval de Santa Águeda» está en Kastrexana.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/Kastrexana",
-    "fuenteTitulo": "Wikipedia: Kastrexana"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao está «Calzada medieval de Kastrexana»?",
-    "opts": [
-     "Kastrexana",
-     "Ibarrekolanda",
-     "Masustegi",
-     "San Adrián"
-    ],
-    "ans": 0,
-    "info": "«Calzada medieval de Kastrexana» pertenece a Kastrexana.",
-    "tipo": "espacioRev",
-    "fuente": "https://es.wikipedia.org/wiki/Kastrexana",
-    "fuenteTitulo": "Wikipedia: Kastrexana"
-   },
-   {
-    "q": "¿Qué otro barrio pertenece al mismo distrito que Kastrexana?",
-    "opts": [
-     "Ciudad Jardín",
-     "Zazpikaleak",
-     "Basurto",
-     "Errekaldeberri"
-    ],
-    "ans": 2,
-    "info": "Kastrexana y Basurto están en el distrito Basurtu-Zorrotza.",
-    "tipo": "sameDistrict",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Qué barrio pertenece al distrito Basurtu-Zorrotza?",
-    "opts": [
-     "Miribilla",
-     "Kastrexana",
-     "Bilbao La Vieja",
-     "San Francisco"
-    ],
-    "ans": 1,
-    "info": "Kastrexana está en el distrito Basurtu-Zorrotza.",
-    "tipo": "distritoRev",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Tiene Kastrexana estación de metro propia?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 1,
-    "info": "Kastrexana no tiene estación de metro.",
-    "tipo": "metroTF",
-    "fuente": "https://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: nomenclátor 2022"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Paso del Camino de Santiago»?",
-    "opts": [
-     "Artxanda",
-     "Altamira",
-     "Kastrexana",
-     "Arabella"
-    ],
-    "ans": 2,
-    "info": "«Paso del Camino de Santiago» está en Kastrexana.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/Kastrexana",
-    "fuenteTitulo": "Wikipedia: Kastrexana"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao está «Entorno del Puente del Diablo»?",
-    "opts": [
-     "Betolaza",
-     "Santutxu",
-     "Arabella",
-     "Kastrexana"
-    ],
-    "ans": 3,
-    "info": "«Entorno del Puente del Diablo» pertenece a Kastrexana.",
-    "tipo": "espacioRev",
-    "fuente": "https://es.wikipedia.org/wiki/Kastrexana",
-    "fuenteTitulo": "Wikipedia: Kastrexana"
-   },
-   {
-    "q": "¿En qué distrito se encuentra el hito «Puente del Diablo, de un solo arco sobre el Cadagua»?",
-    "opts": [
-     "Errekalde",
-     "Abando",
-     "Basurtu-Zorrotza",
-     "Deustu"
-    ],
-    "ans": 2,
-    "info": "«Puente del Diablo, de un solo arco sobre el Cadagua» está en Kastrexana, distrito Basurtu-Zorrotza.",
-    "tipo": "hitoDistrito",
-    "fuente": "https://es.wikipedia.org/wiki/Kastrexana",
-    "fuenteTitulo": "Wikipedia: Kastrexana"
-   },
-   {
-    "q": "¿En qué distrito se encuentra «Ribera del Cadagua»?",
-    "opts": [
-     "Errekalde",
-     "Basurtu-Zorrotza",
-     "Begoña",
-     "Otxarkoaga-Txurdinaga"
-    ],
-    "ans": 1,
-    "info": "«Ribera del Cadagua» está en Kastrexana, distrito Basurtu-Zorrotza.",
-    "tipo": "espacioDistrito",
-    "fuente": "https://es.wikipedia.org/wiki/Kastrexana",
-    "fuenteTitulo": "Wikipedia: Kastrexana"
-   },
-   {
-    "q": "¿Cuál de estos barrios NO pertenece al distrito Basurtu-Zorrotza?",
-    "opts": [
-     "San Pedro de Deusto",
-     "Altamira",
-     "Olabeaga",
-     "Basurto"
-    ],
-    "ans": 0,
-    "info": "San Pedro de Deusto no está en Basurtu-Zorrotza.",
-    "tipo": "notInDistrict",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Tiene Kastrexana estación de tren de cercanías?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 1,
-    "info": "Sí, Kastrexana cuenta con estación de tren de cercanías.",
-    "tipo": "trenTF",
-    "fuente": "https://www.gronze.com/etapa/bilbao-bilbo/portugalete/recorrido",
-    "fuenteTitulo": "Gronze"
-   },
-   {
-    "q": "¿El hito «Puente del Diablo, de un solo arco sobre el Cadagua» está en Kastrexana?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 0,
-    "info": "Sí, está en Kastrexana.",
-    "tipo": "tfHitoYes",
-    "fuente": "https://es.wikipedia.org/wiki/Kastrexana",
-    "fuenteTitulo": "Wikipedia: Kastrexana"
-   },
-   {
-    "q": "¿El hito «Iglesia de San Pedro de Deusto, gótico vasco y núcleo originario de la anteiglesia» está en Kastrexana?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 0,
-    "info": "No, ese hito no está en Kastrexana.",
-    "tipo": "tfHitoNo",
-    "fuente": "https://es.wikipedia.org/wiki/Kastrexana",
-    "fuenteTitulo": "Wikipedia: Kastrexana"
-   },
-   {
-    "q": "¿El espacio «Ribera del Cadagua» está en Kastrexana?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 1,
-    "info": "Sí, está en Kastrexana.",
-    "tipo": "tfEspacioYes",
-    "fuente": "https://es.wikipedia.org/wiki/Kastrexana",
-    "fuenteTitulo": "Wikipedia: Kastrexana"
-   }
-  ]
- },
- {
-  "nombre": "Gurtubay",
-  "distrito": "Basurtu-Zorrotza",
-  "lema": "El rincón del bacalao legendario",
-  "pintxo": {
-   "nombre": "Pintxo de bacalao confitado de Gurtubay",
-   "ingrediente": "bacalao confitado",
-   "color": "#d9c37a",
-   "forma": 3
-  },
-  "fuentes": [
-   "https://www.bilbaointermodal.eus/es/contacto.html",
-   "https://www.bilbaoturismo.net/BilbaoTurismo/es/bus/bilbaointermodal",
-   "https://www.viaja.tur4all.com/en/ficha/bilbao-station-intermodal-bus",
-   "https://es.wikipedia.org/wiki/Basurto-Zorroza",
-   "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-   "https://www.euskotren.eus/es/tranvia/bilbao",
-   "https://www.bilbao.eus/ArchivoDigital/Nomenclatores/2022_esp.pdf",
-   "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-   "https://www.bilbao.eus/bilbaoopendata/demografia/numero_habitantes_barrio_sexo_2023.csv"
-  ],
-  "preguntas": [
-   {
-    "q": "¿A qué distrito de Bilbao pertenece el barrio de Gurtubay?",
-    "opts": [
-     "Otxarkoaga-Txurdinaga",
-     "Begoña",
-     "Abando",
-     "Basurtu-Zorrotza"
-    ],
-    "ans": 3,
-    "info": "Gurtubay forma parte del distrito Basurtu-Zorrotza.",
-    "tipo": "district",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Qué estación de metro da servicio a Gurtubay?",
-    "opts": [
-     "Abando (L1/L2)",
-     "Deustu (L1/L2)",
-     "Matiko (L3)",
-     "Santimami/San Mamés (L1/L2)"
-    ],
-    "ans": 3,
-    "info": "La estación de metro más próxima es Santimami/San Mamés (L1/L2).",
-    "tipo": "metro",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿Cómo se accede principalmente al barrio de Gurtubay?",
-    "opts": [
-     "Tranvía · T1 Abusu",
-     "Metro (Abando y Moyua)",
-     "Metro, tranvía, tren y autobús",
-     "Funicular de Artxanda y autobús"
-    ],
-    "ans": 2,
-    "info": "Gurtubay: Metro, tranvía, tren y autobús. Metro, tranvía y tren en San Mamés; autobuses urbanos",
-    "tipo": "access",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿Cuál de estos hitos es característico de Gurtubay?",
-    "opts": [
-     "Escuelas de Tomás Camacho (1921, Pedro Ispizua)",
-     "Biblioteca de Bidebarrieta",
-     "Escultura 'Minotauro' en el Parque de Europa",
-     "Calle Gurtubay, acceso principal a Bilbao Intermodal"
-    ],
-    "ans": 3,
-    "info": "«Calle Gurtubay, acceso principal a Bilbao Intermodal» es un hito de Gurtubay. Bilbao Intermodal se encuentra en la calle Gurtubay, 1, con accesos desde Luis Briñas y Pérez Galdós.",
-    "tipo": "hitoId",
-    "fuente": "https://es.wikipedia.org/wiki/Basurto-Zorroza",
-    "fuenteTitulo": "Wikipedia: Basurto-Zorroza"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Calle Gurtubay, acceso principal a Bilbao Intermodal»?",
-    "opts": [
-     "San Ignacio",
-     "Ametzola",
-     "Gurtubay",
-     "Zurbaran"
-    ],
-    "ans": 2,
-    "info": "«Calle Gurtubay, acceso principal a Bilbao Intermodal» está en Gurtubay. Bilbao Intermodal se encuentra en la calle Gurtubay, 1, con accesos desde Luis Briñas y Pérez Galdós.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/Basurto-Zorroza",
-    "fuenteTitulo": "Wikipedia: Basurto-Zorroza"
-   },
-   {
-    "q": "¿Cuál de estas plazas o parques pertenece a Gurtubay?",
-    "opts": [
-     "Ladera verde de Santutxu",
-     "Bilbao Intermodal",
-     "Plaza de San Pedro",
-     "Área deportiva de la plaza de la Encarnación"
-    ],
-    "ans": 1,
-    "info": "«Bilbao Intermodal» está en Gurtubay.",
-    "tipo": "espacioId",
-    "fuente": "https://es.wikipedia.org/wiki/Basurto-Zorroza",
-    "fuenteTitulo": "Wikipedia: Basurto-Zorroza"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao está «Bilbao Intermodal»?",
-    "opts": [
-     "Ibarrekolanda",
-     "Zorrotza",
-     "Gurtubay",
-     "Iturrigorri - Peñascal"
-    ],
-    "ans": 2,
-    "info": "«Bilbao Intermodal» pertenece a Gurtubay.",
-    "tipo": "espacioRev",
-    "fuente": "https://es.wikipedia.org/wiki/Basurto-Zorroza",
-    "fuenteTitulo": "Wikipedia: Basurto-Zorroza"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Bilbao Intermodal, la gran estación de autobuses»?",
-    "opts": [
-     "Gurtubay",
-     "San Francisco",
-     "Santutxu",
-     "Betolaza"
-    ],
-    "ans": 0,
-    "info": "«Bilbao Intermodal, la gran estación de autobuses» está en Gurtubay.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/Basurto-Zorroza",
-    "fuenteTitulo": "Wikipedia: Basurto-Zorroza"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao está «Entorno de la calle Gurtubay»?",
-    "opts": [
-     "Masustegi",
-     "Bilbao La Vieja",
-     "Gurtubay",
-     "Monte Caramelo"
-    ],
-    "ans": 2,
-    "info": "«Entorno de la calle Gurtubay» pertenece a Gurtubay.",
-    "tipo": "espacioRev",
-    "fuente": "https://es.wikipedia.org/wiki/Basurto-Zorroza",
-    "fuenteTitulo": "Wikipedia: Basurto-Zorroza"
-   },
-   {
-    "q": "¿Qué otro barrio pertenece al mismo distrito que Gurtubay?",
-    "opts": [
-     "Larraskitu",
-     "Campuzano",
-     "San Ignacio",
-     "Basurto"
-    ],
-    "ans": 3,
-    "info": "Gurtubay y Basurto están en el distrito Basurtu-Zorrotza.",
-    "tipo": "sameDistrict",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Qué barrio pertenece al distrito Basurtu-Zorrotza?",
-    "opts": [
-     "Errekaldeberri",
-     "Gurtubay",
-     "Begoña",
-     "Bolueta"
-    ],
-    "ans": 1,
-    "info": "Gurtubay está en el distrito Basurtu-Zorrotza.",
-    "tipo": "distritoRev",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Tiene Gurtubay estación de metro propia?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 0,
-    "info": "Sí: Santimami/San Mamés (L1/L2).",
-    "tipo": "metroTF",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿La estación de metro Santimami/San Mamés (L1/L2) da servicio a Gurtubay?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 1,
-    "info": "Sí, Santimami/San Mamés (L1/L2) es la estación de metro de Gurtubay.",
-    "tipo": "metroStationTF",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿La estación de metro Deustu (L1/L2) da servicio a Gurtubay?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 0,
-    "info": "No, Deustu (L1/L2) no es la estación de Gurtubay.",
-    "tipo": "metroStationTFNo",
-    "fuente": "https://cms.metrobilbao.eus/es/get/open_data/estaciones/es",
-    "fuenteTitulo": "Metro Bilbao: datos de estaciones"
-   },
-   {
-    "q": "¿En qué barrio de Bilbao se encuentra este hito: «Bilbao Intermodal, antes conocida como Termibus»?",
-    "opts": [
-     "Iturralde",
-     "Betolaza",
-     "Zurbaran",
-     "Gurtubay"
-    ],
-    "ans": 3,
-    "info": "«Bilbao Intermodal, antes conocida como Termibus» está en Gurtubay. La estación de autobuses de Bilbao fue conocida como Termibus antes de inaugurarse como Bilbao Intermodal en 2019.",
-    "tipo": "hitoRev",
-    "fuente": "https://es.wikipedia.org/wiki/Basurto-Zorroza",
-    "fuenteTitulo": "Wikipedia: Basurto-Zorroza"
-   },
-   {
-    "q": "¿En qué distrito se encuentra el hito «Calle Gurtubay, acceso principal a Bilbao Intermodal»?",
-    "opts": [
-     "Basurtu-Zorrotza",
-     "Otxarkoaga-Txurdinaga",
-     "Errekalde",
-     "Uribarri"
-    ],
-    "ans": 0,
-    "info": "«Calle Gurtubay, acceso principal a Bilbao Intermodal» está en Gurtubay, distrito Basurtu-Zorrotza. Bilbao Intermodal se encuentra en la calle Gurtubay, 1, con accesos desde Luis Briñas y Pérez Galdós.",
-    "tipo": "hitoDistrito",
-    "fuente": "https://es.wikipedia.org/wiki/Basurto-Zorroza",
-    "fuenteTitulo": "Wikipedia: Basurto-Zorroza"
-   },
-   {
-    "q": "¿En qué distrito se encuentra «Bilbao Intermodal»?",
-    "opts": [
-     "Basurtu-Zorrotza",
-     "Uribarri",
-     "Deustu",
-     "Otxarkoaga-Txurdinaga"
-    ],
-    "ans": 0,
-    "info": "«Bilbao Intermodal» está en Gurtubay, distrito Basurtu-Zorrotza.",
-    "tipo": "espacioDistrito",
-    "fuente": "https://es.wikipedia.org/wiki/Basurto-Zorroza",
-    "fuenteTitulo": "Wikipedia: Basurto-Zorroza"
-   },
-   {
-    "q": "¿Cuál de estos barrios NO pertenece al distrito Basurtu-Zorrotza?",
-    "opts": [
-     "Masustegi",
-     "San Pedro de Deusto",
-     "Olabeaga",
-     "Kastrexana"
-    ],
-    "ans": 1,
-    "info": "San Pedro de Deusto no está en Basurtu-Zorrotza.",
-    "tipo": "notInDistrict",
-    "fuente": "https://www.bilbao.eus/bilbaoencifras2011/1_2_8.asp",
-    "fuenteTitulo": "Ayuntamiento de Bilbao: Bilbao en cifras"
-   },
-   {
-    "q": "¿Tiene Gurtubay parada de tranvía?",
-    "opts": [
-     "No",
-     "Sí"
-    ],
-    "ans": 1,
-    "info": "Sí, Gurtubay cuenta con parada de tranvía.",
-    "tipo": "tranviaTF",
-    "fuente": "https://www.euskotren.eus/es/tranvia/bilbao",
-    "fuenteTitulo": "Euskotren"
-   },
-   {
-    "q": "¿El hito «Calle Gurtubay, acceso principal a Bilbao Intermodal» está en Gurtubay?",
-    "opts": [
-     "Sí",
-     "No"
-    ],
-    "ans": 0,
-    "info": "Sí, está en Gurtubay. Bilbao Intermodal se encuentra en la calle Gurtubay, 1, con accesos desde Luis Briñas y Pérez Galdós.",
-    "tipo": "tfHitoYes",
-    "fuente": "https://es.wikipedia.org/wiki/Basurto-Zorroza",
-    "fuenteTitulo": "Wikipedia: Basurto-Zorroza"
    }
   ]
  }

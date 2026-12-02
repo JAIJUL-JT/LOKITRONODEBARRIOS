@@ -1,4 +1,4 @@
-export const TOTAL_BARRIOS = 52;
+export const TOTAL_BARRIOS = 40;
 export const CORRECT_PER_BARRIO = 5;
 export const MAX_FALLOS = 10;
 export const QUESTIONS_PER_VISIT = 3;
@@ -9,7 +9,7 @@ export function createTrivialGame() {
     fallos: 0,
     pintxos: [],
     aciertos: {},
-    used: {},
+    asked: [],
     phase: 'board',
     round: null,
     lastRoll: null,
@@ -21,9 +21,7 @@ export function cloneTrivialGame(state) {
     ...state,
     pintxos: [...state.pintxos],
     aciertos: { ...state.aciertos },
-    used: Object.fromEntries(
-      Object.entries(state.used).map(([key, value]) => [key, [...value]]),
-    ),
+    asked: [...state.asked],
     round: state.round
       ? { ...state.round, questions: [...state.round.questions] }
       : null,
@@ -95,34 +93,33 @@ export function beginRound(state, barrioQuestions, bilbaoQuestions = [], histori
     return { state: next, questions: [] };
   }
 
-  if (!next.used[index]) next.used[index] = [];
-  const usedSet = new Set(next.used[index]);
+  const askedSet = new Set(next.asked);
 
-  // Selecciona 1 pregunta de un banco, evitando repeticiones
-  function pickOne(pool, prefix) {
-    const tagged = pool.map((q, i) => ({ ...q, _id: `${prefix}_${i}` }));
-    let available = tagged.filter(q => !usedSet.has(q._id));
-    if (available.length === 0) {
-      // Resetea sólo las del mismo prefix si no quedan
-      tagged.forEach(q => usedSet.delete(q._id));
-      available = tagged;
-    }
+  // Selecciona 1 pregunta de un banco. Las preguntas ya formuladas en la
+  // partida no se vuelven a ofrecer, ni siquiera al cambiar de barrio.
+  function pickOne(pool, prefix, scope = '') {
+    const tagged = pool.map((q, i) => ({ ...q, _id: `${prefix}${scope}_${i}` }));
+    const available = tagged.filter(q => !askedSet.has(q._id));
+    if (available.length === 0) return null;
     const chosen = shuffle(available, rng)[0];
-    if (chosen) {
-      usedSet.add(chosen._id);
-      const { _id, ...clean } = chosen;
-      return shuffleQuestionOptions(clean, rng);
-    }
-    return null;
+    askedSet.add(chosen._id);
+    const { _id, ...clean } = chosen;
+    return shuffleQuestionOptions(clean, rng);
   }
 
   const questions = [
-    pickOne(barrioQuestions,  'b'),
+    pickOne(barrioQuestions,  'b', `_${index}`),
     pickOne(bilbaoQuestions,  'g'),
     pickOne(historiaQuestions,'h'),
   ].filter(Boolean);
 
-  next.used[index] = [...usedSet];
+  if (questions.length === 0) {
+    next.phase = 'board';
+    next.round = null;
+    return { state: next, questions: [] };
+  }
+
+  next.asked = [...askedSet];
   next.round = {
     barrio: index,
     questions,

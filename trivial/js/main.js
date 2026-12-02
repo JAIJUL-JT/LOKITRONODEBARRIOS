@@ -1,11 +1,12 @@
 // El Trivial del Botxo — aplicación independiente del arcade Botxitrono.
-// 52 barrios, 5 aciertos por barrio, 10 fallos. 15 segundos por pregunta.
+// 40 barrios, 5 aciertos por barrio, 10 fallos. 15 segundos por pregunta.
 import { createAudio } from './audio.js';
 import { BARRIOS_TRIVIA } from './trivia-barrios.js';
 import { BILBAO_GENERAL, BILBAO_HISTORIA } from './trivia-data.js';
 import { pintxoArt } from './pintxo-art.js';
 import {
   QUESTIONS_PER_VISIT,
+  TOTAL_BARRIOS,
   advanceWithDice,
   answerQuestion,
   beginRound,
@@ -57,35 +58,49 @@ function setUiState(target) {
 }
 
 // -----------------------------------------------------------------
-// Coordenadas aproximadas de los 52 barrios en el mapa de Bilbao
+// Coordenadas aproximadas de los 40 barrios en el mapa de Bilbao
 // -----------------------------------------------------------------
 const BARRIO_COORDS = [
-  // Deusto (distrito 1) - orilla norte de la Ría
-  { x: 0.14, y: 0.28 }, { x: 0.09, y: 0.20 }, { x: 0.08, y: 0.38 },
-  { x: 0.14, y: 0.42 }, { x: 0.21, y: 0.22 }, { x: 0.21, y: 0.38 },
-  { x: 0.28, y: 0.28 }, { x: 0.28, y: 0.42 },
-  // Casco Viejo (distrito 2) - centro histórico
-  { x: 0.42, y: 0.52 }, { x: 0.48, y: 0.48 }, { x: 0.48, y: 0.58 },
-  { x: 0.42, y: 0.60 }, { x: 0.36, y: 0.55 },
-  // Ibaiondo (distrito 3) - este de la ría
-  { x: 0.55, y: 0.45 }, { x: 0.62, y: 0.40 }, { x: 0.62, y: 0.52 },
-  { x: 0.69, y: 0.42 }, { x: 0.69, y: 0.55 }, { x: 0.76, y: 0.46 },
-  // Basurto (distrito 4) - sur
-  { x: 0.42, y: 0.70 }, { x: 0.48, y: 0.72 }, { x: 0.36, y: 0.72 },
-  { x: 0.30, y: 0.68 }, { x: 0.55, y: 0.68 },
-  // Begoña (distrito 5) - colinas norte
-  { x: 0.56, y: 0.28 }, { x: 0.62, y: 0.22 }, { x: 0.69, y: 0.28 },
-  { x: 0.76, y: 0.22 }, { x: 0.76, y: 0.34 }, { x: 0.83, y: 0.28 },
-  // Errekalde (distrito 6) - suroeste
-  { x: 0.22, y: 0.72 }, { x: 0.16, y: 0.68 }, { x: 0.10, y: 0.72 },
-  { x: 0.16, y: 0.78 }, { x: 0.22, y: 0.82 }, { x: 0.28, y: 0.78 },
-  // Uribarri (distrito 7) - este colinas
-  { x: 0.76, y: 0.60 }, { x: 0.83, y: 0.55 }, { x: 0.83, y: 0.68 },
-  { x: 0.90, y: 0.60 }, { x: 0.76, y: 0.72 }, { x: 0.83, y: 0.78 },
-  // Abando / Ensanche (sur ría)
-  { x: 0.35, y: 0.45 }, { x: 0.42, y: 0.40 }, { x: 0.48, y: 0.36 },
-  { x: 0.35, y: 0.35 }, { x: 0.28, y: 0.42 }, { x: 0.21, y: 0.48 },
-  { x: 0.14, y: 0.52 }, { x: 0.08, y: 0.56 }, { x: 0.56, y: 0.36 },
+  { x: 0.14, y: 0.28 }, // 1. San Pedro de Deusto
+  { x: 0.09, y: 0.2 }, // 2. Arangoiti
+  { x: 0.08, y: 0.38 }, // 3. Ibarrekolanda
+  { x: 0.14, y: 0.42 }, // 4. San Ignacio
+  { x: 0.21, y: 0.22 }, // 5. Elorrieta
+  { x: 0.28, y: 0.28 }, // 6. La Ribera
+  { x: 0.28, y: 0.42 }, // 7. Uribarri
+  { x: 0.42, y: 0.52 }, // 8. Matiko
+  { x: 0.48, y: 0.48 }, // 9. Ciudad Jardín
+  { x: 0.48, y: 0.58 }, // 10. Castaños
+  { x: 0.42, y: 0.6 }, // 11. Zurbaran
+  { x: 0.36, y: 0.55 }, // 12. Arabella
+  { x: 0.62, y: 0.4 }, // 13. Otxarkoaga
+  { x: 0.62, y: 0.52 }, // 14. Txurdinaga
+  { x: 0.69, y: 0.42 }, // 15. Begoña
+  { x: 0.69, y: 0.55 }, // 16. Santutxu
+  { x: 0.76, y: 0.46 }, // 17. Bolueta
+  { x: 0.48, y: 0.72 }, // 18. Casco Viejo
+  { x: 0.36, y: 0.72 }, // 19. Bilbao La Vieja
+  { x: 0.3, y: 0.68 }, // 20. San Francisco
+  { x: 0.55, y: 0.68 }, // 21. Zabala
+  { x: 0.56, y: 0.28 }, // 22. Atxuri
+  { x: 0.62, y: 0.22 }, // 23. Iturrialde
+  { x: 0.69, y: 0.28 }, // 24. Solokoetxe
+  { x: 0.76, y: 0.22 }, // 25. La Peña
+  { x: 0.76, y: 0.34 }, // 26. Miribilla
+  { x: 0.83, y: 0.28 }, // 27. San Adrián
+  { x: 0.16, y: 0.68 }, // 28. Abando
+  { x: 0.1, y: 0.72 }, // 29. Indautxu
+  { x: 0.76, y: 0.6 }, // 30. Errekaldeberri
+  { x: 0.83, y: 0.55 }, // 31. Larraskitu
+  { x: 0.83, y: 0.68 }, // 32. Iturrigorri-Peñascal
+  { x: 0.76, y: 0.72 }, // 33. Uretamendi
+  { x: 0.83, y: 0.78 }, // 34. Amezola
+  { x: 0.35, y: 0.45 }, // 35. Iralabarri
+  { x: 0.42, y: 0.4 }, // 36. Basurto
+  { x: 0.35, y: 0.35 }, // 37. Altamira
+  { x: 0.28, y: 0.42 }, // 38. Masustegi-Monte Caramelo
+  { x: 0.14, y: 0.52 }, // 39. Olabeaga
+  { x: 0.08, y: 0.56 }, // 40. Zorroza
 ];
 
 function drawMedievalMap(canvas, activeLvl, boardState = null) {
@@ -153,7 +168,7 @@ function drawMedievalMap(canvas, activeLvl, boardState = null) {
     ctx2.restore();
   });
 
-  // Dibujar los 52 barrios
+  // Dibujar los 40 barrios
   const total = Math.min(BARRIOS_TRIVIA.length, BARRIO_COORDS.length);
   const r = Math.round(Math.min(W, H) * 0.038);
 
@@ -283,8 +298,6 @@ const triviaBarrioName   = $('trivia-barrio-name');
 const triviaBarrioCorrect = $('trivia-barrio-correct');
 const triviaPintxosEl    = $('trivia-pintxos');
 const triviaFallosEl     = $('trivia-fallos');
-const triviaCurrentNumEl = $('trivia-current-num');
-const triviaTotalNumEl   = $('trivia-total-num');
 const triviaTimerCountEl = $('trivia-timer-count');
 const triviaTimerDigitalEl = $('trivia-timer-digital');
 const triviaCandleCanvas = $('trivia-candle-canvas');
@@ -497,7 +510,7 @@ function renderVitrina() {
       <span>${barrio.nombre}</span>
     </div>`;
   }).join('');
-  if (trivialVitrinaCount) trivialVitrinaCount.textContent = `${trivialGame.pintxos.length}/52`;
+  if (trivialVitrinaCount) trivialVitrinaCount.textContent = `${trivialGame.pintxos.length}/${TOTAL_BARRIOS}`;
 }
 
 function renderTrivialBoard() {
@@ -508,7 +521,7 @@ function renderTrivialBoard() {
   if (trivialBoardSubtitle) {
     trivialBoardSubtitle.innerHTML = `Casilla <strong>${index + 1}</strong> · <strong>${barrio.nombre}</strong> <em>${barrio.lema}</em>`;
   }
-  if (trivialBoardPintxos) trivialBoardPintxos.textContent = `${trivialGame.pintxos.length}/52`;
+  if (trivialBoardPintxos) trivialBoardPintxos.textContent = `${trivialGame.pintxos.length}/${TOTAL_BARRIOS}`;
   if (trivialBoardFallos) trivialBoardFallos.textContent = `${trivialGame.fallos}/10`;
   if (trivialBoardAciertos) trivialBoardAciertos.textContent = String(totalAciertos(trivialGame));
   if (trivialBoardProgress) trivialBoardProgress.textContent = `${correctForBarrio(trivialGame, index)}/5`;
@@ -523,7 +536,7 @@ function renderTrivialBoard() {
 
   if (btnTrivialRoll) {
     btnTrivialRoll.disabled = trivialGame.phase !== 'board'
-      || trivialGame.pintxos.length >= 52
+      || trivialGame.pintxos.length >= TOTAL_BARRIOS
       || trivialGame.fallos >= 10;
   }
 
@@ -647,13 +660,13 @@ function showTrivialEnd(victory) {
   }
   if (trivialEndText) {
     trivialEndText.textContent = victory
-      ? `Has reunido los 52 pintxos de Bilbao. El Botxo entero es tuyo, ${triviaPlayerName}.`
-      : `Has conseguido ${pintxos} de 52 pintxos antes de llegar a los 10 fallos. El Botxo aún guarda secretos.`;
+      ? `Has reunido los ${TOTAL_BARRIOS} pintxos de Bilbao. El Botxo entero es tuyo, ${triviaPlayerName}.`
+      : `Has conseguido ${pintxos} de ${TOTAL_BARRIOS} pintxos antes de llegar a los 10 fallos. El Botxo aún guarda secretos.`;
   }
-  if (trivialEndPintxos) trivialEndPintxos.textContent = `${pintxos}/52`;
+  if (trivialEndPintxos) trivialEndPintxos.textContent = `${pintxos}/${TOTAL_BARRIOS}`;
   if (trivialEndFallos) trivialEndFallos.textContent = `${trivialGame.fallos}/10`;
   if (trivialEndAciertos) trivialEndAciertos.textContent = String(totalAciertos(trivialGame));
-  if (trivialEndBarrios) trivialEndBarrios.textContent = `${pintxos}/52`;
+  if (trivialEndBarrios) trivialEndBarrios.textContent = `${pintxos}/${TOTAL_BARRIOS}`;
   if (btnTrivialEndMenu) btnTrivialEndMenu.textContent = 'Volver al menú';
 
   if (victory) audio.heal();
@@ -772,8 +785,6 @@ function renderTriviaQuestion() {
   if (!current) return;
 
   triviaAnswerLocked = false;
-  if (triviaCurrentNumEl) triviaCurrentNumEl.textContent = String(triviaSession.currentIndex + 1);
-  if (triviaTotalNumEl) triviaTotalNumEl.textContent = String(triviaSession.questions.length);
   updateTriviaHeader();
 
   triviaQuestionEl.textContent = current.q;
@@ -852,7 +863,7 @@ function submitTriviaAnswer(selectedIdx) {
   }
 
   if (result.event === 'won') {
-    triviaFeedbackEl.innerHTML += '<br><strong>¡Has reunido los 52 pintxos!</strong>';
+    triviaFeedbackEl.innerHTML += '<br><strong>¡Has reunido los ' + TOTAL_BARRIOS + ' pintxos!</strong>';
     setTimeout(() => showTrivialEnd(true), 1400);
     return;
   }

@@ -247,6 +247,58 @@
     window.detenerBaileDragones = detenerBaileDragones;
     window.toggleBaileDragones = toggleBaileDragones;
 
+    // Descarga cada dragón como PNG de alta resolución (fondo transparente).
+    window.descargarDragonLokitrono = function (color) {
+        const palette = PALETTES[color];
+        if (!palette) return false;
+
+        const size = 1200;
+        const lienzo = document.createElement('canvas');
+        lienzo.width = size;
+        lienzo.height = size;
+        const salida = lienzo.getContext('2d');
+        if (!salida) return false;
+
+        const dragon = {
+            palette,
+            x: size / 2,
+            y: size / 2,
+            angle: -0.06,
+            pitch: 0,
+            wingCycle: 0,
+            wingFlap: 0.72,
+            fireBurst: 0,
+            tailPhase: 0.8,
+            baseScale: 1,
+            scale: 3.6,
+            alpha: 1
+        };
+
+        drawDragon(salida, dragon);
+
+        const nombreArchivo = `dragon-${color}-lokitrono.png`;
+        const descargar = (href) => {
+            const enlace = document.createElement('a');
+            enlace.href = href;
+            enlace.download = nombreArchivo;
+            document.body.appendChild(enlace);
+            enlace.click();
+            enlace.remove();
+        };
+
+        if (lienzo.toBlob) {
+            lienzo.toBlob((blob) => {
+                if (!blob) return;
+                const url = URL.createObjectURL(blob);
+                descargar(url);
+                setTimeout(() => URL.revokeObjectURL(url), 1500);
+            }, 'image/png');
+        } else {
+            descargar(lienzo.toDataURL('image/png'));
+        }
+        return true;
+    };
+
     function detonarFuegosArtificialesDragones(cx, cy) {
         if (fireParticles.length >= MAX_FIRE_PARTICLES - 80) return;
         const tonos = [15, 45, 120, 200, 280, 50]; // policromía de chispas

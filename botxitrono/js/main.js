@@ -384,7 +384,7 @@ function handleGameOver() {
 function handleLevelClear() {
   if (uiState !== 'playing') return;
   finishRun();
-  if (game.level >= 52) {
+  if (game.level >= THEMES.length) {
     showCredits();
     return;
   }
@@ -610,7 +610,7 @@ function toggleMotion() {
 // ------------------------------- Entrada ---------------------------------
 
 // -----------------------------------------------------------------
-// Botones y variables para el Mapa Medieval de los 52 Barrios
+// Botones y variables para el Mapa Medieval de los 40 Barrios
 // -----------------------------------------------------------------
 const btnMapClose = $('btn-map-close');
 const mapDistrictsGrid = $('map-districts-grid');
@@ -618,35 +618,49 @@ const mapProgressBar = $('map-progress-bar');
 const mapMedievalCanvas = $('map-medieval-canvas');
 let mapReturnState = 'menu';
 
-// Coordenadas aproximadas de los 52 barrios en el mapa de Bilbao
+// Coordenadas aproximadas de los 40 barrios en el mapa de Bilbao
 // Basadas en la geografía real (Ría en el centro, Deusto al norte, etc.)
 const BARRIO_COORDS = [
-  // Deusto (distrito 1) - orilla norte de la Ría
-  { x: 0.14, y: 0.28 }, { x: 0.09, y: 0.20 }, { x: 0.08, y: 0.38 },
-  { x: 0.14, y: 0.42 }, { x: 0.21, y: 0.22 }, { x: 0.21, y: 0.38 },
-  { x: 0.28, y: 0.28 }, { x: 0.28, y: 0.42 },
-  // Casco Viejo (distrito 2) - centro histórico
-  { x: 0.42, y: 0.52 }, { x: 0.48, y: 0.48 }, { x: 0.48, y: 0.58 },
-  { x: 0.42, y: 0.60 }, { x: 0.36, y: 0.55 },
-  // Ibaiondo (distrito 3) - este de la ría
-  { x: 0.55, y: 0.45 }, { x: 0.62, y: 0.40 }, { x: 0.62, y: 0.52 },
-  { x: 0.69, y: 0.42 }, { x: 0.69, y: 0.55 }, { x: 0.76, y: 0.46 },
-  // Basurto (distrito 4) - sur
-  { x: 0.42, y: 0.70 }, { x: 0.48, y: 0.72 }, { x: 0.36, y: 0.72 },
-  { x: 0.30, y: 0.68 }, { x: 0.55, y: 0.68 },
-  // Begoña (distrito 5) - colinas norte
-  { x: 0.56, y: 0.28 }, { x: 0.62, y: 0.22 }, { x: 0.69, y: 0.28 },
-  { x: 0.76, y: 0.22 }, { x: 0.76, y: 0.34 }, { x: 0.83, y: 0.28 },
-  // Errekalde (distrito 6) - suroeste
-  { x: 0.22, y: 0.72 }, { x: 0.16, y: 0.68 }, { x: 0.10, y: 0.72 },
-  { x: 0.16, y: 0.78 }, { x: 0.22, y: 0.82 }, { x: 0.28, y: 0.78 },
-  // Uribarri (distrito 7) - este colinas
-  { x: 0.76, y: 0.60 }, { x: 0.83, y: 0.55 }, { x: 0.83, y: 0.68 },
-  { x: 0.90, y: 0.60 }, { x: 0.76, y: 0.72 }, { x: 0.83, y: 0.78 },
-  // Abando / Ensanche (sur ría)
-  { x: 0.35, y: 0.45 }, { x: 0.42, y: 0.40 }, { x: 0.48, y: 0.36 },
-  { x: 0.35, y: 0.35 }, { x: 0.28, y: 0.42 }, { x: 0.21, y: 0.48 },
-  { x: 0.14, y: 0.52 }, { x: 0.08, y: 0.56 }, { x: 0.56, y: 0.36 },
+  { x: 0.14, y: 0.28 }, // 1. San Pedro de Deusto
+  { x: 0.09, y: 0.2 }, // 2. Arangoiti
+  { x: 0.08, y: 0.38 }, // 3. Ibarrekolanda
+  { x: 0.14, y: 0.42 }, // 4. San Ignacio
+  { x: 0.21, y: 0.22 }, // 5. Elorrieta
+  { x: 0.28, y: 0.28 }, // 6. La Ribera
+  { x: 0.28, y: 0.42 }, // 7. Uribarri
+  { x: 0.42, y: 0.52 }, // 8. Matiko
+  { x: 0.48, y: 0.48 }, // 9. Ciudad Jardín
+  { x: 0.48, y: 0.58 }, // 10. Castaños
+  { x: 0.42, y: 0.6 }, // 11. Zurbaran
+  { x: 0.36, y: 0.55 }, // 12. Arabella
+  { x: 0.62, y: 0.4 }, // 13. Otxarkoaga
+  { x: 0.62, y: 0.52 }, // 14. Txurdinaga
+  { x: 0.69, y: 0.42 }, // 15. Begoña
+  { x: 0.69, y: 0.55 }, // 16. Santutxu
+  { x: 0.76, y: 0.46 }, // 17. Bolueta
+  { x: 0.48, y: 0.72 }, // 18. Casco Viejo
+  { x: 0.36, y: 0.72 }, // 19. Bilbao La Vieja
+  { x: 0.3, y: 0.68 }, // 20. San Francisco
+  { x: 0.55, y: 0.68 }, // 21. Zabala
+  { x: 0.56, y: 0.28 }, // 22. Atxuri
+  { x: 0.62, y: 0.22 }, // 23. Iturrialde
+  { x: 0.69, y: 0.28 }, // 24. Solokoetxe
+  { x: 0.76, y: 0.22 }, // 25. La Peña
+  { x: 0.76, y: 0.34 }, // 26. Miribilla
+  { x: 0.83, y: 0.28 }, // 27. San Adrián
+  { x: 0.16, y: 0.68 }, // 28. Abando
+  { x: 0.1, y: 0.72 }, // 29. Indautxu
+  { x: 0.76, y: 0.6 }, // 30. Errekaldeberri
+  { x: 0.83, y: 0.55 }, // 31. Larraskitu
+  { x: 0.83, y: 0.68 }, // 32. Iturrigorri-Peñascal
+  { x: 0.76, y: 0.72 }, // 33. Uretamendi
+  { x: 0.83, y: 0.78 }, // 34. Amezola
+  { x: 0.35, y: 0.45 }, // 35. Iralabarri
+  { x: 0.42, y: 0.4 }, // 36. Basurto
+  { x: 0.35, y: 0.35 }, // 37. Altamira
+  { x: 0.28, y: 0.42 }, // 38. Masustegi-Monte Caramelo
+  { x: 0.14, y: 0.52 }, // 39. Olabeaga
+  { x: 0.08, y: 0.56 }, // 40. Zorroza
 ];
 
 function drawMedievalMap(canvas, activeLvl, boardState = null) {
@@ -714,7 +728,7 @@ function drawMedievalMap(canvas, activeLvl, boardState = null) {
     ctx2.restore();
   });
 
-  // Dibujar los 52 barrios
+  // Dibujar los 40 barrios
   const total = Math.min(THEMES.length, BARRIO_COORDS.length);
   const r = Math.round(Math.min(W, H) * 0.038);
 
@@ -790,7 +804,7 @@ function drawMedievalMap(canvas, activeLvl, boardState = null) {
 
 function renderBilbaoMap(currentLvl) {
   if (!mapDistrictsGrid) return;
-  const total = THEMES.length; // 52
+  const total = THEMES.length; // 40
   const activeLvl = Math.max(1, currentLvl || 1);
   const percentage = Math.min(100, Math.round((activeLvl / total) * 100));
   if (mapProgressBar) mapProgressBar.style.width = `${percentage}%`;

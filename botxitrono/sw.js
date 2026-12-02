@@ -1,6 +1,6 @@
 // Service worker de Aritza: app shell offline.
 // Sube la versión de CACHE cada vez que cambien los archivos del shell.
-const CACHE = 'botxitrono-v10';
+const CACHE = 'botxitrono-v11';
 const SHELL = [
   './',
   './index.html',

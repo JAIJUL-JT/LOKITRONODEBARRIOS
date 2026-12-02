@@ -311,7 +311,7 @@
                         <h2 class="inicio-hero-title">LokiTrono de Barrios</h2>
 
                         <p class="inicio-hero-lema">
-                            «Cinco reinos, las más nobles tabernas de la Villa y un solo Trono Imperial. Cata, juzga según la Ley II de Bilbao y corona a tu barrio como Campeón Supremo.»
+                            «Cinco barrios, las más nobles tabernas de la Villa y un sólo Trono, cata, juzga y encumbra a tu barrio como Campeón Supremo»
                         </p>
 
                         <audio id="audio-himno-inicio" preload="metadata" src="assets/audio/ecos-del-diskotrono.m4a" onended="window.alTerminarAudioHimno && window.alTerminarAudioHimno('himno')">
@@ -1593,30 +1593,6 @@
 
 
                     <div style="margin-top: 25px;">
-                        <h3 id="titulo-repositorio-central" style="color: var(--oro-brillante); font-family: 'Cinzel', serif;">📊 Repositorio Central de Votos Reales</h3>
-                        <table class="leaderboard-table repositorio-table">
-                            <thead>
-                                <tr>
-                                    <th>Maestre</th>
-                                    <th>Barrio</th>
-                                    <th>Casa</th>
-                                    <th>Notas</th>
-                                    <th>Fecha</th>
-                                    <th>Acciones</th>
-                                </tr>
-                            </thead>
-                            <tbody id="repositorio-votos-body">
-                                <tr>
-                                    <td colspan="6" style="text-align: center; color: #d6d3d1;">Sin votos registrados en el repositorio central.</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                        <div style="margin-top: 15px;">
-                            <button type="button" class="btn-cuervo" onclick="exportarRepositorioCSV()">📤 Exportar Repositorio CSV</button>
-                        </div>
-                    </div>
-                </div>
-            
 <!-- PANEL SORTEO (movido aquí) -->
 <div id="panel-sorteo-en-config" style="margin:24px 0; background:rgba(20,16,5,0.9); border:1px solid var(--oro-real); border-radius:8px; padding:18px;">
     <h3 style="color:var(--oro-brillante);margin-top:0;font-family:'Cinzel',serif;">🎲 Sorteo y orden de los eventos de los barrios</h3>
@@ -1858,6 +1834,31 @@
                             <button type="button" class="btn-cuervo" onclick="exportarEstadisticasVotosCSV()" style="padding:6px 12px;font-size:0.82rem;background:#166534;">⬇️ Exportar votos detallados (CSV)</button>
                         </div>
                         <div id="estad-votos-detalle"></div>
+\                    <!-- REPOSITORIO CENTRAL DE VOTOS REALES (Mudado de Configuración a Estadísticas) -->
+                    <div style="margin-top: 25px;">
+                        <h3 id="titulo-repositorio-central" style="color: var(--oro-brillante); font-family: 'Cinzel', serif;">📊 Repositorio Central de Votos Reales</h3>
+                        <table class="leaderboard-table repositorio-table">
+                            <thead>
+                                <tr>
+                                    <th>Maestre</th>
+                                    <th>Barrio</th>
+                                    <th>Casa</th>
+                                    <th>Notas</th>
+                                    <th>Fecha</th>
+                                    <th>Acciones</th>
+                                </tr>
+                            </thead>
+                            <tbody id="repositorio-votos-body">
+                                <tr>
+                                    <td colspan="6" style="text-align: center; color: #d6d3d1;">Sin votos registrados en el repositorio central.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div style="margin-top: 15px;">
+                            <button type="button" class="btn-cuervo" onclick="exportarRepositorioCSV()">📤 Exportar Repositorio CSV</button>
+                        </div>
+                    </div>
+
                     </section>
 
                     <!-- ACCESO DIRECTO A PASAPORTE DEL MAESTRE -->
@@ -2961,8 +2962,7 @@
                     <section id="panel-pasaporte-maestre" class="panel-card" style="margin-top: 10px; background: rgba(10, 10, 16, 0.6); border: 1px solid var(--oro-real); border-radius: 12px; padding: 20px;">
                         <h3 style="color: var(--oro-brillante); font-family: 'Cinzel', serif; margin-top: 0;">📜 Sellos de Peregrinaje de Votación</h3>
                         <p style="color: #d6d3d1; margin-bottom: 14px; font-size: 0.9rem;">
-                            Cada voto emitido sella el pasaporte del maestre en el evento correspondiente.
-                            Al finalizar la competición, descarga tu documento PDF con todos los sellos, al estilo medieval del Camino de Santiago.
+                            Cada voto emitido, sella el Pasaporte en el evento correspondiente. Consigue sellos para desbloquear opciones y poder obtener pase VIP descargable para la Gala Final
                         </p>
 
                         <div id="pasaporte-resumen" style="margin-bottom: 18px;"></div>

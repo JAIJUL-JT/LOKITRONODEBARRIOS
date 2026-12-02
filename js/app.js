@@ -456,10 +456,15 @@ function cambiarPestana(valor, subpestana) {
         valor = 'pestana-clasificacion';
     }
     // Con el juego concluido, los roles no administradores solo ven Clasificación y Calendario.
-    if (!esSuperadmin && typeof restriccionFinDeJuegoActiva === 'function' && restriccionFinDeJuegoActiva()
-        && valor !== 'pestana-inicio' && valor !== 'pestana-clasificacion' && valor !== 'tab-calendario'
-        && valor !== 'pestana-blog' && valor !== 'tab-blog') {
-        valor = 'pestana-inicio';
+    // Excepciones: secciones de configuración y estadísticas siguen accesibles.
+    if (!esSuperadmin && typeof restriccionFinDeJuegoActiva === 'function' && restriccionFinDeJuegoActiva()) {
+        // Solo bloqueamos el acceso a inicio si no estamos en secciones permitidas
+        const excepciones = ['pestana-clasificacion', 'tab-clasificacion', 'tab-calendario', 'pestana-blog', 'tab-blog',
+                            'pestana-estadisticas', 'tab-estadisticas', 'pestana-configuracion', 'tab-configuracion',
+                            'pestana-extras', 'tab-extras'];
+        if (!excepciones.includes(valor)) {
+            valor = 'pestana-inicio';
+        }
     }
     if (esLocalesPromocion && esMaster && typeof cargarLocalesPromocion === 'function') {
         cargarLocalesPromocion();

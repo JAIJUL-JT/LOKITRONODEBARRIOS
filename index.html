@@ -1992,7 +1992,7 @@
                         </button>
                     </div>
                     <div class="leaderboard-header" style="text-align: center; margin-bottom: 25px;">
-                        <h2 style="font-family: 'Cinzel', serif; color: var(--oro-brillante);">🔮 ORÁCULO IMPERIAL & MODELOS DE IA 🔮</h2>
+                        <h2 style="font-family: 'Cinzel', serif; color: var(--oro-brillante);">🔮 ORACÚLO & MODELOS DE IA 🔮</h2>
                         <p style="color: #d6d3d1;">Inteligencia Feudal para la Generación de Crónicas, Bandos de Guerra y Recomendaciones de Pintxos</p>
                     </div>
 
@@ -2041,6 +2041,27 @@
                             </div>
 
                             <button class="btn-cuervo" onclick="generarCronicaOraculo()" id="btn-generar-cronica" style="width: 100%; background: #2563eb;">✨ Invocación del Oráculo (Generar Crónica)</button>
+                        </div>
+
+                        <!-- MÓDULO 3: PROMPT PERSONALIZADO ORACÚLO -->
+                        <div style="background: rgba(30, 20, 50, 0.8); border: 1px solid #a855f7; padding: 20px; border-radius: 8px; margin-top: 15px;">
+                            <h3 style="color: #c084fc; font-family: 'Cinzel', serif; margin-top: 0;">✉️ Prompt Personalizado ORACÚLO</h3>
+                            <p style="font-size: 0.88rem; color: #e9d5ff;">Introduce tu propia petición y el ORACÚLO generará un texto medieval feudal basado en ella.</p>
+                            
+                            <div style="margin-bottom: 15px;">
+                                <label style="display: block; font-size: 0.85rem; color: #e2e8f0; margin-bottom: 5px;">Tu Prompt:</label>
+                                <textarea id="input-prompt-oraculo" rows="3" class="input-medieval" style="width: 100%; background: #1e1b4b; min-height: 80px; resize: vertical;"></textarea>
+                            </div>
+
+                            <button class="btn-cuervo" onclick="generarPromptOraculo()" id="btn-generar-prompt" style="width: 100%; background: #7e22ce; margin-top: 10px;">🔮 Generar Texto ORACÚLO</button>
+                            
+                            <div id="contenedor-resultado-prompt" style="margin-top: 20px; display: none; background: rgba(5, 5, 10, 0.95); border: 2px solid var(--oro-real); border-radius: 8px; padding: 20px;">
+                                <h3 style="color: var(--oro-brillante); font-family: 'Cinzel', serif; margin-top: 0; display: flex; align-items: center; justify-content: space-between;">
+                                    <span>📜 Dictamen ORACÚLO</span>
+                                    <span id="badge-modelo-prompt" style="font-size: 0.75rem; background: var(--oro-real); color: #000; padding: 3px 8px; border-radius: 12px; font-weight: bold;">GPT-OSS 120B</span>
+                                </h3>
+                                <div id="salida-prompt" style="color: #f1f5f9; font-size: 0.98rem; line-height: 1.6; white-space: pre-wrap; font-family: Georgia, serif; background: rgba(15,23,42,0.5); padding: 15px; border-radius: 6px; border-left: 4px solid var(--oro-real); margin-top: 10px;"></div>
+                            </div>
                         </div>
 
                         <!-- MÓDULO 2: RECOMENDADOR IMPERIAL DE PINTXOS -->

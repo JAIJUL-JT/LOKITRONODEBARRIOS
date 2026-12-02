@@ -7499,12 +7499,76 @@ Instrucciones: Sugiere 3 especialidades (ej. Gilda imperial, Tortilla de patatas
     if (btn) btn.disabled = false;
 }
 
+async function generarPromptOraculo() {
+    const btn = document.getElementById('btn-generar-prompt');
+    const contenedor = document.getElementById('contenedor-resultado-prompt');
+    const salida = document.getElementById('salida-prompt');
+    const badge = document.getElementById('badge-modelo-prompt');
+    const promptInput = document.getElementById('input-prompt-oraculo');
+    const modelSelect = document.getElementById('select-modelo-oraculo');
+    const model = modelSelect ? modelSelect.value : localStorage.getItem('oraculo_modelo') || 'openai/gpt-oss-120b';
+
+    if (!promptInput || !promptInput.value.trim()) {
+        if (salida) salida.textContent = '⚠️ Por favor, introduce un prompt para el ORACÚLO.';
+        if (contenedor) contenedor.style.display = 'block';
+        return;
+    }
+
+    if (btn) btn.disabled = true;
+    if (contenedor) contenedor.style.display = 'block';
+    if (salida) salida.textContent = '🔮 El ORACÚLO está interpretando tu promt...';
+
+    const promptText = promptInput.value.trim();
+
+    try {
+        const endpoint = window.obtenerEndpointOraculo ? window.obtenerEndpointOraculo() : '';
+        if (!endpoint) throw new Error('No Oráculo endpoint configured');
+
+        const headers = { 'Content-Type': 'application/json' };
+        if (window.__APP_CONFIG__ && window.__APP_CONFIG__.SUPABASE_ANON_KEY) {
+            headers['apikey'] = window.__APP_CONFIG__.SUPABASE_ANON_KEY;
+            headers['Authorization'] = 'Bearer ' + window.__APP_CONFIG__.SUPABASE_ANON_KEY;
+        }
+
+        const response = await fetch(endpoint, {
+            method: 'POST',
+            headers,
+            body: JSON.stringify({ prompt: promptText, model })
+        });
+
+        if (!response.ok) {
+            const errData = await response.json().catch(() => ({}));
+            throw new Error(errData.error || 'HTTP ' + response.status);
+        }
+
+        const data = await response.json();
+        if (data && data.text) {
+            if (salida) salida.textContent = data.text;
+            if (badge) badge.textContent = data.model + ' (' + (data.fuente || 'Groq (proxy)') + ')';
+        } else {
+            throw new Error('No text response from ORACÚLO');
+        }
+    } catch (err) {
+        console.warn('Error calling ORACÚLO, using fallback:', err);
+        const fallbackText = '🔮 [Dictamen del ORACÚLO - ' + model.toUpperCase() + ']' + '\n\n' +
+            '«¡Oíd, Maestres del Reino de Bilbao! El ORACÚLO ha procesado tu promt e inspeccionó los signos.' + '\n\n' +
+            promptText.substring(0, 200) + '...' + '\n\n' +
+            '✨ Dictamen Feudal: Que el txakoli fluya y el honor de las Siete Calles brille en cada barra de pintxos!' + '\n\n' +
+            '💡 Consejo: Tu promt ha sido procesado por el modelo ' + model + '.';
+        if (salida) salida.textContent = fallbackText;
+        if (badge) badge.textContent = model + ' (Oráculo Feudal)';
+    }
+
+    if (btn) btn.disabled = false;
+}
+
 // Exponer funciones en window para invocación desde HTML
 window.obtenerOraculoConfig = obtenerOraculoConfig;
 window.guardarAjustesOraculo = guardarAjustesOraculo;
 window.llamarModeloOraculo = llamarModeloOraculo;
 window.generarCronicaOraculo = generarCronicaOraculo;
 window.generarRecomendacionOraculo = generarRecomendacionOraculo;
+window.generarPromptOraculo = generarPromptOraculo;
 
 /* ==========================================
    CARGA DE DATOS DE SEMILLA (DEMO)

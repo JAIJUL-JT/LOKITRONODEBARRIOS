@@ -351,7 +351,7 @@ function aplicarFinDeJuegoUI() {
     const esMaster = !!(usuario && esRolMaster(usuario.role));
 
     const panel = document.getElementById('panel-fin-juego');
-    if (panel) panel.style.display = esMaster ? 'block' : 'none';
+    if (panel) panel.style.display = puedeAdministrar(usuario.role) ? 'block' : 'none';
 
     const btn = document.getElementById('btn-finalizar-juego');
     if (btn) {
@@ -612,10 +612,12 @@ function actualizarInterfazSesion(usuario) {
         const accionesCredenciales = document.getElementById('acciones-credenciales-pin');
         if (accionesCredenciales) accionesCredenciales.style.display = esMaster ? 'block' : 'none';
         const panelOraculoMaster = document.getElementById('panel-acceso-oraculo-master');
-        if (panelOraculoMaster) panelOraculoMaster.style.display = esMaster ? 'block' : 'none';
+        if (panelOraculoMaster) panelOraculoMaster.style.display = puedeAdministrar(usuario.role) ? 'block' : 'none';
         const panelMakeMaster = document.getElementById('seccion-configuracion-make');
-        if (panelMakeMaster) panelMakeMaster.style.display = esMaster ? 'block' : 'none';
+        if (panelMakeMaster) panelMakeMaster.style.display = puedeAdministrar(usuario.role) ? 'block' : 'none';
 
+        const panelBackup = document.getElementById("panel-backup-seguridad");
+        if (panelBackup) panelBackup.style.display = esMaster ? "block" : "none";
         if (typeof renderOpcionesRolUsuario === 'function') renderOpcionesRolUsuario();
         if (typeof actualizarBadgeMake === 'function') actualizarBadgeMake();
 
@@ -1916,6 +1918,52 @@ function exportarRepositorioCSV() {
     link.href = url;
     link.download = 'repositorio_votos.csv';
     link.click();
+
+
+function guardarCopiaSeguridad() {
+    // Recopilamos el estado actual del juego
+    const votos = typeof getVotosDelAmbito === 'function'
+        ? getVotosDelAmbito()
+        : JSON.parse(localStorage.getItem(STORAGE_KEYS.repositorioVotos) || '[]');
+    const config = JSON.parse(localStorage.getItem(STORAGE_KEYS.configuracion) || '{}');
+    const datos = {
+        timestamp: new Date().toISOString(),
+        votos: Array.isArray(votos) ? votos : [],
+        config: config || {}
+    };
+    const nombre = 'lokitrono_backup_' + new Date().toISOString().replace(/[:.]/g, '-') + '.json';
+    localStorage.setItem(nombre, JSON.stringify(datos));
+    // Mostrar resumén en la UI
+    const contenido = document.getElementById('contenido-backup');
+    if (contenido) {
+        contenido.innerHTML = '<p>✅ Backup guardado como: ' + nombre + '</p>' +
+            '<p>Votos incluidos: ' + (Array.isArray(datos.votos) ? datos.votos.length : 0) + '</p>';
+    }
+    alert('Ⅹ Copia de seguridad guardada exitosamente en localStorage.');
+}
+
+function restaurarDesdeCopia() {
+    const nombre = prompt('Introduce el nombre del archivo de backup (o ID):');
+    if (!nombre) return;
+    const datos = JSON.parse(localStorage.getItem(nombre) || 'null');
+    if (!datos) {
+        alert('❌ No se encontró ningún backup con ese nombre.');
+        return;
+    }
+    // Confirm before restoring
+    if (!confirm('¿Estás seguro de restaurar este backup? Esto sobrescribirá el estado actual.')) return;
+    // Aplicar los votos restaurados
+    if (Array.isArray(datos.votos) && datos.votos.length > 0) {
+        // Aquí podríamos llamar a una función para restaurar los votos
+        // Por ahora, solo mostraremos un mensaje
+        alert('Los votos del backup se restaurarían. Funcionalidad pending.');
+    }
+    // Aplicar configuración si existe
+    if (datos.config && typeof restaurarConfiguracion === 'function') {
+        restaurarConfiguracion(datos.config);
+    }
+}
+
     URL.revokeObjectURL(url);
 }
 

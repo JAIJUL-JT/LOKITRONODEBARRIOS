@@ -1570,6 +1570,28 @@
                             style="font-size: 0.85rem; color: #93c5fd; margin-top: 8px; margin-bottom: 0;"></p>
                     </div>
 
+                    <!-- PANEL DE COPIA DE SEGURIDAD (SÓLO MASTER) -->
+                    <div id="panel-backup-seguridad"
+                        style="display:none; margin-top: 25px; background: rgba(15, 23, 42, 0.95); border: 2px solid var(--oro-real); padding: 20px; border-radius: 8px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+                            <h3 style="color: var(--oro-brillante); margin: 0; font-family: 'Cinzel', serif;">💾
+                                Copia de Seguridad</h3>
+                            <span id="badge-estado-backup"
+                                style="font-size: 0.85rem; padding: 4px 10px; border-radius: 20px; background: #eab308; color: #000; font-weight: bold;">💾
+                                Lista</span>
+                        </div>
+                        <p style="font-size: 0.85rem; color: #d6d3d1; margin-top: 8px;">Genera una copia de seguridad del estado actual del juego (votos, configuraciones, etc.) que podrás restaurar later.</p>
+
+                        <div style="display: flex; gap: 10px; margin-top: 15px; flex-wrap: wrap;">
+                            <button type="button" onclick="guardarCopiaSeguridad()" class="btn-cuervo">💾 Crear y Descargar Backup</button>
+                            <button type="button" onclick="restaurarDesdeCopia()" class="btn-cuervo"
+                                style="background: #7e22ce;">📂 Restaurar desde Backup</button>
+                        </div>
+                        <div id="contenido-backup" style="margin-top: 15px; min-height: 80px;">
+                        </div>
+                    </div>
+
+
                     <div style="margin-top: 25px;">
                         <h3 id="titulo-repositorio-central" style="color: var(--oro-brillante); font-family: 'Cinzel', serif;">📊 Repositorio Central de Votos Reales</h3>
                         <table class="leaderboard-table repositorio-table">

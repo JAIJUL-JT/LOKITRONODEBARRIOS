@@ -343,8 +343,28 @@ function bindControls() {
   }
 }
 
+function volverALokiTrono() {
+  audio.ui();
+  try {
+    if (window.parent && window.parent !== window) {
+      if (typeof window.parent.cambiarPestana === 'function') {
+        window.parent.cambiarPestana('pestana-inicio');
+        return;
+      }
+    }
+  } catch (_) {
+    /* Si hay restricción cross-origin, navegación estándar */
+  }
+  if (window.history.length > 1) {
+    window.history.back();
+  } else {
+    window.location.href = '../';
+  }
+}
+
 function bindUi() {
   $('btn-play').addEventListener('click', startPartida);
+  $('btn-back-app').addEventListener('click', volverALokiTrono);
   $('btn-howto').addEventListener('click', () => { showOnly(['howto-screen']); audio.ui(); });
   $('btn-howto-back').addEventListener('click', () => { showOnly(['menu-screen']); audio.ui(); });
   $('btn-menu-scores').addEventListener('click', openScores);

@@ -50,7 +50,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=MedievalSharp&family=Pirata+One:wght@400;700&family=Caveat:wght@400;700&family=Uncial+Antiqua&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css?v=20261202">
+    <link rel="stylesheet" href="css/style.css?v=20261202b">
     <link rel="stylesheet" href="css/app-bar.css?v=20261123">
     <link rel="stylesheet" href="css/medieval-theme.css?v=20261123">
 
@@ -136,8 +136,9 @@
     <script src="js/legal-config.js"></script>
     <script src="js/qrcode.min.js"></script>
     <script src="js/analytics.js?v=20261110" defer></script>
-    <script src="js/consent.js" defer></script>
-    <script src="js/app.js?v=20261128a" defer></script>
+    <script src="js/consent.js?v=20261202b" defer></script>
+    <script src="js/i18n.js?v=20261202b" defer></script>
+    <script src="js/app.js?v=20261202b" defer></script>
     <script src="js/dragon.js?v=20261113" defer></script>
 </head>
 
@@ -173,7 +174,7 @@
             </div>
             <div id="login-step-recuperar" style="display:none; margin-top: 15px; padding: 15px; background: rgba(127, 29, 29, 0.15); border: 1px solid #7f1d1d; border-radius: 8px;">
                 <h4 style="color:#fca5a5; margin:0 0 10px; font-size:0.95rem;">🔑 Recuperación de PIN</h4>
-                <p style="color:#d6d3d1; font-size:0.8rem; margin-bottom: 10px;">Introduce tu teléfono registrado. Se enviará un aviso por correo a la corte (afjbilbao@gmail.com) para asignarte y comunicarte un nuevo PIN.</p>
+                <p style="color:#d6d3d1; font-size:0.8rem; margin-bottom: 10px;">Introduce tu teléfono registrado. Se enviará un aviso por correo al Consejo (afjbilbao@gmail.com) para asignarte y comunicarte un nuevo PIN.</p>
                 <input type="tel" id="input-telefono-recuperar" placeholder="Teléfono (ej: 123456789)" class="input-medieval" style="text-align: center; margin-bottom: 10px; width: 100%; box-sizing: border-box;">
                 <div style="display:flex;gap:8px;">
                     <button type="button" class="btn-cuervo" style="flex:1; background:#16653d; font-size:0.85rem;" onclick="solicitarNuevoPIN()">📨 Solicitar nuevo PIN</button>
@@ -190,8 +191,15 @@
             <!-- Carga dinámica -->
         </div>
 
-        <!-- INDICADOR / MENÚ DE USUARIO EN ESQUINA SUPERIOR DERECHA -->
-        <div id="usuario-sesion-widget" class="usuario-sesion-widget" style="display: none;">
+        <!-- BARRA SUPERIOR DERECHA: SELECTOR DE IDIOMA + MENÚ DE USUARIO -->
+        <div id="barra-superior-derecha" class="barra-superior-derecha">
+            <div id="idioma-widget" class="idioma-widget" data-i18n-ignore>
+                <select id="selector-idioma" class="selector-idioma" aria-label="Idioma / Hizkuntza" title="Idioma / Hizkuntza">
+                    <option value="es">🇪🇸 ESP</option>
+                    <option value="eu">🏴 EUS</option>
+                </select>
+            </div>
+            <div id="usuario-sesion-widget" class="usuario-sesion-widget" style="display: none;">
             <button type="button" id="btn-usuario-widget" class="btn-usuario-widget" onclick="toggleMenuUsuarioWidget()" aria-expanded="false" aria-haspopup="true" title="Perfil y opciones de sesión">
                 <span id="usuario-widget-avatar" class="usuario-widget-avatar">👤</span>
                 <span id="usuario-widget-nombre" class="usuario-widget-nombre"></span>
@@ -206,7 +214,7 @@
                 </div>
                 <div id="dropdown-usuario-master-emblema" style="display: none; padding: 8px 4px; border-top: 1px solid rgba(212, 175, 55, 0.25); margin-top: 6px;">
                     <label for="selector-emblema-master" style="display: block; font-size: 0.75rem; color: var(--oro-real); margin-bottom: 4px; font-weight: bold;">
-                        🛡️ Emblema de la Corte (MASTER):
+                        🛡️ Emblema del Consejo (MASTER):
                     </label>
                     <select id="selector-emblema-master" class="input-medieval" style="width: 100%; font-size: 0.8rem; padding: 4px 6px;" onchange="cambiarEmblemaMaster(this.value)">
                         <!-- Generado dinámicamente -->
@@ -217,6 +225,7 @@
                     🚪 Cerrar Sesión
                 </button>
             </div>
+        </div>
         </div>
         <!-- Nombre de la edición/competición en curso (bajo la portada) -->
         <p id="subtitulo-juego"
@@ -265,7 +274,7 @@
         <aside class="menu-hamburguesa__panel" role="dialog" aria-modal="true"
             aria-labelledby="menu-hamburguesa-titulo">
             <div class="menu-hamburguesa__cabecera">
-                <span id="menu-hamburguesa-titulo">📜 Menú de la Corte</span>
+                <span id="menu-hamburguesa-titulo">📜 Menú del Consejo</span>
                 <button type="button" class="menu-hamburguesa__cerrar" aria-label="Cerrar menú"
                     onclick="cerrarMenuHamburguesa()">✕</button>
             </div>
@@ -534,7 +543,7 @@
                 <div class="panel-card">
                     <h2>👑 El Consejo de los Barrios y Consejeros del Lokitrono</h2>
                     <p>Representantes oficiales del Lokitrono por cada reino barrial, agrupados por barrio
-                        (Lokitronistas y Ayudantes de Barrio). En esta corte figuran también los
+                        (Lokitronistas y Ayudantes de Barrio). En este Consejo figuran también los
                         <strong>Consejeros del Lokitrono</strong>.
                     </p>
 
@@ -551,7 +560,7 @@
                     <p style="text-transform: uppercase; letter-spacing: 2px; color: var(--oro-real); font-size: 0.85rem; font-weight: bold; margin-bottom: 6px;">LokiTrono de Barrios</p>
                     <h2 style="font-family: 'Cinzel', serif; color: var(--oro-brillante); font-size: 2rem; margin: 0 0 12px;">✨ Extras del Reino</h2>
                     <p style="color: #d6d3d1; font-size: 0.95rem; max-width: 650px; margin: 0 auto 20px;">
-                        Descubre los minijuegos feudales, crónicas del reino, sabiduría de los barrios y canales directos con la Corte.
+                        Descubre los minijuegos feudales, crónicas del reino, sabiduría de los barrios y canales directos con el Consejo.
                     </p>
 
                     <!-- BARRA DE SUBMENÚS DE EXTRAS -->
@@ -618,11 +627,8 @@
                                     </p>
                                 </div>
                                 <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-                                    <button type="button" class="btn-cuervo" onclick="cambiarPestana('pestana-botxotetrix')" style="background: #1e3a8a; padding: 8px 12px; border: none; cursor: pointer; font-size: 0.85rem; width: 100%; text-align: center; color: inherit; font-family: inherit;">
+                                    <a href="./botxotetrix/" target="_blank" rel="noopener noreferrer" class="btn-cuervo" style="background: #1e3a8a; padding: 8px 12px; text-decoration: none; font-size: 0.85rem; width: 100%; text-align: center;">
                                         Jugar
-                                    </button>
-                                    <a href="./botxotetrix/" target="_blank" rel="noopener noreferrer" class="btn-cuervo" style="background: rgba(0,0,0,0.4); border: 1px solid rgba(212,175,55,0.5); padding: 6px 12px; text-decoration: none; font-size: 0.8rem; width: 100%; text-align: center;">
-                                        ↗ Nueva pestaña
                                     </a>
                                 </div>
                             </div>
@@ -665,6 +671,28 @@
                                 </div>
                             </div>
                         </div>
+
+                        <!-- Vídeos de Presentación -->
+                        <div style="background: rgba(0,0,0,0.5); border: 1px solid var(--oro-real); border-radius: 12px; padding: 18px; text-align: left;">
+                            <h3 style="color: var(--oro-brillante); margin: 0 0 8px; font-size: 1.25rem;">🎬 Presentación del Reino</h3>
+                            <p style="color: #d6d3d1; font-size: 0.88rem; line-height: 1.5; margin: 0 0 14px;">
+                                Los vídeos oficiales de presentación de LokiTrono de Barrios: el espíritu del juego y las reglas del Reino.
+                            </p>
+                            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px;">
+                                <div style="position: relative; border-radius: 12px; overflow: hidden; border: 2px solid var(--oro-real); box-shadow: 0 8px 30px rgba(0,0,0,0.8); background: #000;">
+                                    <video controls playsinline preload="metadata" poster="assets/img/lokilogo.png" style="width: 100%; max-height: 70vh; display: block; margin: 0 auto; object-fit: contain; aspect-ratio: 1080 / 1920;">
+                                        <source src="assets/video/banner.mp4?v=20261201" type="video/mp4">
+                                        Tu navegador no soporta la reproducción de vídeo HTML5.
+                                    </video>
+                                </div>
+                                <div style="position: relative; border-radius: 12px; overflow: hidden; border: 2px solid var(--oro-real); box-shadow: 0 8px 30px rgba(0,0,0,0.8); background: #000;">
+                                    <video controls playsinline preload="metadata" style="width: 100%; max-height: 70vh; display: block; margin: 0 auto; object-fit: contain; aspect-ratio: 480 / 854;">
+                                        <source src="assets/presentacion/lokipresvid.mp4?v=20261201" type="video/mp4">
+                                        Tu navegador no soporta la reproducción de vídeo HTML5.
+                                    </video>
+                                </div>
+                            </div>
+                        </div>
                     </div>
 
                     <!-- SUBSECCIÓN 2: PAPIROBLOG DEL NORTE -->
@@ -691,10 +719,10 @@
                                 <span style="font-size: 2.2rem;">👑</span>
                                 <h3 style="color: var(--oro-brillante); margin: 6px 0 6px; font-size: 1.5rem;">El Consejo de los Barrios</h3>
                                 <p style="color: #cbd5e1; font-size: 0.9rem; max-width: 600px; margin: 0 auto 16px;">
-                                    Los Consejeros de la Corte Imperial y los representantes oficiales de los feudos barriales (Lokitronistas y Ayudantes).
+                                    Los Consejeros del Consejo Imperial y los representantes oficiales de los feudos barriales (Lokitronistas y Ayudantes).
                                 </p>
                                 <button type="button" class="btn-cuervo" onclick="cambiarPestana('pestana-tronistas')" style="background: #1e3a8a; padding: 10px 24px; font-size: 0.92rem; font-weight: bold;">
-                                    👑 Ir a la Corte del Consejo
+                                    👑 Ir al Consejo
                                 </button>
                             </div>
                             <div id="extras-tronistas-preview-grid" style="margin-top: 16px;"></div>
@@ -734,7 +762,7 @@
                                         • <strong>📰 PapiroBLOG:</strong> Crónicas y boletín oficial del Reino.<br>
                                         • <strong>🏰 Lokitronistas:</strong> Defensores oficiales de cada barrio.<br>
                                         • <strong>❓ FAQ:</strong> Guía completa de preguntas frecuentes.<br>
-                                        • <strong>📬 Buzón:</strong> Canal para enviar sugerencias a la Corte.
+                                        • <strong>📬 Buzón:</strong> Canal para enviar sugerencias al Consejo.
                                     </p>
                                 </details>
                                 <details class="faq-item" style="background: rgba(0,0,0,0.5); border: 1px solid var(--oro-real); border-radius: 8px; padding: 12px 14px;">
@@ -744,7 +772,7 @@
                                     <p style="color: #cbd5e1; font-size: 0.9rem; line-height: 1.6; margin: 10px 0 0;">
                                         • <strong>Maestre (Jugador):</strong> Puede catar pintxos y emitir juicios.<br>
                                         • <strong>Lokitronista:</strong> Defensor oficial de un barrio (máximo 2 por barrio). Por juego limpio, no puede votar en el evento de su propio barrio.<br>
-                                        • <strong>Superadmin:</strong> Autoridades de la Corte que gestionan tabernas, usuarios y eventos.
+                                        • <strong>Superadmin:</strong> Autoridades del Consejo que gestionan tabernas, usuarios y eventos.
                                     </p>
                                 </details>
                                 <details class="faq-item" style="background: rgba(0,0,0,0.5); border: 1px solid var(--oro-real); border-radius: 8px; padding: 12px 14px;">
@@ -785,7 +813,7 @@
                                 <span style="font-size: 2.2rem;">📬</span>
                                 <h3 style="color: var(--oro-brillante); margin: 6px 0 6px; font-size: 1.5rem;">Buzón de Sugerencias</h3>
                                 <p style="color: #cbd5e1; font-size: 0.9rem; max-width: 600px; margin: 0 auto;">
-                                    ¿Tienes ideas para mejorar el Reino, sugerencias de tabernas o propuestas de justas? Escríbenos y se remitirá directamente a la corte (<strong style="color:var(--oro-real);">afjbilbao@gmail.com</strong>).
+                                    ¿Tienes ideas para mejorar el Reino, sugerencias de tabernas o propuestas de justas? Escríbenos y se remitirá directamente al Consejo (<strong style="color:var(--oro-real);">afjbilbao@gmail.com</strong>).
                                 </p>
                             </div>
 
@@ -902,7 +930,7 @@
                 <div class="panel-card calendario-papiro-card">
                     <h2 style="font-family: 'Cinzel', serif; color: var(--oro-real); text-align: center;">📅 Calendario de eventos</h2>
                     <p style="color: #e5c36a; text-align: center; font-style: italic; margin-bottom: 20px;">
-                        📜 Crónica imperial de eventos. Los días marcados con la <strong>Cruz Roja Imperial (❌)</strong> señalan las fechas con justas y festines oficiales de la corte.
+                        📜 Crónica imperial de eventos. Los días marcados con la <strong>Cruz Roja Imperial (❌)</strong> señalan las fechas con justas y festines oficiales del Consejo.
                     </p>
 
                     <!-- CUENTA ATRÁS AL PRÓXIMO EVENTO -->
@@ -1350,7 +1378,7 @@
                         style="display:none; margin-top: 20px; background: rgba(30, 27, 75, 0.6); border: 2px solid var(--oro-real); border-radius: 8px; padding: 18px;">
                         <h3 style="color: var(--oro-brillante); margin: 0 0 10px; font-family: 'Cinzel', serif;">👑 Módulos Reservados del Trono Mayor (MASTER)</h3>
                         <p style="font-size: 0.85rem; color: #c7d2fe; margin: 0 0 15px;">
-                            Herramientas avanzadas reservadas para el Maestro de la Corte: Inteligencia Feudal (Oráculo IA) y Promoción de Empresas y Tabernas colaboradoras.
+                            Herramientas avanzadas reservadas para el Maestro del Consejo: Inteligencia Feudal (Oráculo IA) y Promoción de Empresas y Tabernas colaboradoras.
                         </p>
                         <div style="display: flex; gap: 12px; flex-wrap: wrap;">
                             <button type="button" class="btn-cuervo" onclick="cambiarPestana('pestana-oraculo-ia')" style="background: #4338ca; flex: 1; min-width: 200px;">
@@ -1559,7 +1587,7 @@
 <!-- PANEL CONFIG TÍTULOS (solo visible para superadmin) -->
                     <div id="panel-config-titulos-usuarios" style="display:none; margin:24px 0; background:rgba(20,16,5,0.9); border:1px solid var(--oro-real); border-radius:8px; padding:18px;">
                         <h3 style="color:var(--oro-brillante);margin-top:0;font-family:'Cinzel',serif;">⚙️ Configuración de Títulos del Reino</h3>
-                        <p style="font-size:0.82rem;color:#d6d3d1;">Personaliza cómo se llaman los rangos de los usuarios en la corte.</p>
+                        <p style="font-size:0.82rem;color:#d6d3d1;">Personaliza cómo se llaman los rangos de los usuarios en el Consejo.</p>
                         <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px;">
                             <div class="form-group">
                                 <label style="font-size:0.82rem;">⚔️ Jugador (masculino):</label>
@@ -1779,7 +1807,7 @@
                     <section class="panel-card" style="margin-top:30px; text-align: center;">
                         <h3 style="color:var(--oro-brillante);">📜 Pasaporte del Maestre</h3>
                         <p style="color:#d6d3d1;margin-bottom:14px;">
-                            El Pasaporte del Maestre y el Pase VIP Dorado Oficial disponen ahora de su propia sección exclusiva en la corte.
+                            El Pasaporte del Maestre y el Pase VIP Dorado Oficial disponen ahora de su propia sección exclusiva en el Consejo.
                         </p>
                         <button type="button" class="btn-cuervo" onclick="cambiarPestana('pestana-pasaporte')" style="background:#1e3a8a; padding: 10px 22px;">
                             📜 Ir a la Sección Pasaporte Real
@@ -2033,7 +2061,7 @@
                         <h2 style="font-family: 'Cinzel', serif; color: var(--oro-brillante);">📜 PAPIROBLOG DEL NORTE 📜</h2>
                         <p style="color: #d6d3d1;">
                             Crónicas, noticias y anuncios oficiales del Lokitrono de Barrios.
-                            Lee las últimas publicaciones de la corte.
+                            Lee las últimas publicaciones del Consejo.
                         </p>
                     </div>
 
@@ -2548,7 +2576,7 @@
     <option value="⚔️">⚔️ 2. Espadas cruzadas</option>
     <option value="👑">👑 3. Corona imperial</option>
     <option value="🛡️">🛡️ 4. Escudo heráldico</option>
-    <option value="🍷">🍷 5. Copa de la corte</option>
+    <option value="🍷">🍷 5. Copa del Consejo</option>
     <option value="🐉">🐉 6. Dragón del reino</option>
     <option value="🦁">🦁 7. León rampante</option>
     <option value="🐺">🐺 8. Lobo guerrero</option>
@@ -2603,7 +2631,7 @@
                         </h2>
 
                         <p style="font-style: italic; color: #e5c36a; font-size: 1.1rem; max-width: 650px; margin: 0 auto 25px;">
-                            «Por decreto del Consejo y las Leyes de la Corte, se convoca a todas las Casas Feudales a la Gran Ceremonia de cierre del Lokitrono Txapelketa.»
+                            «Por decreto del Consejo y las Leyes del Consejo, se convoca a todas las Casas Feudales a la Gran Ceremonia de cierre del Lokitrono Txapelketa.»
                         </p>
 
                         <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 25px;">
@@ -2744,7 +2772,7 @@
                                 ⚖️ ¿Puedo votar más de una vez a la misma Casa o Barrio?
                             </summary>
                             <div style="margin-top: 10px; line-height: 1.6; color: #d6d3d1; font-size: 0.92rem; border-top: 1px dashed rgba(212,175,55,0.25); padding-top: 10px;">
-                                No. Rige la <strong>Ley de Voto Único</strong>: cada Maestre puede emitir un único juicio por cada Casa/Barrio participante. Si intentas valorar un feudo que ya juzgaste, el sistema te avisará de que tu voto ya está sellado en los pergaminos de la corte.
+                                No. Rige la <strong>Ley de Voto Único</strong>: cada Maestre puede emitir un único juicio por cada Casa/Barrio participante. Si intentas valorar un feudo que ya juzgaste, el sistema te avisará de que tu voto ya está sellado en los pergaminos del Consejo.
                             </div>
                         </details>
 
@@ -2775,7 +2803,7 @@
                                 • <strong>📰 PapiroBLOG:</strong> El boletín y crónica oficial del Reino, con bandos, recetas, entrevistas y resúmenes de cada jornada barrial.<br>
                                 • <strong>🏰 El Consejo:</strong> Consulta quiénes son los Consejeros del juego y los defensores oficiales de cada barrio, sus insignias y su palmarés en el juego.<br>
                                 • <strong>❓ FAQ:</strong> Preguntas frecuentes y guía completa del juego.<br>
-                                • <strong>📬 Buzón de Sugerencias:</strong> Canal directo para enviar propuestas, quejas o ideas a la Corte del Reino.
+                                • <strong>📬 Buzón de Sugerencias:</strong> Canal directo para enviar propuestas, quejas o ideas al Consejo del Reino.
                             </div>
                         </details>
 
@@ -2791,7 +2819,7 @@
                                 </p>
                                 <p style="margin: 0 0 10px;">
                                     <strong>¿Cómo se desbloquean las secciones bloqueadas (Ley del Pasaporte)?</strong><br>
-                                    Para los Maestres (jugadores), varias estancias de la Corte permanecen cerradas hasta demostrar su compromiso y lealtad con los barrios de Bilbao. Se desbloquean de forma progresiva según el número de sellos acumulados:
+                                    Para los Maestres (jugadores), varias estancias del Consejo permanecen cerradas hasta demostrar su compromiso y lealtad con los barrios de Bilbao. Se desbloquean de forma progresiva según el número de sellos acumulados:
                                 </p>
                                 <ul style="margin: 0 0 12px 20px; padding: 0;">
                                     <li>🔒 <strong>1 Sello:</strong> Desbloquea la <strong>🏆 Clasificación Real</strong> y <strong>🏰 El Consejo de los Barrios</strong>.</li>
@@ -2799,7 +2827,7 @@
                                     <li>🔒 <strong>5 Sellos:</strong> Desbloquea la <strong>🎉 Gran Gala Final</strong> y te otorga el <strong>Pase VIP Dorado Oficial</strong> con acceso preferente de honor.</li>
                                 </ul>
                                 <p style="margin: 0; font-size: 0.88rem; color: #cbd5e1; font-style: italic;">
-                                    Nota: Los roles de la Corte (Administradores, Lokitronistas y ayudantes) gozan de fuero real y disponen de acceso libre a todas las dependencias del Reino.
+                                    Nota: Los roles del Consejo (Administradores, Lokitronistas y ayudantes) gozan de fuero real y disponen de acceso libre a todas las dependencias del Reino.
                                 </p>
                             </div>
                         </details>
@@ -2813,7 +2841,7 @@
                                 • <strong>Maestre (jugador):</strong> Participa en las jornadas y emite sus votos imparciales.<br>
                                 • <strong>Lokitronista:</strong> Defensor oficial de un barrio (máximo 2 por barrio). Para garantizar total juego limpio, un Lokitronista <em>no puede votar en el evento de su propio barrio</em>.<br>
                                 • <strong>Ayudante de Lokitronista:</strong> Representante colaborador del barrio que cuenta con acceso libre al Reino y puede ejercer el voto del barrio al que ayuda o representa.<br>
-                                • <strong>Superadmin:</strong> Administración de la corte: vela por el orden, modera usuarios y organiza las justas.
+                                • <strong>Superadmin:</strong> Administración del Consejo: vela por el orden, modera usuarios y organiza las justas.
                             </div>
                         </details>
 
@@ -2877,7 +2905,7 @@
                                 Pase VIP Dorado Oficial
                             </h3>
                             <p style="color: #cbd5e1; font-size: 0.9rem; max-width: 600px; margin: 0 auto;">
-                                Acreditación oficial y preferente para la Gran Gala Final del Lokitrono de Barrios. Se desbloquea al conquistar <strong>5 sellos</strong> en tu Pasaporte o por distinción de la Corte.
+                                Acreditación oficial y preferente para la Gran Gala Final del Lokitrono de Barrios. Se desbloquea al conquistar <strong>5 sellos</strong> en tu Pasaporte o por distinción del Consejo.
                             </p>
                         </div>
 
@@ -2964,7 +2992,7 @@
     <div id="modal-auth" class="modal-overlay" style="display: none;">
         <div class="modal-content">
             <span class="close-btn" onclick="cerrarModalAuth()">&times;</span>
-            <h3 style="color: var(--oro-brillante); font-family: 'Cinzel', serif;">📜 Identificación en la Corte</h3>
+            <h3 style="color: var(--oro-brillante); font-family: 'Cinzel', serif;">📜 Identificación en el Consejo</h3>
             <p id="auth-step-desc" style="font-size: 0.95rem; color: #d6d3d1;">Introduce tu número de teléfono de
                 WhatsApp (ej. 123456789):</p>
 
@@ -3081,8 +3109,8 @@
     <div id="bienvenida-maestre-overlay" class="overlay-reino" role="dialog" aria-modal="true"
         aria-label="Bienvenida al reino" style="display: none;">
         <div class="panel-card modal-config">
-            <h2 style="font-family: 'Cinzel', serif; color: var(--oro-brillante); margin: 0 0 10px;">👑 Bienvenido a la
-                corte, Maestre</h2>
+            <h2 style="font-family: 'Cinzel', serif; color: var(--oro-brillante); margin: 0 0 10px;">👑 Bienvenido al
+                Consejo, Maestre</h2>
             <p style="color: #d6d3d1; font-size: 0.95rem; margin-bottom: 12px;">Esta es tu guía rápida del reino:</p>
             <ul id="bienvenida-guia-lista" style="color: #e8e2d4; line-height: 1.6; padding-left: 20px;"></ul>
             <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; justify-content: flex-end;">
@@ -3131,7 +3159,7 @@
             <span class="nav-icon">✨</span>
             <span class="nav-label">Extras</span>
         </button>
-        <button type="button" id="btn-bottom-menu-hamburguesa" class="bottom-nav-item" onclick="alternarMenuHamburguesa()" aria-label="Abrir Menú de la Corte" style="display: none;">
+        <button type="button" id="btn-bottom-menu-hamburguesa" class="bottom-nav-item" onclick="alternarMenuHamburguesa()" aria-label="Abrir Menú del Consejo" style="display: none;">
             <span class="nav-icon">☰</span>
             <span class="nav-label">Menú</span>
         </button>

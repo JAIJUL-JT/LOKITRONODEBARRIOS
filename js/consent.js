@@ -15,7 +15,7 @@
         {
             id: 'necesarias',
             nombre: 'Técnicas o necesarias',
-            descripcion: 'Imprescindibles para el funcionamiento del sitio (sesión de la corte, seguridad y preferencias básicas). No requieren consentimiento y no se pueden desactivar.',
+            descripcion: 'Imprescindibles para el funcionamiento del sitio (sesión del Consejo, seguridad y preferencias básicas). No requieren consentimiento y no se pueden desactivar.',
             obligatoria: true
         },
         {
@@ -101,7 +101,7 @@
             '<div class="cookie-banner__inner">',
             '  <div class="cookie-banner__texto">',
             '    <h2 id="cookie-banner-titulo" class="cookie-banner__titulo">🍪 Cookies y privacidad</h2>',
-            '    <p id="cookie-banner-desc">Usamos cookies y almacenamiento técnico necesarios para que funcione la corte. Con tu permiso también usaremos analítica anónima para mejorar el juego. Puedes aceptar, rechazar o configurar tus preferencias. Más información en la <a href="legal/politica-cookies.html" target="_blank" rel="noopener">Política de Cookies</a>.</p>',
+            '    <p id="cookie-banner-desc">Usamos cookies y almacenamiento técnico necesarios para que funcione el Consejo. Con tu permiso también usaremos analítica anónima para mejorar el juego. Puedes aceptar, rechazar o configurar tus preferencias. Más información en la <a href="legal/politica-cookies.html" target="_blank" rel="noopener">Política de Cookies</a>.</p>',
             '  </div>',
             '  <div class="cookie-banner__preferencias" hidden>',
             '    <div class="cookie-banner__lista"></div>',

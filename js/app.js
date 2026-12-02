@@ -48,7 +48,7 @@ function puedeGestionarEventosBarrio(role) {
 }
 
 /*
- * Jerarquía feudal de la corte:
+ * Jerarquía feudal del Consejo:
  *   master > superadmin > tronista (lokitronista) / suplente_tronista (ayudante) / jugador (maestre)
  *
  * El master (Administración) y los superadmins gestionan usuarios, barrios y eventos.
@@ -70,7 +70,7 @@ function esRolMaster(role) {
     return false;
 }
 
-// Administradores de la corte: superadmin y master comparten el panel de gestión.
+// Administradores del Consejo: superadmin y master comparten el panel de gestión.
 function puedeAdministrar(role) {
     if (role === 'superadmin' || role === 'master') return true;
     try {
@@ -979,7 +979,7 @@ const EMBLEMAS_REINO_DEF = [
     { icono: '🏰', nombre: 'Castillo feudal' },
     { icono: '⚔️', nombre: 'Espadas cruzadas' },
     { icono: '🛡️', nombre: 'Escudo heráldico' },
-    { icono: '🍷', nombre: 'Copa de la corte' },
+    { icono: '🍷', nombre: 'Copa del Consejo' },
     { icono: '🐉', nombre: 'Dragón del reino' },
     { icono: '🦁', nombre: 'León rampante' },
     { icono: '🐺', nombre: 'Lobo guerrero' },
@@ -1076,7 +1076,7 @@ function getTituloCompleto(usuario) {
 
     const icon = getIconoRango(rol, phone);
 
-    // Consejeros del Lokitrono (usuarios especiales de la corte)
+    // Consejeros del Lokitrono (usuarios especiales del Consejo)
     if (CONSEJEROS_ESPECIALES.includes(phone)) {
         // Ainhoa → Consejera del LokiTrono (663366786)
         const esVeladora = phone === '663366786';
@@ -3899,14 +3899,14 @@ function getGalaFinalConfig() {
     return GALA_FINAL_DEFAULT;
 }
 
-// La Gala Final solo se considera publicada cuando la corte la ha guardado en
+// La Gala Final solo se considera publicada cuando el Consejo la ha guardado en
 // el servidor. Hasta entonces su pestaña permanece oculta a los maestres.
 function galaFinalEstaPublicada() {
     return Boolean(galaFinalConfigServidor && galaFinalConfigServidor.publicada !== false);
 }
 
 // Lee la convocatoria de la Gala Final desde Supabase (sin token: es
-// información pública para toda la corte) y refresca la interfaz.
+// información pública para todo el Consejo) y refresca la interfaz.
 async function cargarGalaFinalDesdeSupabase() {
     const client = getSupabaseBarriosClient();
     if (!client) return;
@@ -3941,7 +3941,7 @@ function aplicarVisibilidadGalaFinal() {
     }
 }
 
-// El Trivial en el Menú de la Corte es accesible tras emitir al menos un voto (o para la administración).
+// El Trivial en el Menú del Consejo es accesible tras emitir al menos un voto (o para la administración).
 function usuarioTieneVotosEmitidos(usuario) {
     if (!usuario) return false;
     if (puedeAdministrar(usuario.role)) return true;
@@ -4015,7 +4015,7 @@ function renderGalaFinal() {
             if (textoVip) {
                 if (tienePrivilegio) {
                     if (rangoVip) rangoVip.textContent = `Acreditación de Honor · Rol: ${currentUser.role || 'CORTE'}`;
-                    textoVip.innerHTML = `Como miembro distinguido de la <strong>Corte Imperial</strong> (${currentUser.name || 'Noble Maestre'}), gozáis de <strong>Acreditación de Honor y Pase VIP Dorado Oficial</strong> para la Gran Gala Final.`;
+                    textoVip.innerHTML = `Como miembro distinguido del <strong>Consejo Imperial</strong> (${currentUser.name || 'Noble Maestre'}), gozáis de <strong>Acreditación de Honor y Pase VIP Dorado Oficial</strong> para la Gran Gala Final.`;
                 } else {
                     if (rangoVip) rangoVip.textContent = 'Acceso Preferente de Honor · 5 Sellos Oficiales';
                     textoVip.innerHTML = `¡Enhorabuena, noble Maestre! Habéis completado los 5 sellos del Pasaporte y contáis con <strong>Acceso Preferente de Honor y Pase VIP Dorado Oficial</strong> a la Gran Gala Final.`;
@@ -4160,7 +4160,7 @@ function imprimirPaseVipGala() {
                     <span style="font-size: 32px;">👑</span>
                     <div>
                         <div class="titulo-juego">LokiTrono de Barrios</div>
-                        <div class="sub-juego">Corte Imperial de la Villa de Bilbao</div>
+                        <div class="sub-juego">Consejo Imperial de la Villa de Bilbao</div>
                     </div>
                     <span style="font-size: 32px;">🎟️</span>
                 </div>
@@ -4175,7 +4175,7 @@ function imprimirPaseVipGala() {
                     <div>Sellos del Pasaporte<strong>${sellos >= 5 ? '5/5 (Completado)' : 'Pase Imperial de Honor'}</strong></div>
                 </div>
                 <div class="firma">
-                    «Por decreto del Consejo y las Leyes de la Corte, se convoca a todas las Casas Feudales a la Gran Ceremonia de cierre del Lokitrono Txapelketa.»
+                    «Por decreto del Consejo y las Leyes del Consejo, se convoca a todas las Casas Feudales a la Gran Ceremonia de cierre del Lokitrono Txapelketa.»
                 </div>
             </div>
             <script>
@@ -4222,7 +4222,7 @@ async function guardarEventoFinal(event) {
         });
         if (error) throw error;
         galaFinalConfigServidor = (data && typeof data === 'object') ? data : config;
-        alert('👑 ¡Gala Final publicada! Toda la corte podrá ver la convocatoria.');
+        alert('👑 ¡Gala Final publicada! Todo el Consejo podrá ver la convocatoria.');
     } catch (error) {
         console.error('No se pudo publicar la Gala Final:', error);
         alert(`No se pudo guardar la Gala Final: ${error.message || 'error desconocido'}`);
@@ -4382,7 +4382,7 @@ function construirMensajeBienvenidaTexto({ phone, name, pin, role }) {
     return [
         `🏰 ¡Bienvenido/a a LokiTrono de Barrios, ${nombre}!`,
         '',
-        `Ya formas parte de la corte como ${etiquetaRol(role)}.`,
+        `Ya formas parte del Consejo como ${etiquetaRol(role)}.`,
         `Accede al juego en: ${sitio}`,
         `Teléfono de acceso: ${telefono}`,
         `PIN de acceso: ${pin}`,
@@ -4618,7 +4618,7 @@ function abrirWhatsAppUsuario(userId) {
         alert('Usuario no encontrado.');
         return;
     }
-    const pinTexto = user.pin_code ? String(user.pin_code) : '(solicitar a la corte)';
+    const pinTexto = user.pin_code ? String(user.pin_code) : '(solicitar al Consejo)';
     const mensaje = construirMensajeBienvenidaTexto({
         phone: user.phone,
         name: user.name || user.phone,
@@ -5516,7 +5516,7 @@ function renderListaTronistas() {
     container.style.display = 'block';
 
     const usuarios = getUsuariosDelAmbito();
-    const tronistas = usuarios.filter(u => u.role === 'tronista' || u.role === 'suplente_tronista');
+    const tronistas = usuarios.filter(u => (u.role === 'tronista' || u.role === 'suplente_tronista') && barrioEfectivoDe(u) !== 'Forastero');
     // Consejeros del Lokitrono (usuarios especiales): 605676002 y 663366786.
     const veladores = [];
     const vistoConsejero = new Set();
@@ -8058,13 +8058,13 @@ const LOKIBOT_FAQ = [
         id: 'cerrar-sesion',
         categoria: 'Acceso',
         claves: ['cerrar sesion', 'salir', 'logout', 'desconectarme'],
-        respuesta: 'Para salir, pulsa el botón «🚪 Cerrar Sesión» que aparece junto a tu nombre, en la parte superior de la corte. Tu PIN no se guarda: para volver a entrar tendrás que escribirlo de nuevo.'
+        respuesta: 'Para salir, pulsa el botón «🚪 Cerrar Sesión» que aparece junto a tu nombre, en la parte superior del Consejo. Tu PIN no se guarda: para volver a entrar tendrás que escribirlo de nuevo.'
     },
     {
         id: 'pasaporte-sellos',
         categoria: 'Pasaporte',
         claves: ['sellos', 'pasaporte', 'como consigo sellos', 'conseguir sellos', 'desbloquear secciones', 'secciones bloqueadas', 'seccion bloqueada', 'desbloquear', 'como desbloqueo', 'pase vip', 'ley del pasaporte', 'pase vip dorado'],
-        respuesta: 'Los sellos se consiguen votando en eventos barriales oficiales: cada voto válido en un barrio suma 1 sello a tu Pasaporte Real.\n\nLas secciones se desbloquean acumulando sellos:\n• 1 Sello: Clasificación Real y El Consejo\n• 2 Sellos: Mini-Juegos Feudales, PapiroBLOG del Norte y Sala Multi-Media\n• 5 Sellos: Gran Gala Final y Pase VIP Dorado Oficial (con acceso preferente)\nLos roles de la Corte (Administradores, Lokitronistas y ayudantes) gozan de acceso libre total.'
+        respuesta: 'Los sellos se consiguen votando en eventos barriales oficiales: cada voto válido en un barrio suma 1 sello a tu Pasaporte Real.\n\nLas secciones se desbloquean acumulando sellos:\n• 1 Sello: Clasificación Real y El Consejo\n• 2 Sellos: Mini-Juegos Feudales, PapiroBLOG del Norte y Sala Multi-Media\n• 5 Sellos: Gran Gala Final y Pase VIP Dorado Oficial (con acceso preferente)\nLos roles del Consejo (Administradores, Lokitronistas y ayudantes) gozan de acceso libre total.'
     },
     {
         id: 'contacto',
@@ -10225,7 +10225,7 @@ function renderPasaporteMaestre() {
             }
             if (textoVip) {
                 textoVip.innerHTML = tienePrivilegio
-                    ? `Como miembro distinguido de la <strong>Corte Imperial</strong> (${user.name || 'Noble Maestre'}), gozáis de <strong>Acreditación de Honor y Pase VIP Dorado Oficial</strong> para la Gran Gala Final.`
+                    ? `Como miembro distinguido del <strong>Consejo Imperial</strong> (${user.name || 'Noble Maestre'}), gozáis de <strong>Acreditación de Honor y Pase VIP Dorado Oficial</strong> para la Gran Gala Final.`
                     : `¡Enhorabuena, noble Maestre <strong>${escaparHTML(user.name || 'Maestre')}</strong>! Habéis completado los <strong>5 sellos del Pasaporte</strong> y conquistado el <strong>Pase VIP Dorado Oficial</strong> con acceso preferente a la Gran Gala Final.`;
             }
         } else {
@@ -10450,7 +10450,7 @@ async function solicitarNuevoPIN() {
         return;
     }
 
-    if (mensaje) { mensaje.textContent = 'Consultando a la corte…'; mensaje.style.color = '#d6d3d1'; }
+    if (mensaje) { mensaje.textContent = 'Consultando al Consejo…'; mensaje.style.color = '#d6d3d1'; }
 
     try {
         const usuarios = getUsuariosDelAmbito ? getUsuariosDelAmbito() : [];
@@ -10514,7 +10514,7 @@ async function solicitarNuevoPIN() {
         // WhatsApp directo al primer superadmin/master disponible
         if (administradores.length > 0) {
             const admin = administradores[0];
-            const textoAdmin = `🔑 *Solicitud de nuevo PIN*\n\nEl maestre *${usuario.name || usuario.phone}* (tel. ${usuario.phone}, barrio ${usuario.barrio_representado || 'Forastero'}) ha olvidado su PIN y solicita que se le genere uno nuevo.\n\nNotificación enviada también a ${emailCorte}.\n\nLokiTrono de Barrios — Corte Imperial`;
+            const textoAdmin = `🔑 *Solicitud de nuevo PIN*\n\nEl maestre *${usuario.name || usuario.phone}* (tel. ${usuario.phone}, barrio ${usuario.barrio_representado || 'Forastero'}) ha olvidado su PIN y solicita que se le genere uno nuevo.\n\nNotificación enviada también a ${emailCorte}.\n\nLokiTrono de Barrios — Consejo Imperial`;
             whatsappUrl = generarEnlaceWhatsAppDirecto(admin.phone, textoAdmin);
         }
 
@@ -10537,7 +10537,7 @@ async function solicitarNuevoPIN() {
         } catch (_) { /* noop */ }
 
         if (mensaje) {
-            mensaje.innerHTML = `✅ Solicitud registrada y enviada a la corte (afjbilbao@gmail.com).<br>
+            mensaje.innerHTML = `✅ Solicitud registrada y enviada al Consejo (afjbilbao@gmail.com).<br>
             <div style="margin-top: 10px; display: flex; gap: 8px; flex-wrap: wrap;">
                 <a href="${mailtoUrl}" class="btn-cuervo" style="text-decoration:none; padding:6px 12px; font-size:0.8rem; background:#1e3a8a;" target="_blank">✉️ Abrir en mi app de correo</a>
                 ${whatsappUrl ? `<a href="${whatsappUrl}" class="btn-cuervo" style="text-decoration:none; padding:6px 12px; font-size:0.8rem; background:#15803d;" target="_blank">📱 Avisar por WhatsApp</a>` : ''}
@@ -10591,7 +10591,7 @@ async function enviarSugerenciaReino(event) {
     if (btn) btn.disabled = true;
     if (estado) {
         estado.style.color = '#fbbf24';
-        estado.textContent = '⏳ Enviando sugerencia a la corte...';
+        estado.textContent = '⏳ Enviando sugerencia al Consejo...';
     }
 
     // Guardar en la base de datos de Supabase de forma permanente
@@ -10654,7 +10654,7 @@ async function enviarSugerenciaReino(event) {
 
     if (estado) {
         estado.style.color = '#4ade80';
-        estado.innerHTML = `✅ ¡Gracias por tu sugerencia! Ha quedado registrada en la corte.<br>
+        estado.innerHTML = `✅ ¡Gracias por tu sugerencia! Ha quedado registrada en el Consejo.<br>
         <div style="margin-top: 10px; display: flex; justify-content: center; gap: 8px; flex-wrap: wrap;">
             <a href="${mailtoUrl}" class="btn-cuervo" style="text-decoration:none; padding:6px 14px; font-size:0.85rem; background:#1e3a8a;" target="_blank">✉️ Enviar</a>
         </div>`;
@@ -10821,7 +10821,7 @@ function renderBlogPublico(posts) {
     if (!contenedor) return;
 
     if (!posts.length) {
-        contenedor.innerHTML = '<p style="color:#a1a1aa;text-align:center;padding:24px;">Aún no hay crónicas publicadas en el reino. Vuelve pronto para leer las noticias de la corte.</p>';
+        contenedor.innerHTML = '<p style="color:#a1a1aa;text-align:center;padding:24px;">Aún no hay crónicas publicadas en el reino. Vuelve pronto para leer las noticias del Consejo.</p>';
     } else {
         contenedor.innerHTML = posts.map(post => tarjetaBlog(post, false)).join('');
     }
@@ -11770,7 +11770,7 @@ function renderizarTronistasPreviewExtras() {
     if (origen && origen.children.length > 0) {
         grid.innerHTML = origen.innerHTML;
     } else {
-        grid.innerHTML = '<p style="text-align:center;color:#9ca3af;font-size:0.9rem;">Consulta la corte de Lokitronistas de los 8 barrios.</p>';
+        grid.innerHTML = '<p style="text-align:center;color:#9ca3af;font-size:0.9rem;">Consulta el Consejo de Lokitronistas de los 8 barrios.</p>';
         if (typeof renderizarTronistas === 'function') {
             renderizarTronistas();
             setTimeout(() => {

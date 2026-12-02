@@ -45,6 +45,25 @@ body {
 }
 
 /* Tipografía de inmersión feudal preservada para títulos, citas y heráldica */
+
+/* Banner video */
+.banner-video-container {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    margin-top: 1rem;
+}
+
+.banner-video {
+    width: 100%;
+    height: auto;
+    max-height: 300px;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+    box-shadow: var(--sombra-oro);
+}
+
 h1, h2, h3, .hero h1, .login-title, .titulo-seccion-feudal, .maestre-banner, .ranking-puesto {
     font-family: var(--font-cinzel);
 }

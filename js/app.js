@@ -11596,99 +11596,85 @@ if (document.readyState === 'loading') {
 /* ==========================================================================
    REPRODUCTOR DE HIMNO FEUDAL Y CANCIÓN DEL JUEGO (SECCIÓN INICIO)
    ========================================================================== */
-function toggleAudioHimno(tipo) {
-    const audioHimno = document.getElementById('audio-himno-inicio');
-    const audioCancion = document.getElementById('audio-cancion-inicio');
-    const btnHimno = document.getElementById('btn-audio-himno');
-    const btnCancion = document.getElementById('btn-audio-cancion');
+const CANALES_AUDIO_DISKOTRONO = {
+    himno: {
+        audioId: 'audio-himno-inicio',
+        btnId: 'btn-audio-himno',
+        src: 'assets/audio/ecos-del-diskotrono.m4a',
+        labelPlay: '🎵 Himno Lokitrono',
+        labelPause: '⏸️ Pausar Himno Lokitrono'
+    },
+    cancion: {
+        audioId: 'audio-cancion-inicio',
+        btnId: 'btn-audio-cancion',
+        src: 'assets/audio/himno-lokitrono.m4a',
+        labelPlay: '🎵 Canción del Juego',
+        labelPause: '⏸️ Pausar Canción del Juego'
+    },
+    lokitronotx: {
+        audioId: 'audio-lokitronotx-inicio',
+        btnId: 'btn-audio-lokitronotx',
+        src: 'assets/audio/lokitronotx.mp3',
+        labelPlay: '🎵 LokiTrono TX',
+        labelPause: '⏸️ Pausar LokiTrono TX'
+    }
+};
 
-    const canal = (tipo === 'cancion') ? 'cancion' : 'himno';
-
-    if (canal === 'himno') {
-        if (!audioHimno) return;
-        if (audioCancion && !audioCancion.paused) {
-            audioCancion.pause();
-            if (btnCancion) {
-                btnCancion.innerHTML = '🎵 Canción del Juego';
-                btnCancion.classList.remove('audio-reproduciendo');
-            }
-        }
-        if (audioHimno.paused) {
-            if (!audioHimno.getAttribute('src')) {
-                audioHimno.src = 'assets/audio/ecos-del-diskotrono.m4a';
-            }
-            audioHimno.play().then(() => {
-                if (btnHimno) {
-                    btnHimno.innerHTML = '⏸️ Pausar Himno Lokitrono';
-                    btnHimno.classList.add('audio-reproduciendo');
-                }
-            }).catch(err => {
-                console.warn('Error al reproducir audio del himno:', err);
-            });
-        } else {
-            audioHimno.pause();
-            if (btnHimno) {
-                btnHimno.innerHTML = '🎵 Himno Lokitrono';
-                btnHimno.classList.remove('audio-reproduciendo');
-            }
-        }
-    } else {
-        if (!audioCancion) return;
-        if (audioHimno && !audioHimno.paused) {
-            audioHimno.pause();
-            if (btnHimno) {
-                btnHimno.innerHTML = '🎵 Himno Lokitrono';
-                btnHimno.classList.remove('audio-reproduciendo');
-            }
-        }
-        if (audioCancion.paused) {
-            // Asegurar que la ruta al archivo himno-lokitrono.m4a esté explícita
-            if (!audioCancion.getAttribute('src') || !audioCancion.src.includes('himno-lokitrono.m4a')) {
-                audioCancion.src = 'assets/audio/himno-lokitrono.m4a';
-            }
-            audioCancion.play().then(() => {
-                if (btnCancion) {
-                    btnCancion.innerHTML = '⏸️ Pausar Canción del Juego';
-                    btnCancion.classList.add('audio-reproduciendo');
-                }
-            }).catch(err => {
-                console.warn('Error al reproducir canción del juego:', err);
-                try {
-                    audioCancion.src = 'assets/audio/himno-lokitrono.m4a';
-                    audioCancion.load();
-                    audioCancion.play().then(() => {
-                        if (btnCancion) {
-                            btnCancion.innerHTML = '⏸️ Pausar Canción del Juego';
-                            btnCancion.classList.add('audio-reproduciendo');
-                        }
-                    }).catch(err2 => console.warn('Error en reintento canción del juego:', err2));
-                } catch (_) {}
-            });
-        } else {
-            audioCancion.pause();
-            if (btnCancion) {
-                btnCancion.innerHTML = '🎵 Canción del Juego';
-                btnCancion.classList.remove('audio-reproduciendo');
-            }
-        }
+function _restablecerBotonAudio(cfg) {
+    const btn = document.getElementById(cfg.btnId);
+    if (btn) {
+        btn.innerHTML = cfg.labelPlay;
+        btn.classList.remove('audio-reproduciendo');
     }
 }
 
+function toggleAudioHimno(tipo) {
+    const canal = CANALES_AUDIO_DISKOTRONO[tipo] ? tipo : 'himno';
+    const cfg = CANALES_AUDIO_DISKOTRONO[canal];
+    const audio = document.getElementById(cfg.audioId);
+    if (!audio) return;
+
+    Object.entries(CANALES_AUDIO_DISKOTRONO).forEach(([clave, otro]) => {
+        if (clave === canal) return;
+        const otroAudio = document.getElementById(otro.audioId);
+        if (otroAudio && !otroAudio.paused) {
+            otroAudio.pause();
+            _restablecerBotonAudio(otro);
+        }
+    });
+
+    if (!audio.paused) {
+        audio.pause();
+        _restablecerBotonAudio(cfg);
+        return;
+    }
+
+    if (!audio.getAttribute('src') || !audio.src.includes(cfg.src)) {
+        audio.src = cfg.src;
+    }
+    const marcarReproduciendo = () => {
+        const btn = document.getElementById(cfg.btnId);
+        if (btn) {
+            btn.innerHTML = cfg.labelPause;
+            btn.classList.add('audio-reproduciendo');
+        }
+    };
+    audio.play().then(marcarReproduciendo).catch(err => {
+        console.warn('Error al reproducir audio:', err);
+        try {
+            audio.src = cfg.src;
+            audio.load();
+            audio.play().then(marcarReproduciendo).catch(err2 => console.warn('Error en reintento de audio:', err2));
+        } catch (_) {}
+    });
+}
+
 function alTerminarAudioHimno(tipo) {
-    if (!tipo || tipo === 'himno') {
-        const btnHimno = document.getElementById('btn-audio-himno');
-        if (btnHimno) {
-            btnHimno.innerHTML = '🎵 Himno Lokitrono';
-            btnHimno.classList.remove('audio-reproduciendo');
-        }
+    if (tipo && CANALES_AUDIO_DISKOTRONO[tipo]) {
+        _restablecerBotonAudio(CANALES_AUDIO_DISKOTRONO[tipo]);
+        return;
     }
-    if (!tipo || tipo === 'cancion') {
-        const btnCancion = document.getElementById('btn-audio-cancion');
-        if (btnCancion) {
-            btnCancion.innerHTML = '🎵 Canción del Juego';
-            btnCancion.classList.remove('audio-reproduciendo');
-        }
-    }
+    Object.values(CANALES_AUDIO_DISKOTRONO).forEach(_restablecerBotonAudio);
 }
 
 function toggleAudioCancion() {

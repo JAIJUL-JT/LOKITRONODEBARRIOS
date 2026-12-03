@@ -134,6 +134,7 @@
         '🎵 Ecos del Diskotrono': '🎵 Diskotronaren oihartzunak',
         '🎵 Canción del Juego': '🎵 Jokoaren abestia',
         '🎵 Himno Lokitrono': '🎵 LokiTrono ereserkia',
+        '🎵 LokiTrono TX': '🎵 LokiTrono TX',
         'Escucha los temas oficiales del Reino que hacen vibrar los feudos de Bilbao.':
             'Entzun Bilboko feudoei dardara eragiten dieten Erresumako abesti ofizialak.',
         '🐉 Danza de Dragones': '🐉 Herensugeen dantza',

@@ -927,14 +927,37 @@ kbd {
     margin-bottom: 16px;
 }
 
+.credits-scroll {
+    max-height: 48vh;
+    overflow-y: auto;
+    margin-bottom: 18px;
+}
+
 .credits-content {
     background: rgba(0, 0, 0, 0.3);
     border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 8px;
     padding: 14px;
-    margin-bottom: 20px;
+    margin-bottom: 0;
     font-size: 0.95rem;
     line-height: 1.6;
+}
+
+.credits-barrios-heading {
+    margin-top: 14px;
+    color: #ffd166;
+}
+
+.credits-barrios-list {
+    text-align: left;
+    margin: 8px 0 0;
+    padding-left: 22px;
+    font-size: 0.88rem;
+    line-height: 1.5;
+}
+
+.credits-barrios-list li {
+    margin-bottom: 4px;
 }
 
 /* ----------------------------- Trivial de Bilbao -------------------------- */

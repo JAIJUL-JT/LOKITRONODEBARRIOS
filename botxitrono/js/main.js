@@ -883,8 +883,17 @@ function escapeHtml(value) {
   }[char]));
 }
 
+function renderCreditsBarrios() {
+  const list = $('credits-barrios-list');
+  if (!list || list.childElementCount === THEMES.length) return;
+  list.innerHTML = THEMES.map((theme) =>
+    `<li><strong>${escapeHtml(theme.nombre)}</strong> — <em>${escapeHtml(theme.lema)}</em></li>`
+  ).join('');
+}
+
 function showCredits() {
   audio.ui();
+  renderCreditsBarrios();
   setUiState('credits');
 }
 

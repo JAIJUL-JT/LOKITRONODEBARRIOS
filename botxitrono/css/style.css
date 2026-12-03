@@ -201,6 +201,20 @@ body {
     text-shadow: 0 0 10px rgba(255, 107, 107, 0.5);
 }
 
+.hud-atmos {
+    position: absolute;
+    top: calc(var(--safe-t) + 58px);
+    right: calc(var(--safe-r) + 12px);
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(10, 8, 5, 0.58);
+    border: 1px solid rgba(240, 210, 122, 0.28);
+    color: #f4e6c2;
+    font-size: 0.72rem;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+}
+
 .level-banner {
     position: absolute;
     top: calc(var(--safe-t) + 68px);

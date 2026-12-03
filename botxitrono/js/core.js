@@ -41,6 +41,64 @@ export const ENEMY_DEFS = {
   iratxo: { w: 38, h: 42, speed: 92, score: 40, hp: 1, hops: true, coinDrop: 2 },
 };
 
+export const MONSTER_PROGRESSION = [
+  { level: 1, type: 'goblin', prob: 0.78 },
+  { level: 2, type: 'worm', prob: 0.56 },
+  { level: 3, type: 'bat', prob: 0.48 },
+  { level: 4, type: 'skeleton', prob: 0.52 },
+  { level: 5, type: 'archer', prob: 0.48 },
+  { level: 6, type: 'iratxo', prob: 0.50 },
+  { level: 7, type: 'fire_snake', prob: 0.44 },
+  { level: 8, type: 'golem', prob: 0.36 },
+  { level: 9, type: 'basajaun', prob: 0.38 },
+  { level: 10, type: 'tartalo', prob: 0.34 },
+  { level: 11, type: 'gargantua', prob: 0.28 },
+];
+
+export function getUnlockedMonsters(level = 1) {
+  const lvl = Math.max(1, Math.floor(level || 1));
+  return MONSTER_PROGRESSION.filter((entry) => entry.level <= lvl).map((entry) => entry.type);
+}
+
+export const WEATHER_TYPES = ['sol', 'sirimiri', 'niebla', 'viento', 'nieve'];
+
+export const WEATHER_META = {
+  sol: { id: 'sol', label: 'Sol', icon: '☀️' },
+  sirimiri: { id: 'sirimiri', label: 'Sirimiri', icon: '🌧️' },
+  niebla: { id: 'niebla', label: 'Niebla', icon: '🌫️' },
+  viento: { id: 'viento', label: 'Viento', icon: '💨' },
+  nieve: { id: 'nieve', label: 'Nieve', icon: '❄️' },
+};
+
+export const DAY_NIGHT_CYCLE_DURATION = 64;
+
+export function getWeatherForLevel(level = 1) {
+  const lvl = Math.max(1, Math.floor(level || 1));
+  return WEATHER_TYPES[(lvl - 1) % WEATHER_TYPES.length];
+}
+
+export function getDayNightCycle(level = 1, elapsed = 0) {
+  const lvl = Math.max(1, Math.floor(level || 1));
+  const startPhase = lvl % 2 === 1 ? 0 : 0.5;
+  const cycle = (startPhase + Math.max(0, elapsed) / DAY_NIGHT_CYCLE_DURATION) % 1;
+  const nightFactor = (1 - Math.cos(cycle * Math.PI * 2)) / 2;
+  const isNight = nightFactor >= 0.5;
+  let phase = 'day';
+  if (nightFactor >= 0.72) phase = 'night';
+  else if (nightFactor >= 0.28) phase = cycle < 0.5 ? 'dusk' : 'dawn';
+  return { cycle, nightFactor, isNight, phase };
+}
+
+export function getLevelAtmosphere(level = 1, elapsed = 0, worldWeather = null) {
+  const weather = WEATHER_META[worldWeather] ? worldWeather : getWeatherForLevel(level);
+  const sky = getDayNightCycle(level, elapsed);
+  return {
+    weather,
+    weatherMeta: WEATHER_META[weather],
+    ...sky,
+  };
+}
+
 export const HEROES = {
   jainvs: {
     id: 'jainvs',
@@ -1130,8 +1188,8 @@ export function rectsOverlap(a, b) {
   );
 }
 
-function groundPlatform(x, w) {
-  return { x, y: GROUND_Y, w, h: LOGICAL_HEIGHT - GROUND_Y, type: 'ground' };
+function groundPlatform(x, w, y = GROUND_Y) {
+  return { x, y, w, h: LOGICAL_HEIGHT - y + 120, type: 'ground' };
 }
 
 function makeCoin(x, y) {
@@ -1172,13 +1230,13 @@ function makeEnemy(type, x, lineY, minX, maxX, rng, level = 1) {
   };
 }
 
-function makeDenda(x, y) {
+function makeDenda(x, y, baseY = GROUND_Y) {
   return {
     x,
     y,
     w: 150,
     h: 116,
-    trigger: { x: x - 70, y: GROUND_Y - 160, w: 290, h: 170 },
+    trigger: { x: x - 70, y: baseY - 160, w: 290, h: 170 },
     visited: false,
     healed: false,
     inside: false,
@@ -1186,128 +1244,231 @@ function makeDenda(x, y) {
   };
 }
 
-function addDenda(platform, rng) {
+function addDenda(platform) {
+  const baseY = platform.y;
   const dendaX = platform.x + platform.w / 2 - 75;
-  return makeDenda(dendaX, GROUND_Y - 116);
+  return makeDenda(dendaX, baseY - 116, baseY);
+}
+
+function addTreesOnPlatform(trees, platform, rng, excludeRange = null) {
+  if (platform.w < 240) return;
+  const stepX = 210;
+  for (let tx = platform.x + 70; tx < platform.x + platform.w - 70; tx += stepX) {
+    const jitter = (rng() - 0.5) * 60;
+    const treeX = clamp(tx + jitter, platform.x + 48, platform.x + platform.w - 48);
+    if (excludeRange && treeX >= excludeRange.min && treeX <= excludeRange.max) continue;
+    if (rng() < 0.22) continue;
+    trees.push({
+      x: treeX,
+      y: platform.y,
+      kind: rng() < 0.56 ? 'oak' : 'pine',
+      scale: 0.78 + rng() * 0.48,
+      seed: rng() * 100,
+    });
+  }
+}
+
+function spawnSegmentMonster(enemies, type, x, width, floorY, rng, level) {
+  const margin = type === 'golem' || type === 'gargantua' || type === 'tartalo' ? 40 : 24;
+  const usable = Math.max(20, width - margin * 2 - 60);
+  const spawnX = x + margin + 20 + rng() * usable;
+  const lineY = type === 'bat' ? floorY - 135 - rng() * 45 : floorY;
+  enemies.push(makeEnemy(type, spawnX, lineY, x + margin, x + width - margin, rng, level));
 }
 
 // Genera un nivel determinista con un rng dado.
 export function createLevel(levelNumber = 1, rng = Math.random) {
   const level = Math.max(1, Math.floor(levelNumber));
   const themeIndex = (level - 1) % THEMES.length;
+  const weather = getWeatherForLevel(level);
   const targetLength = 4200 + level * 700;
 
   const platforms = [];
   const coins = [];
   const enemies = [];
   const hazards = [];
+  const trees = [];
   let denda = null;
   let dendaPlaced = false;
   const dendaTarget = targetLength * 0.5;
 
   const startWidth = 720;
-  platforms.push(groundPlatform(0, startWidth));
+  const firstPlatform = groundPlatform(0, startWidth, GROUND_Y);
+  platforms.push(firstPlatform);
+  addTreesOnPlatform(trees, firstPlatform, rng, { min: 40, max: 240 });
   let x = startWidth;
+  let currentY = GROUND_Y;
+  let prevPlatform = firstPlatform;
+  let debutSpawned = false;
+  let segmentIdx = 0;
 
+  const minGroundY = GROUND_Y - 125;
+  const maxGroundY = GROUND_Y + 55;
   const finalReserve = 1100;
+
   while (x < targetLength - finalReserve) {
-    const maxGap = Math.min(190, 110 + level * 6);
-    const gap = 100 + rng() * (maxGap - 100);
+    segmentIdx += 1;
+    const dendaUpcoming = !dendaPlaced && x + 120 >= dendaTarget;
+    // Alterna escalones conectados (subidas/bajadas continuas sin hueco) y saltos con desnivel.
+    const steppedSlope = !dendaUpcoming && rng() < 0.28;
+    const maxGap = Math.min(185, 110 + level * 6);
+    let gap = steppedSlope ? 0 : 100 + rng() * (maxGap - 100);
+
+    let nextY = currentY;
+    if (dendaUpcoming) {
+      // Mantiene la tienda a altura cómoda.
+      nextY = clamp(Math.round((currentY + GROUND_Y) * 0.5), minGroundY, maxGroundY);
+    } else if (x > targetLength - finalReserve - 550) {
+      // Aproxima el terreno suavemente hacia GROUND_Y antes del castillo final.
+      const diffToFinal = GROUND_Y - currentY;
+      nextY = currentY + clamp(diffToFinal, -52, 52);
+    } else {
+      const waveTargetY = GROUND_Y - 30 - Math.sin(segmentIdx * 0.78 + level * 0.85) * 78;
+      const desiredY = clamp(waveTargetY + (rng() - 0.5) * 40, minGroundY, maxGroundY);
+      nextY = Math.round(currentY + clamp(desiredY - currentY, -58, 58));
+    }
+
+    if (nextY < currentY && gap > 145) {
+      gap = 100 + rng() * 45;
+    }
+
     x += gap;
 
     const dendaSegment = !dendaPlaced && x >= dendaTarget;
-    const width = dendaSegment ? 620 + rng() * 90 : 320 + rng() * 340;
-    const platform = groundPlatform(x, width);
+    const width = dendaSegment
+      ? 620 + rng() * 90
+      : steppedSlope
+        ? 230 + rng() * 140
+        : 320 + rng() * 340;
+    const platform = groundPlatform(x, width, nextY);
     platforms.push(platform);
+    currentY = nextY;
 
     if (dendaSegment) {
-      denda = addDenda(platform, rng);
+      denda = addDenda(platform);
       dendaPlaced = true;
+      addTreesOnPlatform(trees, platform, rng, { min: denda.x - 45, max: denda.x + denda.w + 45 });
       for (let i = 0; i < 5; i += 1) {
-        coins.push(makeCoin(denda.x - 130 + i * 32, GROUND_Y - 58));
+        coins.push(makeCoin(denda.x - 130 + i * 32, platform.y - 58));
       }
       for (let i = 0; i < 4; i += 1) {
-        coins.push(makeCoin(denda.x + denda.w + 40 + i * 32, GROUND_Y - 58));
+        coins.push(makeCoin(denda.x + denda.w + 40 + i * 32, platform.y - 58));
       }
     } else {
-      if (rng() > 0.35 && width > 380) {
-        const ledgeW = 110 + rng() * 110;
-        const ledgeX = x + 60 + rng() * Math.max(20, width - ledgeW - 120);
-        const ledgeY = GROUND_Y - 120 - rng() * 60;
-        platforms.push({
-          x: ledgeX,
-          y: ledgeY,
-          w: ledgeW,
-          h: 26,
-          type: 'ledge',
-        });
-        const ledgeCoins = 2 + Math.floor(rng() * 3);
-        for (let i = 0; i < ledgeCoins; i += 1) {
-          coins.push(makeCoin(ledgeX + 22 + i * 30, ledgeY - 38));
-        }
-        if (rng() > 0.55) {
-          const ledge2W = 90 + rng() * 80;
-          const ledge2X = x + 40 + rng() * Math.max(20, width - ledge2W - 80);
-          const ledge2Y = GROUND_Y - 230 - rng() * 50;
+      addTreesOnPlatform(trees, platform, rng);
+
+      // Plataformas elevadas estáticas y plataformas que suben y bajan.
+      if (rng() > 0.30 && width > 320) {
+        const ledgeW = 110 + rng() * 95;
+        const ledgeX = x + 45 + rng() * Math.max(20, width - ledgeW - 90);
+        const makeMoving = rng() < 0.48;
+        if (makeMoving) {
+          const ampY = 40 + Math.floor(rng() * 36);
+          const minBase = 230 + ampY;
+          const maxBase = platform.y - 46 - ampY;
+          const baseY = maxBase > minBase
+            ? clamp(platform.y - 135 - rng() * 45, minBase, maxBase)
+            : platform.y - 110;
+          const safeAmp = Math.min(ampY, Math.max(26, platform.y - 44 - baseY));
           platforms.push({
-            x: ledge2X,
-            y: ledge2Y,
-            w: ledge2W,
+            x: ledgeX,
+            y: baseY,
+            baseY,
+            prevY: baseY,
+            dy: 0,
+            w: ledgeW,
+            h: 26,
+            type: 'ledge',
+            moving: true,
+            ampY: safeAmp,
+            speed: 1.45 + rng() * 0.75,
+            phase: rng() * Math.PI * 2,
+          });
+          const peakCoins = 2 + Math.floor(rng() * 3);
+          for (let i = 0; i < peakCoins; i += 1) {
+            coins.push(makeCoin(ledgeX + 20 + i * 28, baseY - safeAmp - 38));
+          }
+        } else {
+          const ledgeY = platform.y - 120 - rng() * 55;
+          platforms.push({
+            x: ledgeX,
+            y: ledgeY,
+            w: ledgeW,
             h: 26,
             type: 'ledge',
           });
-          for (let i = 0; i < 3; i += 1) {
-            coins.push(makeCoin(ledge2X + 18 + i * 30, ledge2Y - 36));
+          const ledgeCoins = 2 + Math.floor(rng() * 3);
+          for (let i = 0; i < ledgeCoins; i += 1) {
+            coins.push(makeCoin(ledgeX + 22 + i * 30, ledgeY - 38));
           }
-          if (rng() > 0.45) {
-            const towerW = 80 + rng() * 70;
-            const towerX = x + 50 + rng() * Math.max(20, width - towerW - 80);
-            const towerY = GROUND_Y - 330 - rng() * 40;
+          if (rng() > 0.55) {
+            const ledge2W = 90 + rng() * 80;
+            const ledge2X = x + 40 + rng() * Math.max(20, width - ledge2W - 80);
+            const ledge2Y = platform.y - 230 - rng() * 45;
             platforms.push({
-              x: towerX,
-              y: towerY,
-              w: towerW,
+              x: ledge2X,
+              y: ledge2Y,
+              w: ledge2W,
               h: 26,
               type: 'ledge',
-              highTower: true,
             });
             for (let i = 0; i < 3; i += 1) {
-              coins.push(makeCoin(towerX + 16 + i * 26, towerY - 36));
+              coins.push(makeCoin(ledge2X + 18 + i * 30, ledge2Y - 36));
             }
-            if (rng() > 0.5) {
-              enemies.push(
-                makeEnemy(
-                  level >= 2 && rng() > 0.5 ? 'archer' : 'skeleton',
-                  towerX + 16,
-                  towerY,
-                  towerX,
-                  towerX + towerW,
-                  rng,
-                  level
-                )
+            if (rng() > 0.45) {
+              const towerW = 80 + rng() * 70;
+              const towerX = x + 50 + rng() * Math.max(20, width - towerW - 80);
+              const towerY = platform.y - 325 - rng() * 35;
+              platforms.push({
+                x: towerX,
+                y: towerY,
+                w: towerW,
+                h: 26,
+                type: 'ledge',
+                highTower: true,
+              });
+              for (let i = 0; i < 3; i += 1) {
+                coins.push(makeCoin(towerX + 16 + i * 26, towerY - 36));
+              }
+              const unlockedTower = getUnlockedMonsters(level).filter((t) =>
+                t === 'archer' || t === 'skeleton' || t === 'goblin'
               );
+              if (unlockedTower.length > 0 && rng() > 0.45) {
+                const towerEnemy = unlockedTower[Math.floor(rng() * unlockedTower.length)];
+                enemies.push(
+                  makeEnemy(
+                    towerEnemy,
+                    towerX + 16,
+                    towerY,
+                    towerX,
+                    towerX + towerW,
+                    rng,
+                    level
+                  )
+                );
+              }
             }
           }
         }
       }
 
-      if (rng() > 0.65 && width > 400) {
+      if (rng() > 0.68 && width > 400) {
         const spikeX = x + 90 + rng() * Math.max(20, width - 200);
         hazards.push({
           type: 'spikes',
           x: spikeX,
-          y: GROUND_Y - 16,
+          y: platform.y - 16,
           w: 52,
           h: 16,
         });
       }
 
-      if (level >= 2 && rng() > 0.72 && width > 360) {
+      if (level >= 2 && rng() > 0.74 && width > 360) {
         const fireX = x + 120 + rng() * Math.max(20, width - 240);
         hazards.push({
           type: 'fire',
           x: fireX,
-          y: GROUND_Y - 50,
+          y: platform.y - 50,
           w: 32,
           h: 50,
           timer: rng() * 2.5,
@@ -1321,111 +1482,50 @@ export function createLevel(levelNumber = 1, rng = Math.random) {
         const coinCount = 4 + Math.floor(rng() * 4);
         const startCoin = x + 70 + rng() * Math.max(10, width - 190);
         for (let i = 0; i < coinCount; i += 1) {
-          coins.push(makeCoin(startCoin + i * 34, GROUND_Y - 58));
+          coins.push(makeCoin(startCoin + i * 34, platform.y - 58));
         }
       }
 
-      if (rng() > 0.5) {
+      if (gap > 40 && rng() > 0.45) {
         for (let i = 0; i < 5; i += 1) {
           const t = i / 4;
+          const arcBaseY = prevPlatform.y + (platform.y - prevPlatform.y) * t;
           coins.push(
             makeCoin(
               x - gap + t * gap,
-              GROUND_Y - 130 - Math.sin(t * Math.PI) * 70
+              arcBaseY - 130 - Math.sin(t * Math.PI) * 70
             )
           );
         }
       }
 
-      const enemyCount = rng() > 0.6 ? 2 : 1;
-      for (let e = 0; e < enemyCount; e += 1) {
-        if (rng() > 0.2) {
-          const enemyX = x + 80 + rng() * Math.max(10, width - 200);
-          enemies.push(
-            makeEnemy('goblin', enemyX, GROUND_Y, x + 24, x + width - 24, rng, level)
-          );
+      // Incorporación progresiva de monstruos nivel a nivel.
+      const debutEntry = MONSTER_PROGRESSION.find((entry) => entry.level === level);
+      if (debutEntry && !debutSpawned && width >= 260) {
+        spawnSegmentMonster(enemies, debutEntry.type, x, width, platform.y, rng, level);
+        debutSpawned = true;
+      }
+
+      for (const entry of MONSTER_PROGRESSION) {
+        if (entry.level > level) continue;
+        if (entry.type === 'gargantua' && width <= 420) continue;
+        if (entry.type === 'golem' && width <= 320) continue;
+        if (rng() < entry.prob) {
+          spawnSegmentMonster(enemies, entry.type, x, width, platform.y, rng, level);
+          if (entry.type === 'goblin' && rng() > 0.65 && width > 380) {
+            spawnSegmentMonster(enemies, 'goblin', x, width, platform.y, rng, level);
+          }
         }
-      }
-
-      if (rng() > 0.48) {
-        const skelX = x + 70 + rng() * Math.max(10, width - 180);
-        enemies.push(
-          makeEnemy('skeleton', skelX, GROUND_Y, x + 24, x + width - 24, rng, level)
-        );
-      }
-
-      if (level >= 2 && rng() > 0.55) {
-        const archerX = x + 70 + rng() * Math.max(10, width - 180);
-        enemies.push(
-          makeEnemy(
-            'archer',
-            archerX,
-            GROUND_Y,
-            x + 24,
-            x + width - 24,
-            rng,
-            level
-          )
-        );
-      }
-
-      if (level >= 2 && rng() > 0.6) {
-        const snakeX = x + 100 + rng() * Math.max(10, width - 200);
-        enemies.push(
-          makeEnemy('fire_snake', snakeX, GROUND_Y, x + 30, x + width - 30, rng, level)
-        );
-      }
-
-      if (level >= 3 && rng() > 0.7) {
-        const golemX = x + 120 + rng() * Math.max(10, width - 240);
-        enemies.push(
-          makeEnemy('golem', golemX, GROUND_Y, x + 40, x + width - 40, rng, level)
-        );
-      }
-
-      if (level >= 4 && rng() > 0.65) {
-        const basaX = x + 110 + rng() * Math.max(10, width - 220);
-        enemies.push(
-          makeEnemy('basajaun', basaX, GROUND_Y, x + 35, x + width - 35, rng, level)
-        );
-      }
-
-      if (level >= 5 && rng() > 0.72) {
-        const tartaloX = x + 120 + rng() * Math.max(10, width - 240);
-        enemies.push(
-          makeEnemy('tartalo', tartaloX, GROUND_Y, x + 40, x + width - 40, rng, level)
-        );
-      }
-
-      if (level >= 6 && rng() > 0.78 && width > 420) {
-        const gargX = x + 130 + rng() * Math.max(10, width - 260);
-        enemies.push(
-          makeEnemy('gargantua', gargX, GROUND_Y, x + 40, x + width - 40, rng, level)
-        );
-      }
-
-      if (level >= 2 && rng() > 0.52) {
-        const iratxoX = x + 60 + rng() * Math.max(10, width - 160);
-        enemies.push(
-          makeEnemy('iratxo', iratxoX, GROUND_Y, x + 20, x + width - 20, rng, level)
-        );
-      }
-
-      if (level >= 2 && rng() > 0.62) {
-        const batX = x + 40 + rng() * Math.max(10, width - 80);
-        const batY = GROUND_Y - 135 - rng() * 45;
-        enemies.push(
-          makeEnemy('bat', batX, batY, x + 30, x + width - 30, rng, level)
-        );
       }
     }
 
+    prevPlatform = platform;
     x += width;
   }
 
   x += 110 + rng() * 40;
   const finalWidth = 980;
-  const finalPlatform = groundPlatform(x, finalWidth);
+  const finalPlatform = groundPlatform(x, finalWidth, GROUND_Y);
   platforms.push(finalPlatform);
 
   if (!denda) {
@@ -1437,11 +1537,12 @@ export function createLevel(levelNumber = 1, rng = Math.random) {
           Math.abs(b.x + b.w / 2 - dendaTarget)
       );
     const host = candidates[0] || finalPlatform;
-    denda = addDenda(host, rng);
+    denda = addDenda(host);
   }
 
   const goalX = x + finalWidth - 420;
   const goal = { x: goalX, y: GROUND_Y - 200, w: 130, h: 200 };
+  addTreesOnPlatform(trees, finalPlatform, rng, { min: goalX - 70, max: goalX + goal.w + 70 });
 
   for (let i = 0; i < 5; i += 1) {
     coins.push(makeCoin(goalX - 250 + i * 42, GROUND_Y - 72));
@@ -1450,11 +1551,13 @@ export function createLevel(levelNumber = 1, rng = Math.random) {
   return {
     level,
     themeIndex,
+    weather,
     width: x + finalWidth + 200,
     platforms,
     coins,
     enemies,
     hazards,
+    trees,
     goal,
     denda,
     spawn: { x: 140, y: GROUND_Y - PLAYER.h },
@@ -1850,6 +1953,7 @@ export function equipRanged(state, type) {
 function resolveHorizontal(state, player) {
   for (const platform of state.world.platforms) {
     if (!rectsOverlap(player, platform)) continue;
+    if (platform.type === 'ledge' && player.prevBottom <= (platform.prevY ?? platform.y) + 8) continue;
     if (player.vx > 0) {
       player.x = platform.x - player.w;
     } else if (player.vx < 0) {
@@ -1862,7 +1966,7 @@ function resolveHorizontal(state, player) {
 function resolveVertical(state, player) {
   for (const platform of state.world.platforms) {
     if (!rectsOverlap(player, platform)) continue;
-    if (player.vy > 0) {
+    if (player.vy > 0 || (platform.moving && player.vy >= 0 && player.prevBottom <= (platform.prevY ?? platform.y) + 12)) {
       player.y = platform.y - player.h;
       player.vy = 0;
       player.onGround = true;
@@ -1876,12 +1980,32 @@ function resolveVertical(state, player) {
 function supportingPlatform(state, player) {
   const feet = player.y + player.h;
   for (const platform of state.world.platforms) {
-    if (Math.abs(feet - platform.y) > 3) continue;
+    if (Math.abs(feet - platform.y) > 4) continue;
     if (player.x + player.w > platform.x + 4 && player.x < platform.x + platform.w - 4) {
       return platform;
     }
   }
   return null;
+}
+
+function updateMovingPlatforms(state, carryPlayer = true) {
+  const player = state.player;
+  const carrier = carryPlayer && player && player.onGround
+    ? supportingPlatform(state, player)
+    : null;
+
+  for (const platform of state.world.platforms) {
+    if (!platform.moving) continue;
+    const prevY = platform.y;
+    platform.prevY = prevY;
+    platform.y = platform.baseY + Math.sin(state.elapsed * platform.speed + platform.phase) * platform.ampY;
+    platform.dy = platform.y - prevY;
+  }
+
+  if (carrier && carrier.moving && carrier.dy) {
+    player.y += carrier.dy;
+    player.prevBottom = player.y + player.h;
+  }
 }
 
 function emitParticle(state, x, y, color, count, rng) {
@@ -2193,7 +2317,7 @@ function updatePlayer(state, dt, input, events, rng) {
 
   if (player.onGround) {
     const platform = supportingPlatform(state, player);
-    if (platform) {
+    if (platform && !platform.moving) {
       state.checkpoint.x = clamp(
         player.x,
         platform.x + 30,
@@ -2698,6 +2822,7 @@ export function step(state, dt, input = {}, rng = Math.random) {
 
   state.elapsed += dt;
 
+  updateMovingPlatforms(state, true);
   updatePlayer(state, dt, input, events, rng);
   if (state.status !== 'playing') {
     updateParticles(state, dt);
@@ -2801,6 +2926,7 @@ export function continueLevelWithHearts(state, heartsCount = 2) {
 // Animación suave para el menú: enemigos y monedas cobran vida sin colisiones.
 export function animateIdle(state, dt) {
   state.elapsed += dt;
+  updateMovingPlatforms(state, false);
   if (Math.abs(state.player.y + state.player.h - GROUND_Y) < 4) {
     state.player.onGround = true;
   }

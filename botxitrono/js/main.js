@@ -6,6 +6,7 @@ import {
   continueLevelWithHearts,
   createGameState,
   equipRanged,
+  getLevelAtmosphere,
   getMilestoneLevel,
   itemAvailable,
   nextLevel,
@@ -27,6 +28,7 @@ const hudLevel = $('hud-level');
 const hudCoins = $('hud-coins');
 const hudScore = $('hud-score');
 const hudHearts = $('hud-hearts');
+const hudAtmos = $('hud-atmos');
 const levelBanner = $('level-banner');
 const levelEyebrow = $('level-eyebrow');
 const levelName = $('level-name');
@@ -247,6 +249,12 @@ function setUiState(next) {
   syncMusic();
 }
 
+function formatAtmosLabel() {
+  const atmos = getLevelAtmosphere(game.level, game.elapsed || 0, game.world?.weather);
+  const dayIcon = atmos.isNight ? '🌙 Noche' : '🌞 Día';
+  return `${dayIcon} · ${atmos.weatherMeta.icon} ${atmos.weatherMeta.label}`;
+}
+
 function updateHud() {
   hudLevel.textContent = String(game.level);
   hudCoins.textContent = String(game.coins);
@@ -255,11 +263,15 @@ function updateHud() {
   const hearts = Math.max(0, Math.min(maxHearts, game.player.hearts));
   hudHearts.textContent = '❤'.repeat(hearts) + '♡'.repeat(Math.max(0, maxHearts - hearts));
   hudHearts.setAttribute('aria-label', `${hearts} de ${maxHearts} corazones`);
+  if (hudAtmos) {
+    const label = formatAtmosLabel();
+    if (hudAtmos.textContent !== label) hudAtmos.textContent = label;
+  }
 }
 
 function showLevelBanner() {
   const theme = THEMES[game.themeIndex] || THEMES[0];
-  levelEyebrow.textContent = `NIVEL ${game.level}`;
+  levelEyebrow.textContent = `NIVEL ${game.level} · ${formatAtmosLabel()}`;
   levelName.textContent = theme.nombre;
   levelMotto.textContent = theme.lema;
   levelBanner.classList.remove('hidden');

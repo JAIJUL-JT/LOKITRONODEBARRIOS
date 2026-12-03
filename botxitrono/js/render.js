@@ -7,6 +7,7 @@ import {
   LOGICAL_HEIGHT,
   PLAYER,
   THEMES,
+  getLevelAtmosphere,
 } from './core.js';
 
 function roundRect(ctx, x, y, w, h, r) {
@@ -44,35 +45,134 @@ function frac(value) {
   return value - Math.floor(value);
 }
 
-function drawSky(ctx, theme, width, time, reducedMotion) {
+function hexToRgb(hex) {
+  const clean = String(hex || '#000000').replace('#', '');
+  const full = clean.length === 3
+    ? clean.split('').map((c) => c + c).join('')
+    : clean.padEnd(6, '0').slice(0, 6);
+  const num = parseInt(full, 16);
+  return [(num >> 16) & 255, (num >> 8) & 255, num & 255];
+}
+
+function mixHex(hexA, hexB, t) {
+  const k = Math.max(0, Math.min(1, t));
+  const [r1, g1, b1] = hexToRgb(hexA);
+  const [r2, g2, b2] = hexToRgb(hexB);
+  const r = Math.round(r1 + (r2 - r1) * k);
+  const g = Math.round(g1 + (g2 - g1) * k);
+  const b = Math.round(b1 + (b2 - b1) * k);
+  return `rgb(${r}, ${g}, ${b})`;
+}
+
+function drawSky(ctx, theme, width, time, reducedMotion, atmos) {
+  const night = atmos ? atmos.nightFactor : 0;
+  const duskWeight = night < 0.5 ? night * 2 : (1 - night) * 2;
+  const dayTop = theme.sky[0];
+  const dayBottom = theme.sky[1];
+  const duskTop = '#5b3963';
+  const duskBottom = '#e88b62';
+  const nightTop = '#070c1c';
+  const nightBottom = '#162544';
+
+  let topColor = night < 0.5
+    ? mixHex(dayTop, duskTop, duskWeight * 0.85)
+    : mixHex(duskTop, nightTop, (night - 0.5) * 2);
+  let bottomColor = night < 0.5
+    ? mixHex(dayBottom, duskBottom, duskWeight * 0.85)
+    : mixHex(duskBottom, nightBottom, (night - 0.5) * 2);
+
+  if (atmos && (atmos.weather === 'sirimiri' || atmos.weather === 'niebla')) {
+    topColor = mixHex(topColor, '#4e5d6c', 0.34);
+    bottomColor = mixHex(bottomColor, '#8fa0af', 0.32);
+  } else if (atmos && atmos.weather === 'nieve') {
+    topColor = mixHex(topColor, '#7a8ea3', 0.25);
+    bottomColor = mixHex(bottomColor, '#cfdbe6', 0.25);
+  }
+
   const gradient = ctx.createLinearGradient(0, 0, 0, GROUND_Y);
-  gradient.addColorStop(0, theme.sky[0]);
-  gradient.addColorStop(1, theme.sky[1]);
+  gradient.addColorStop(0, topColor);
+  gradient.addColorStop(1, bottomColor);
   ctx.fillStyle = gradient;
   ctx.fillRect(0, 0, width, GROUND_Y);
 
-  // Sol / luna.
-  const sunX = width * 0.78;
-  const sunY = 132;
-  const sunR = 48;
-  const glow = ctx.createRadialGradient(sunX, sunY, sunR * 0.2, sunX, sunY, sunR * 2.8);
-  glow.addColorStop(0, 'rgba(255,255,255,0.85)');
-  glow.addColorStop(0.35, 'rgba(255,255,255,0.22)');
-  glow.addColorStop(1, 'rgba(255,255,255,0)');
-  ctx.fillStyle = glow;
-  ctx.beginPath();
-  ctx.arc(sunX, sunY, sunR * 2.8, 0, Math.PI * 2);
-  ctx.fill();
+  // Estrellas nocturnas parpadeantes.
+  if (night > 0.18) {
+    const starBaseAlpha = Math.min(1, (night - 0.18) / 0.55);
+    ctx.save();
+    for (let i = 0; i < 42; i += 1) {
+      const sx = frac(Math.sin(i * 19.37) * 43758.5453) * width;
+      const sy = 18 + frac(Math.sin(i * 73.13) * 19341.217) * (GROUND_Y * 0.55);
+      const twinkle = reducedMotion ? 0.8 : 0.45 + 0.55 * Math.sin(time * 2.4 + i * 1.7);
+      ctx.globalAlpha = starBaseAlpha * twinkle * 0.85;
+      ctx.fillStyle = i % 5 === 0 ? '#ffe7a3' : '#e8f1ff';
+      const r = i % 7 === 0 ? 2.1 : 1.3;
+      ctx.beginPath();
+      ctx.arc(sx, sy, r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.restore();
+  }
 
-  ctx.fillStyle = theme.sun;
-  ctx.beginPath();
-  ctx.arc(sunX, sunY, sunR, 0, Math.PI * 2);
-  ctx.fill();
+  // Sol de día.
+  if (night < 0.72) {
+    const sunAlpha = Math.max(0, 1 - night / 0.72);
+    const sunX = width * 0.78;
+    const sunY = 122 + night * 95;
+    const sunR = atmos && atmos.weather === 'sol' ? 52 : 46;
+    ctx.save();
+    ctx.globalAlpha = sunAlpha;
+    const glow = ctx.createRadialGradient(sunX, sunY, sunR * 0.2, sunX, sunY, sunR * 3.1);
+    glow.addColorStop(0, 'rgba(255,250,220,0.9)');
+    glow.addColorStop(0.35, 'rgba(255,224,140,0.28)');
+    glow.addColorStop(1, 'rgba(255,255,255,0)');
+    ctx.fillStyle = glow;
+    ctx.beginPath();
+    ctx.arc(sunX, sunY, sunR * 3.1, 0, Math.PI * 2);
+    ctx.fill();
 
-  // Nubes.
-  const drift = reducedMotion ? 0 : (time * 10) % (width + 320);
-  ctx.fillStyle = theme.cloud;
-  ctx.globalAlpha = 0.7;
+    ctx.fillStyle = theme.sun;
+    ctx.beginPath();
+    ctx.arc(sunX, sunY, sunR, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+  }
+
+  // Luna de noche.
+  if (night > 0.25) {
+    const moonAlpha = Math.min(1, (night - 0.25) / 0.45);
+    const moonX = width * 0.24;
+    const moonY = 112 + (1 - night) * 85;
+    const moonR = 38;
+    ctx.save();
+    ctx.globalAlpha = moonAlpha;
+    const moonGlow = ctx.createRadialGradient(moonX, moonY, moonR * 0.2, moonX, moonY, moonR * 2.8);
+    moonGlow.addColorStop(0, 'rgba(220, 236, 255, 0.65)');
+    moonGlow.addColorStop(0.45, 'rgba(165, 200, 255, 0.16)');
+    moonGlow.addColorStop(1, 'rgba(165, 200, 255, 0)');
+    ctx.fillStyle = moonGlow;
+    ctx.beginPath();
+    ctx.arc(moonX, moonY, moonR * 2.8, 0, Math.PI * 2);
+    ctx.fill();
+
+    ctx.fillStyle = '#edf4ff';
+    ctx.beginPath();
+    ctx.arc(moonX, moonY, moonR, 0, Math.PI * 2);
+    ctx.fill();
+
+    ctx.fillStyle = 'rgba(155, 175, 205, 0.35)';
+    ctx.beginPath();
+    ctx.arc(moonX - 11, moonY - 7, 7, 0, Math.PI * 2);
+    ctx.arc(moonX + 12, moonY + 9, 5, 0, Math.PI * 2);
+    ctx.arc(moonX - 4, moonY + 14, 4, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+  }
+
+  // Nubes (más veloces con viento y más tenues de noche).
+  const windFactor = atmos && atmos.weather === 'viento' ? 3.2 : 1;
+  const drift = reducedMotion ? 0 : (time * 10 * windFactor) % (width + 320);
+  ctx.fillStyle = night > 0.5 ? mixHex(theme.cloud, '#3e4e6e', 0.65) : theme.cloud;
+  ctx.globalAlpha = night > 0.5 ? 0.38 : 0.72;
   drawCloud(ctx, ((width * 0.12 + drift) % (width + 300)) - 150, 104, 1.05);
   drawCloud(ctx, ((width * 0.52 + drift * 0.6) % (width + 300)) - 150, 172, 0.8);
   drawCloud(ctx, ((width * 0.84 + drift * 0.85) % (width + 300)) - 150, 82, 0.62);
@@ -164,7 +264,7 @@ function drawCastleBand(ctx, color, parallax, cameraX, width, baseY) {
   }
 }
 
-function drawPine(ctx, x, baseY, w, h, color) {
+function drawPine(ctx, x, baseY, w, h, color, sway = 0, snowCap = false) {
   ctx.fillStyle = color;
   ctx.fillRect(x - 2, baseY - h * 0.22, 4, h * 0.22);
   const tiers = 3;
@@ -172,34 +272,132 @@ function drawPine(ctx, x, baseY, w, h, color) {
     const tierW = w * (1 - i * 0.22);
     const tierTop = baseY - h + (h * 0.62 * i) / tiers;
     const tierBase = tierTop + h * 0.42;
+    const topShift = sway * (1 - i * 0.24);
+    const baseShift = sway * (0.65 - i * 0.22);
     ctx.beginPath();
-    ctx.moveTo(x, tierTop);
-    ctx.lineTo(x - tierW / 2, tierBase);
-    ctx.lineTo(x + tierW / 2, tierBase);
+    ctx.moveTo(x + topShift, tierTop);
+    ctx.lineTo(x + baseShift - tierW / 2, tierBase);
+    ctx.lineTo(x + baseShift + tierW / 2, tierBase);
     ctx.closePath();
     ctx.fill();
+
+    if (snowCap) {
+      ctx.save();
+      ctx.fillStyle = 'rgba(240, 248, 255, 0.72)';
+      ctx.beginPath();
+      ctx.moveTo(x + topShift, tierTop);
+      ctx.lineTo(x + (topShift + baseShift) * 0.5 - tierW * 0.22, tierTop + h * 0.14);
+      ctx.lineTo(x + (topShift + baseShift) * 0.5 + tierW * 0.22, tierTop + h * 0.14);
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+    }
   }
 }
 
-function drawPineBand(ctx, color, parallax, cameraX, width, baseY) {
+function drawPineBand(ctx, color, parallax, cameraX, width, baseY, time, reducedMotion, windBoost, snowCap) {
   const period = 138;
   const offset = ((cameraX * parallax) % period + period) % period;
   for (let x = -offset - period; x < width + period; x += period) {
     const index = Math.round((x + offset) / period);
     const seed = frac(Math.sin(index * 78.233) * 43758.5453);
-    drawPine(ctx, x, baseY, 44 + seed * 24, 110 + seed * 90, color);
+    const sway = reducedMotion
+      ? 0
+      : Math.sin(time * (1.3 + windBoost * 1.4) + index * 1.3) * (3 + windBoost * 6);
+    drawPine(ctx, x, baseY, 44 + seed * 24, 110 + seed * 90, color, sway, snowCap);
   }
 }
 
-function drawBackground(ctx, theme, width, time, reducedMotion, cameraX) {
-  drawSky(ctx, theme, width, time, reducedMotion);
+function drawSwayingOak(ctx, tree, time, reducedMotion, windBoost, nightFactor, snowCap) {
+  const s = tree.scale || 1;
+  const trunkH = 56 * s;
+  const trunkW = 10 * s;
+  const sway = reducedMotion
+    ? 0
+    : Math.sin(time * (1.25 + windBoost * 1.6) + tree.seed) * (3.5 + windBoost * 7.5);
+  const topX = tree.x + sway * 0.45;
+  const topY = tree.y - trunkH;
+
+  const trunkColor = nightFactor > 0.5 ? '#2b1f19' : '#533927';
+  const leafDark = nightFactor > 0.5 ? '#1c3b28' : '#2f6037';
+  const leafMid = nightFactor > 0.5 ? '#274f35' : '#407b45';
+  const leafLight = nightFactor > 0.5 ? '#356644' : '#5b9a56';
+
+  ctx.fillStyle = trunkColor;
+  ctx.beginPath();
+  ctx.moveTo(tree.x - trunkW * 0.55, tree.y);
+  ctx.lineTo(topX - trunkW * 0.35, topY);
+  ctx.lineTo(topX + trunkW * 0.35, topY);
+  ctx.lineTo(tree.x + trunkW * 0.55, tree.y);
+  ctx.closePath();
+  ctx.fill();
+
+  const canopyX = tree.x + sway;
+  const canopyY = topY - 12 * s;
+  const puffs = [
+    { dx: -18 * s, dy: 6 * s, r: 22 * s, c: leafDark },
+    { dx: 18 * s, dy: 8 * s, r: 21 * s, c: leafDark },
+    { dx: 0, dy: -12 * s, r: 26 * s, c: leafMid },
+    { dx: -12 * s, dy: -4 * s, r: 20 * s, c: leafMid },
+    { dx: 12 * s, dy: -4 * s, r: 19 * s, c: leafLight },
+    { dx: 0, dy: -20 * s, r: 17 * s, c: leafLight },
+  ];
+  for (const puff of puffs) {
+    ctx.fillStyle = puff.c;
+    ctx.beginPath();
+    ctx.arc(canopyX + puff.dx, canopyY + puff.dy, puff.r, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  if (snowCap) {
+    ctx.fillStyle = 'rgba(242, 248, 255, 0.78)';
+    ctx.beginPath();
+    ctx.arc(canopyX, canopyY - 24 * s, 14 * s, Math.PI, Math.PI * 2);
+    ctx.arc(canopyX - 15 * s, canopyY - 6 * s, 11 * s, Math.PI, Math.PI * 2);
+    ctx.arc(canopyX + 15 * s, canopyY - 5 * s, 10 * s, Math.PI, Math.PI * 2);
+    ctx.fill();
+  }
+}
+
+function drawLandscapeTrees(ctx, trees, theme, minX, maxX, time, reducedMotion, atmos) {
+  if (!trees || !trees.length) return;
+  const windBoost = atmos && atmos.weather === 'viento' ? 1 : 0;
+  const night = atmos ? atmos.nightFactor : 0;
+  const snowCap = Boolean(atmos && atmos.weather === 'nieve');
+
+  for (const tree of trees) {
+    if (tree.x < minX - 70 || tree.x > maxX + 70) continue;
+    if (tree.kind === 'pine') {
+      const s = tree.scale || 1;
+      const sway = reducedMotion
+        ? 0
+        : Math.sin(time * (1.35 + windBoost * 1.6) + tree.seed) * (3.5 + windBoost * 7.5);
+      const pineColor = night > 0.5 ? '#1c3b2f' : mixHex(theme.near, '#2f5d42', 0.55);
+      drawPine(ctx, tree.x, tree.y, 46 * s, 104 * s, pineColor, sway, snowCap);
+    } else {
+      drawSwayingOak(ctx, tree, time, reducedMotion, windBoost, night, snowCap);
+    }
+  }
+}
+
+function drawBackground(ctx, theme, width, time, reducedMotion, cameraX, atmos) {
+  const windBoost = atmos && atmos.weather === 'viento' ? 1 : 0;
+  const snowCap = Boolean(atmos && atmos.weather === 'nieve');
+  const night = atmos ? atmos.nightFactor : 0;
+
+  drawSky(ctx, theme, width, time, reducedMotion, atmos);
 
   drawHillBand(ctx, theme.far, 470, 70, 420, 0.08, cameraX, width);
   drawCastleBand(ctx, theme.far, 0.14, cameraX, width, 588);
   drawHillBand(ctx, theme.mid, 560, 54, 300, 0.22, cameraX, width);
-  drawPineBand(ctx, theme.mid, 0.3, cameraX, width, 632);
+  drawPineBand(ctx, theme.mid, 0.3, cameraX, width, 632, time, reducedMotion, windBoost, snowCap);
   drawHillBand(ctx, theme.near, 640, 38, 210, 0.42, cameraX, width);
-  drawPineBand(ctx, theme.near, 0.52, cameraX, width, 676);
+  drawPineBand(ctx, theme.near, 0.52, cameraX, width, 676, time, reducedMotion, windBoost, snowCap);
+
+  if (night > 0.08) {
+    ctx.fillStyle = `rgba(6, 11, 26, ${(night * 0.46).toFixed(3)})`;
+    ctx.fillRect(0, 0, width, LOGICAL_HEIGHT);
+  }
 }
 
 function drawGrassTufts(ctx, platform, theme) {
@@ -233,12 +431,27 @@ function drawPlatform(ctx, platform, theme) {
     return;
   }
 
-  // Repisa de piedra flotante.
-  ctx.fillStyle = theme.stone;
+  if (platform.moving) {
+    const cx = platform.x + platform.w / 2;
+    const minY = platform.baseY - platform.ampY;
+    const maxY = platform.baseY + platform.ampY + platform.h;
+    ctx.save();
+    ctx.strokeStyle = 'rgba(242, 210, 122, 0.35)';
+    ctx.lineWidth = 2;
+    ctx.setLineDash([6, 6]);
+    ctx.beginPath();
+    ctx.moveTo(cx, minY);
+    ctx.lineTo(cx, maxY);
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  // Repisa de piedra flotante (o plataforma móvil vertical).
+  ctx.fillStyle = platform.moving ? '#4f6b7a' : theme.stone;
   roundRect(ctx, platform.x, platform.y, platform.w, platform.h, 9);
   ctx.fill();
 
-  ctx.fillStyle = theme.stoneTop;
+  ctx.fillStyle = platform.moving ? '#e8c468' : theme.stoneTop;
   roundRect(ctx, platform.x, platform.y, platform.w, 9, 6);
   ctx.fill();
 
@@ -249,6 +462,15 @@ function drawPlatform(ctx, platform, theme) {
     ctx.moveTo(gx, platform.y + 11);
     ctx.lineTo(gx, platform.y + platform.h - 4);
     ctx.stroke();
+  }
+
+  if (platform.moving) {
+    const cx = platform.x + platform.w / 2;
+    ctx.fillStyle = '#fff3c4';
+    ctx.font = 'bold 11px system-ui';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText('▲▼', cx, platform.y + platform.h * 0.68);
   }
 }
 
@@ -1944,22 +2166,155 @@ function drawParticles(ctx, particles) {
   ctx.globalAlpha = 1;
 }
 
+function drawWeatherOverlay(ctx, width, time, reducedMotion, atmos) {
+  if (!atmos) return;
+  const t = reducedMotion ? 0 : time;
+  const weather = atmos.weather;
+
+  if (weather === 'sol') {
+    if (atmos.nightFactor < 0.65) {
+      const sunAlpha = (1 - atmos.nightFactor / 0.65) * 0.16;
+      ctx.save();
+      const grad = ctx.createLinearGradient(width * 0.8, 0, width * 0.25, GROUND_Y);
+      grad.addColorStop(0, `rgba(255, 232, 150, ${sunAlpha.toFixed(3)})`);
+      grad.addColorStop(1, 'rgba(255, 232, 150, 0)');
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.moveTo(width * 0.65, 0);
+      ctx.lineTo(width, 0);
+      ctx.lineTo(width * 0.55, GROUND_Y);
+      ctx.lineTo(width * 0.10, GROUND_Y);
+      ctx.closePath();
+      ctx.fill();
+
+      ctx.fillStyle = `rgba(255, 240, 175, ${(sunAlpha * 2.2).toFixed(3)})`;
+      for (let i = 0; i < 22; i += 1) {
+        const seedX = frac(Math.sin(i * 41.7) * 9123.4);
+        const seedY = frac(Math.sin(i * 17.3) * 5321.8);
+        const px = ((seedX * width + t * (10 + (i % 4) * 4)) % (width + 40)) - 20;
+        const py = 70 + seedY * (GROUND_Y - 120) + Math.sin(t * 1.4 + i) * 14;
+        ctx.beginPath();
+        ctx.arc(px, py, 1.5 + (i % 3) * 0.7, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.restore();
+    }
+    return;
+  }
+
+  if (weather === 'sirimiri') {
+    ctx.save();
+    ctx.strokeStyle = atmos.isNight ? 'rgba(175, 210, 255, 0.34)' : 'rgba(215, 238, 255, 0.44)';
+    ctx.lineWidth = 1.2;
+    for (let i = 0; i < 135; i += 1) {
+      const seedX = frac(Math.sin(i * 12.9898) * 43758.5453);
+      const seedY = frac(Math.sin(i * 78.233) * 24634.6345);
+      const speed = 460 + (i % 5) * 45;
+      const rx = ((seedX * width - t * 95) % (width + 80) + width + 80) % (width + 80) - 40;
+      const ry = ((seedY * LOGICAL_HEIGHT + t * speed) % (LOGICAL_HEIGHT + 40)) - 20;
+      const len = 10 + (i % 3) * 4;
+      ctx.beginPath();
+      ctx.moveTo(rx, ry);
+      ctx.lineTo(rx - 3.5, ry + len);
+      ctx.stroke();
+    }
+    ctx.restore();
+    return;
+  }
+
+  if (weather === 'nieve') {
+    ctx.save();
+    for (let i = 0; i < 95; i += 1) {
+      const seedX = frac(Math.sin(i * 31.17) * 43758.5453);
+      const seedY = frac(Math.sin(i * 91.73) * 12983.123);
+      const speed = 48 + (i % 4) * 18;
+      const flutter = Math.sin(t * 2.1 + i * 1.4) * 18;
+      const sx = ((seedX * width + flutter + t * 14) % (width + 40) + width + 40) % (width + 40) - 20;
+      const sy = ((seedY * LOGICAL_HEIGHT + t * speed) % (LOGICAL_HEIGHT + 20)) - 10;
+      const r = 1.6 + (i % 3) * 1.1;
+      ctx.globalAlpha = 0.55 + (i % 3) * 0.14;
+      ctx.fillStyle = '#f2f8ff';
+      ctx.beginPath();
+      ctx.arc(sx, sy, r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.restore();
+    return;
+  }
+
+  if (weather === 'niebla') {
+    ctx.save();
+    for (let b = 0; b < 4; b += 1) {
+      const bandY = 230 + b * 125;
+      const shift = Math.sin(t * (0.25 + b * 0.08) + b * 2) * 60;
+      const alpha = 0.14 + b * 0.04;
+      const grad = ctx.createLinearGradient(0, bandY - 90, 0, bandY + 110);
+      grad.addColorStop(0, 'rgba(218, 228, 238, 0)');
+      grad.addColorStop(0.5, `rgba(220, 232, 242, ${alpha.toFixed(3)})`);
+      grad.addColorStop(1, 'rgba(218, 228, 238, 0)');
+      ctx.fillStyle = grad;
+      ctx.fillRect(-40 + shift, bandY - 90, width + 80, 200);
+    }
+    ctx.fillStyle = 'rgba(215, 226, 236, 0.14)';
+    ctx.fillRect(0, 0, width, LOGICAL_HEIGHT);
+    ctx.restore();
+    return;
+  }
+
+  if (weather === 'viento') {
+    ctx.save();
+    // Ráfagas de viento.
+    ctx.strokeStyle = 'rgba(232, 244, 255, 0.28)';
+    ctx.lineWidth = 1.8;
+    for (let i = 0; i < 12; i += 1) {
+      const seedY = frac(Math.sin(i * 45.1) * 8765.4);
+      const speed = 340 + (i % 4) * 80;
+      const wx = ((i * 170 + t * speed) % (width + 260)) - 180;
+      const wy = 90 + seedY * (GROUND_Y - 120);
+      const wlen = 70 + (i % 3) * 35;
+      ctx.beginPath();
+      ctx.moveTo(wx, wy);
+      ctx.quadraticCurveTo(wx + wlen * 0.5, wy - 7, wx + wlen, wy + 2);
+      ctx.stroke();
+    }
+    // Hojas arrastradas por el viento.
+    for (let i = 0; i < 24; i += 1) {
+      const seedX = frac(Math.sin(i * 23.4) * 51923.2);
+      const seedY = frac(Math.sin(i * 61.8) * 19384.7);
+      const lx = ((seedX * width + t * (220 + (i % 5) * 35)) % (width + 80)) - 40;
+      const ly = 110 + seedY * (GROUND_Y - 90) + Math.sin(t * 4.5 + i) * 20;
+      ctx.save();
+      ctx.translate(lx, ly);
+      ctx.rotate(t * 4 + i);
+      ctx.fillStyle = i % 3 === 0 ? '#d98a3c' : '#6ea854';
+      ctx.beginPath();
+      ctx.ellipse(0, 0, 5, 2.5, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+    ctx.restore();
+  }
+}
+
 export function render(ctx, state, view, time, options = {}) {
   const { reducedMotion = false, dimmed = false } = options;
   const width = view.logicalWidth;
   const theme = THEMES[state.themeIndex] || THEMES[0];
   const cameraX = state.cameraX || 0;
+  const atmos = getLevelAtmosphere(state.level, state.elapsed || 0, state.world?.weather);
 
   ctx.setTransform(view.dpr * view.scale, 0, 0, view.dpr * view.scale, 0, 0);
   ctx.clearRect(0, 0, width, LOGICAL_HEIGHT);
 
-  drawBackground(ctx, theme, width, time, reducedMotion, cameraX);
+  drawBackground(ctx, theme, width, time, reducedMotion, cameraX, atmos);
 
   ctx.save();
   ctx.translate(-cameraX, 0);
 
   const minX = cameraX - 80;
   const maxX = cameraX + width + 80;
+
+  drawLandscapeTrees(ctx, state.world.trees, theme, minX, maxX, time, reducedMotion, atmos);
 
   for (const platform of state.world.platforms) {
     if (platform.x + platform.w < minX || platform.x > maxX) continue;
@@ -2000,6 +2355,13 @@ export function render(ctx, state, view, time, options = {}) {
   drawParticles(ctx, state.particles);
 
   ctx.restore();
+
+  if (atmos.nightFactor > 0.15) {
+    ctx.fillStyle = `rgba(6, 12, 28, ${(atmos.nightFactor * 0.22).toFixed(3)})`;
+    ctx.fillRect(0, 0, width, LOGICAL_HEIGHT);
+  }
+
+  drawWeatherOverlay(ctx, width, time, reducedMotion, atmos);
 
   if (dimmed) {
     ctx.fillStyle = 'rgba(6, 8, 14, 0.6)';

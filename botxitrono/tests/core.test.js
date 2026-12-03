@@ -2,17 +2,23 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 
 import {
+  DAY_NIGHT_CYCLE_DURATION,
   ENEMY_DEFS,
   GROUND_Y,
   MAX_JUMP_DISTANCE,
+  MONSTER_PROGRESSION,
   PLAYER,
   THEMES,
+  WEATHER_TYPES,
   animateIdle,
   clamp,
   createGameState,
   createLevel,
   enemyHitbox,
   finalScore,
+  getDayNightCycle,
+  getUnlockedMonsters,
+  getWeatherForLevel,
   nextLevel,
   playerHitbox,
   rectsOverlap,
@@ -524,4 +530,83 @@ test('culebra ígnea daña si se intenta aplastar por espinas', () => {
   const events = step(state, 1 / 60, {}, seededRng(20));
   assert.equal(snake.alive, true);
   assert.equal(state.player.hearts, PLAYER.maxHearts - 1);
+});
+
+test('los niveles tienen desniveles (subidas y bajadas) y árboles en el paisaje', () => {
+  const world = createLevel(3, seededRng(303));
+  const ground = world.platforms.filter((p) => p.type === 'ground');
+  const heights = new Set(ground.map((p) => p.y));
+  assert.ok(heights.size >= 3, 'debe haber varios desniveles en el trayecto');
+  assert.ok(heights.has(GROUND_Y), 'inicio y meta deben conservar altura base');
+  assert.ok(ground.some((p) => p.y < GROUND_Y), 'debe haber subidas respecto a GROUND_Y');
+  assert.ok(ground.some((p) => p.y > GROUND_Y), 'debe haber bajadas respecto a GROUND_Y');
+  assert.ok(Array.isArray(world.trees) && world.trees.length > 0, 'debe haber árboles en el paisaje');
+});
+
+test('las plataformas móviles suben y bajan y transportan a la heroína', () => {
+  const state = quietState();
+  const plat = {
+    x: state.player.x - 20,
+    y: GROUND_Y - 120,
+    baseY: GROUND_Y - 120,
+    prevY: GROUND_Y - 120,
+    dy: 0,
+    w: 120,
+    h: 26,
+    type: 'ledge',
+    moving: true,
+    ampY: 50,
+    speed: 2,
+    phase: 0,
+  };
+  state.world.platforms.push(plat);
+  state.player.y = plat.y - state.player.h;
+  state.player.vy = 0;
+  state.player.onGround = true;
+
+  for (let i = 0; i < 30; i += 1) {
+    step(state, 1 / 60, {}, seededRng(40 + i));
+  }
+
+  assert.notEqual(plat.y, plat.baseY, 'la plataforma móvil debe desplazarse verticalmente');
+  assert.ok(
+    Math.abs(state.player.y + state.player.h - plat.y) <= 2,
+    'la heroína debe permanecer apoyada sobre la plataforma móvil al subir y bajar'
+  );
+  assert.equal(state.player.onGround, true);
+});
+
+test('los monstruos se incorporan progresivamente nivel a nivel', () => {
+  assert.deepEqual(getUnlockedMonsters(1), ['goblin']);
+  assert.deepEqual(getUnlockedMonsters(2), ['goblin', 'worm']);
+  assert.equal(getUnlockedMonsters(MONSTER_PROGRESSION.length).length, Object.keys(ENEMY_DEFS).length);
+
+  for (let level = 1; level <= 6; level += 1) {
+    const allowed = new Set(getUnlockedMonsters(level));
+    const world = createLevel(level, seededRng(500 + level));
+    for (const enemy of world.enemies) {
+      assert.ok(allowed.has(enemy.type), `enemigo ${enemy.type} no debe aparecer en nivel ${level}`);
+    }
+    const debut = MONSTER_PROGRESSION.find((m) => m.level === level);
+    assert.ok(
+      world.enemies.some((e) => e.type === debut.type),
+      `el nuevo monstruo ${debut.type} debe debutar en el nivel ${level}`
+    );
+  }
+});
+
+test('alterna ciclos de día/noche y climas (sol, sirimiri, niebla, viento, nieve)', () => {
+  const seen = [];
+  for (let level = 1; level <= WEATHER_TYPES.length; level += 1) {
+    seen.push(getWeatherForLevel(level));
+  }
+  assert.deepEqual(new Set(seen), new Set(WEATHER_TYPES));
+
+  const lvl1Start = getDayNightCycle(1, 0);
+  const lvl2Start = getDayNightCycle(2, 0);
+  assert.equal(lvl1Start.isNight, false, 'nivel 1 arranca de día');
+  assert.equal(lvl2Start.isNight, true, 'nivel 2 arranca de noche');
+
+  const lvl1MidNight = getDayNightCycle(1, DAY_NIGHT_CYCLE_DURATION / 2);
+  assert.equal(lvl1MidNight.isNight, true, 'el ciclo avanza de día a noche con el tiempo');
 });

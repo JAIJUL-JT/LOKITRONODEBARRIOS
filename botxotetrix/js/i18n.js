@@ -141,11 +141,14 @@
         recorrer(document.body, eu ? traducirTexto : restaurarTexto, eu ? traducirAtributos : restaurarAtributos);
     }
 
-    function setIdioma(lang) {
+    function setIdioma(lang, opciones = {}) {
         idiomaActual = IDIOMAS.includes(lang) ? lang : 'es';
         try { localStorage.setItem(STORAGE_KEY, idiomaActual); } catch (_) { /* ignore */ }
         actualizarControl();
         aplicar();
+        if (!opciones.desdePadre && window.parent && window.parent !== window) {
+            try { window.parent.postMessage({ type: 'lokitrono-idioma', idioma: idiomaActual }, window.location.origin); } catch (_) {}
+        }
     }
 
     const observador = new MutationObserver((mutaciones) => {
@@ -171,8 +174,23 @@
         const select = document.getElementById('selector-idioma');
         if (select && !select.dataset.i18nBound) {
             select.dataset.i18nBound = '1';
-            select.addEventListener('change', () => setIdioma(select.value));
+            const manejarCambio = () => {
+                if (select.value !== idiomaActual) setIdioma(select.value);
+            };
+            select.addEventListener('change', manejarCambio);
+            select.addEventListener('input', manejarCambio);
         }
+        window.addEventListener('storage', (ev) => {
+            if (ev.key === STORAGE_KEY && IDIOMAS.includes(ev.newValue) && ev.newValue !== idiomaActual) {
+                setIdioma(ev.newValue, { desdePadre: true });
+            }
+        });
+        window.addEventListener('message', (ev) => {
+            if (ev.origin !== window.location.origin) return;
+            if (ev.data && ev.data.type === 'lokitrono-idioma' && IDIOMAS.includes(ev.data.idioma) && ev.data.idioma !== idiomaActual) {
+                setIdioma(ev.data.idioma, { desdePadre: true });
+            }
+        });
     }
 
     window.IdiomaLokitrono = {

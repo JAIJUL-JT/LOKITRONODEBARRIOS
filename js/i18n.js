@@ -953,7 +953,18 @@
         'en tu Pasaporte Real para ese barrio. Cada barrio o evento distinto suma un sello nuevo a tu colección.': 'zure Errege Pasaportean auzo horretarako. Auzo edo ekitaldi bakoitzak zigilu berri bat gehitzen dio zure bildumari.',
         'Representantes oficiales del Lokitrono por cada reino barrial, agrupados por barrio (Lokitronistas y Ayudantes de Barrio). En este Consejo figuran también los': 'LokiTronoko ordezkari ofizialak auzo-erresuma bakoitzeko, auzoka bilduta (Lokitronistak eta Auzoko Laguntzaileak). Kontseilu honetan hauek ere badaude:',
         '600123456, Maestre Jon, jugador, Casco Viejo, jon@feudo.es': '600123456, Maisua Jon, jokalaria, Alde Zaharra, jon@feudo.es',
-        '(excepto Forastero), y borra todas las cuentas salvo las de': '(Kanpotarra izan ezik), eta kontu guztiak ezabatzen ditu honako hauek izan ezik'
+        '(excepto Forastero), y borra todas las cuentas salvo las de': '(Kanpotarra izan ezik), eta kontu guztiak ezabatzen ditu honako hauek izan ezik',
+        '«Cinco barrios, las más nobles tabernas de la Villa y un sólo Trono, cata, juzga y encumbra a tu barrio como Campeón Supremo»': '«Bost auzo, Hiribilduko tabernarik nobleenak eta Trono bakarra; dastatu, epaitu eta goratu zure auzoa Txapeldun Goren gisa»',
+        '🛡️ Jainvs – La bella y más audaz Dama del Botxo.': '🛡️ Jainvs – Botxoko damarik ederrena eta ausartena.',
+        '🗺️ Los 40 Barrios del Mapa y su Descripción:': '🗺️ Mapako 40 Auzoak eta haien Deskribapena:',
+        '⏸️ Pausar Himno Lokitrono': '⏸️ Pausatu LokiTrono ereserkia',
+        '⏸️ Pausar Canción del Juego': '⏸️ Pausatu Jokoaren abestia',
+        '⏸️ Pausar LokiTrono TX': '⏸️ Pausatu LokiTrono TX',
+        '💾 Copia de Seguridad': '💾 Segurtasun-kopia',
+        '🗺️ Incluir catálogo geográfico completo (ciudades, barrios y códigos postales)': '🗺️ Katalogo geografiko osoa sartu (hiriak, auzoak eta posta-kodeak)',
+        '💾 Generar Copia Completa': '💾 Sortu Kopia Osoa',
+        '⬇️ Descargar copia en dispositivo (.json)': '⬇️ Deskargatu kopia gailuan (.json)',
+        '📂 Restaurar desde Backup': '📂 Berreskuratu Babeskopiatik'
     };
 
     const normalizar = (texto) => String(texto == null ? '' : texto).replace(/\s+/g, ' ').trim();
@@ -1069,11 +1080,23 @@
         document.documentElement.setAttribute('lang', idiomaActual);
     }
 
-    function setIdioma(lang) {
+    function sincronizarIframes() {
+        if (typeof document.querySelectorAll !== 'function') return;
+        document.querySelectorAll('#botxitrono-iframe, #trivial-iframe, #botxotetrix-iframe').forEach((iframe) => {
+            try {
+                if (iframe.contentWindow && iframe.src && iframe.src !== 'about:blank') {
+                    iframe.contentWindow.postMessage({ type: 'lokitrono-idioma', idioma: idiomaActual }, window.location.origin);
+                }
+            } catch (_) { /* ignore */ }
+        });
+    }
+
+    function setIdioma(lang, opciones = {}) {
         idiomaActual = IDIOMAS.includes(lang) ? lang : 'es';
         try { localStorage.setItem(STORAGE_KEY, idiomaActual); } catch (_) { /* ignore */ }
         actualizarControl();
         aplicarIdioma();
+        if (!opciones.desdeIframe) sincronizarIframes();
         try {
             window.dispatchEvent(new CustomEvent('idioma-cambiado', { detail: { idioma: idiomaActual } }));
         } catch (_) { /* ignore */ }
@@ -1127,8 +1150,23 @@
         const select = document.getElementById('selector-idioma');
         if (select && !select.dataset.i18nBound) {
             select.dataset.i18nBound = '1';
-            select.addEventListener('change', () => setIdioma(select.value));
+            const manejarCambio = () => {
+                if (select.value !== idiomaActual) setIdioma(select.value);
+            };
+            select.addEventListener('change', manejarCambio);
+            select.addEventListener('input', manejarCambio);
         }
+        window.addEventListener('storage', (ev) => {
+            if (ev.key === STORAGE_KEY && IDIOMAS.includes(ev.newValue) && ev.newValue !== idiomaActual) {
+                setIdioma(ev.newValue, { desdeIframe: true });
+            }
+        });
+        window.addEventListener('message', (ev) => {
+            if (ev.origin !== window.location.origin) return;
+            if (ev.data && ev.data.type === 'lokitrono-idioma' && IDIOMAS.includes(ev.data.idioma) && ev.data.idioma !== idiomaActual) {
+                setIdioma(ev.data.idioma, { desdeIframe: true });
+            }
+        });
     }
 
     window.IdiomaLokitrono = {

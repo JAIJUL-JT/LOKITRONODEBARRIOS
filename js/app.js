@@ -854,6 +854,11 @@ window.abrirMenuHamburguesa = abrirMenuHamburguesa;
 window.cerrarMenuHamburguesa = cerrarMenuHamburguesa;
 window.renderMenuHamburguesa = renderMenuHamburguesa;
 
+window.addEventListener('idioma-cambiado', function () {
+    if (typeof renderMenuHamburguesa === 'function') renderMenuHamburguesa();
+    if (typeof actualizarIndicadoresSubpestanasExtras === 'function') actualizarIndicadoresSubpestanasExtras();
+});
+
 
 /* ============================================================
    WIDGET DE USUARIO (ESQUINA SUPERIOR DERECHA)
@@ -1925,49 +1930,363 @@ function exportarRepositorioCSV() {
     URL.revokeObjectURL(url);
 }
 
-function guardarCopiaSeguridad() {
-    // Recopilamos el estado actual del juego
-    const votos = typeof getVotosDelAmbito === 'function'
-        ? getVotosDelAmbito()
-        : JSON.parse(localStorage.getItem(STORAGE_KEYS.repositorioVotos) || '[]');
-    const config = JSON.parse(localStorage.getItem(STORAGE_KEYS.configuracion) || '{}');
-    const datos = {
-        timestamp: new Date().toISOString(),
-        votos: Array.isArray(votos) ? votos : [],
-        config: config || {}
+let ultimoBackupGenerado = null;
+
+function _recopilarLocalStorageBackup() {
+    const almacen = {};
+    try {
+        for (let i = 0; i < localStorage.length; i += 1) {
+            const k = localStorage.key(i);
+            if (!k || k.startsWith('lokitrono_backup_')) continue;
+            const raw = localStorage.getItem(k);
+            try {
+                almacen[k] = JSON.parse(raw);
+            } catch (_) {
+                almacen[k] = raw;
+            }
+        }
+    } catch (_) {}
+    return almacen;
+}
+
+async function _exportarSupabaseBackupParcial(client, usuario) {
+    const tablas = {};
+    const conteos = {};
+    const errores = [];
+
+    const registrar = (nombre, filas) => {
+        const lista = Array.isArray(filas) ? filas : (filas ? [filas] : []);
+        tablas[nombre] = lista;
+        conteos[nombre] = lista.length;
     };
-    const nombre = 'lokitrono_backup_' + new Date().toISOString().replace(/[:.]/g, '-') + '.json';
-    localStorage.setItem(nombre, JSON.stringify(datos));
-    // Mostrar resumén en la UI
+
+    const tareas = [
+        ['votos_evento', () => client.rpc('listar_votos_lokitrono')],
+        ['casas', () => client.from('casas').select('*')],
+        ['eventos', () => client.from('eventos').select('*')],
+        ['blog_posts', () => client.from('blog_posts').select('*')],
+        ['piezas_puzzle', () => client.from('piezas_puzzle').select('*')],
+        ['locales_promocion', () => client.from('locales_promocion').select('*')],
+        ['estado_juego', () => client.rpc('estado_juego_actual')],
+        ['config_gala_final', () => client.rpc('gala_final_config_actual')],
+        ['orden_sorteo_barrios', () => client.rpc('obtener_orden_sorteo_barrios')]
+    ];
+    if (usuario && usuario.token) {
+        tareas.push(['authorized_users', () => client.rpc('listar_usuarios_por_token', { p_token: usuario.token })]);
+    }
+
+    await Promise.all(tareas.map(async ([nombre, fn]) => {
+        try {
+            const { data, error } = await fn();
+            if (error) throw error;
+            registrar(nombre, data);
+        } catch (err) {
+            errores.push(`${nombre}: ${err?.message || err}`);
+        }
+    }));
+
+    const totalTablas = Object.keys(tablas).length;
+    const totalFilas = Object.values(conteos).reduce((acc, n) => acc + (Number(n) || 0), 0);
+    return {
+        modo: 'respaldo_parcial_cliente',
+        generado_en: new Date().toISOString(),
+        total_tablas: totalTablas,
+        total_filas: totalFilas,
+        conteos,
+        tablas,
+        errores
+    };
+}
+
+function _descargarArchivoJson(nombreArchivo, contenidoJson) {
+    const blob = new Blob([contenidoJson], { type: 'application/json;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = nombreArchivo;
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    setTimeout(() => URL.revokeObjectURL(url), 1500);
+    return blob.size;
+}
+
+function descargarCopiaSeguridad(nombreLocalStorage) {
+    let nombre = '';
+    let json = '';
+
+    if (nombreLocalStorage) {
+        const raw = localStorage.getItem(nombreLocalStorage);
+        if (!raw) {
+            alert('❌ No se encontró la copia solicitada en este navegador.');
+            return false;
+        }
+        nombre = nombreLocalStorage.endsWith('.json') ? nombreLocalStorage : `${nombreLocalStorage}.json`;
+        json = raw;
+    } else if (ultimoBackupGenerado && ultimoBackupGenerado.json) {
+        nombre = ultimoBackupGenerado.nombre;
+        json = ultimoBackupGenerado.json;
+    } else {
+        const claves = [];
+        for (let i = 0; i < localStorage.length; i += 1) {
+            const k = localStorage.key(i);
+            if (k && k.startsWith('lokitrono_backup_')) claves.push(k);
+        }
+        claves.sort();
+        const ultima = claves[claves.length - 1];
+        if (!ultima) {
+            alert('ℹ️ Primero genera una copia de seguridad con «Generar Copia Completa».');
+            return false;
+        }
+        nombre = ultima.endsWith('.json') ? ultima : `${ultima}.json`;
+        json = localStorage.getItem(ultima) || '';
+    }
+
+    if (!json) {
+        alert('❌ La copia de seguridad está vacía.');
+        return false;
+    }
+
+    _descargarArchivoJson(nombre, json);
+    return true;
+}
+
+async function guardarCopiaSeguridad() {
+    const usuario = getCurrentUser();
+    if (!usuario || !esRolMaster(usuario.role)) {
+        alert('Acceso restringido: solo el rol Master puede generar copias de seguridad completas.');
+        return;
+    }
+
+    const badge = document.getElementById('badge-estado-backup');
+    const btnGenerar = document.getElementById('btn-generar-backup');
+    const btnDescargar = document.getElementById('btn-descargar-backup');
+    const contenido = document.getElementById('contenido-backup');
+    const chkGeo = document.getElementById('chk-backup-incluir-geografia');
+    const incluirGeografia = chkGeo ? Boolean(chkGeo.checked) : true;
+
+    if (badge) {
+        badge.textContent = '⏳ Generando...';
+        badge.style.background = '#38bdf8';
+    }
+    if (btnGenerar) btnGenerar.disabled = true;
+
+    try {
+        const votosMemoria = typeof getVotosDelAmbito === 'function'
+            ? getVotosDelAmbito()
+            : JSON.parse(localStorage.getItem(STORAGE_KEYS.repositorioVotos) || '[]');
+        const localStorageData = _recopilarLocalStorageBackup();
+
+        let baseDatos = null;
+        let notaRpc = '';
+        const client = typeof getSupabaseBarriosClient === 'function' ? getSupabaseBarriosClient() : null;
+
+        if (client && usuario.token) {
+            try {
+                const { data, error } = await client.rpc('exportar_backup_completo_master', {
+                    p_token: usuario.token,
+                    p_incluir_geografia: incluirGeografia
+                });
+                if (error) throw error;
+                if (data && data.tablas) {
+                    baseDatos = { modo: 'completo_rpc_master', ...data };
+                }
+            } catch (rpcErr) {
+                notaRpc = rpcErr?.message || String(rpcErr);
+                baseDatos = await _exportarSupabaseBackupParcial(client, usuario);
+                baseDatos.nota_rpc = notaRpc;
+            }
+        } else if (client) {
+            baseDatos = await _exportarSupabaseBackupParcial(client, usuario);
+            baseDatos.nota_rpc = 'Sesión sin token para RPC completa; exportadas tablas accesibles.';
+        } else {
+            baseDatos = {
+                modo: 'solo_local',
+                total_tablas: 0,
+                total_filas: 0,
+                conteos: {},
+                tablas: {},
+                nota_rpc: 'Cliente de Supabase no disponible.'
+            };
+        }
+
+        const ahora = new Date();
+        const timestamp = ahora.toISOString();
+        const nombre = `lokitrono_backup_completo_${timestamp.replace(/[:.]/g, '-')}.json`;
+        const datos = {
+            formato: 'lokitrono-backup-v2',
+            timestamp,
+            generado_por: {
+                id: usuario.id || null,
+                name: usuario.name || 'Master',
+                role: usuario.role || 'master'
+            },
+            incluye_geografia: incluirGeografia,
+            votos: Array.isArray(votosMemoria) ? votosMemoria : [],
+            estado_memoria: {
+                votos_count: Array.isArray(votosMemoria) ? votosMemoria.length : 0,
+                casas: typeof casasCache !== 'undefined' ? casasCache : [],
+                eventos: typeof getEventos === 'function' ? getEventos() : [],
+                estado_juego: typeof estadoJuegoDetalle !== 'undefined' ? estadoJuegoDetalle : null,
+                gala_final: typeof getGalaFinalConfig === 'function' ? getGalaFinalConfig() : null
+            },
+            local_storage: localStorageData,
+            base_datos_supabase: baseDatos
+        };
+
+        const json = JSON.stringify(datos, null, 2);
+        const bytes = new Blob([json]).size;
+        ultimoBackupGenerado = { nombre, datos, json, bytes };
+
+        // Guardar copia ligera en localStorage sin exceder su cuota (~5 MB)
+        let guardadoLocal = false;
+        try {
+            if (json.length <= 1500000) {
+                localStorage.setItem(nombre, json);
+                guardadoLocal = true;
+            } else {
+                const compacto = {
+                    ...datos,
+                    nota_local: 'Copia completa descargada como archivo .json; copia local almacenada sin catálogo geográfico.',
+                    base_datos_supabase: {
+                        ...baseDatos,
+                        tablas: Object.fromEntries(
+                            Object.entries(baseDatos?.tablas || {}).filter(([t]) =>
+                                !['comunidades', 'provincias', 'ciudades', 'distritos', 'barrios', 'codigos_postales', 'codigo_postal_ciudad'].includes(t)
+                            )
+                        )
+                    }
+                };
+                localStorage.setItem(nombre, JSON.stringify(compacto));
+                guardadoLocal = true;
+            }
+        } catch (_) {
+            guardadoLocal = false;
+        }
+
+        if (btnDescargar) btnDescargar.style.display = 'inline-block';
+        if (badge) {
+            badge.textContent = '✅ Generada';
+            badge.style.background = '#22c55e';
+        }
+
+        const totalTablas = Number(baseDatos?.total_tablas || 0);
+        const totalFilas = Number(baseDatos?.total_filas || 0);
+        const totalClavesLs = Object.keys(localStorageData).length;
+        const tamanoTexto = bytes >= 1024 * 1024
+            ? `${(bytes / (1024 * 1024)).toFixed(2)} MB`
+            : `${Math.max(1, Math.round(bytes / 1024))} KB`;
+
+        if (contenido) {
+            const filasDetalle = Object.entries(baseDatos?.conteos || {})
+                .map(([tabla, count]) => `<li><code>${escaparHTML(tabla)}</code>: ${Number(count || 0)} registros</li>`)
+                .join('');
+            contenido.innerHTML = `
+                <div style="background: rgba(2, 6, 23, 0.75); border: 1px solid rgba(212, 175, 55, 0.35); border-radius: 8px; padding: 14px; font-size: 0.85rem; color: #e2e8f0;">
+                    <p style="margin: 0 0 6px;">✅ <strong>Copia generada:</strong> <code>${escaparHTML(nombre)}</code> (${tamanoTexto})</p>
+                    <p style="margin: 0 0 6px;">🗄️ <strong>Base de datos (${escaparHTML(baseDatos?.modo || 'local')}):</strong> ${totalTablas} tablas · ${totalFilas.toLocaleString('es-ES')} filas</p>
+                    <p style="margin: 0 0 10px;">💾 <strong>Almacenamiento local:</strong> ${totalClavesLs} claves · <strong>Votos en memoria:</strong> ${datos.votos.length}${guardadoLocal ? ' · Guardada también en el navegador' : ''}</p>
+                    ${baseDatos?.nota_rpc ? `<p style="margin: 0 0 10px; color: #fde68a;">⚠️ Aviso BD: ${escaparHTML(baseDatos.nota_rpc)}</p>` : ''}
+                    <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 8px;">
+                        <button type="button" onclick="descargarCopiaSeguridad()" class="btn-cuervo" style="background: #166534; padding: 8px 14px; font-size: 0.84rem;">
+                            ⬇️ Descargar en este dispositivo (.json)
+                        </button>
+                    </div>
+                    ${filasDetalle ? `<details style="margin-top: 8px;"><summary style="cursor: pointer; color: #fde68a;">Ver detalle de las ${totalTablas} tablas incluidas</summary><ul style="margin: 8px 0 0; padding-left: 20px; max-height: 220px; overflow-y: auto;">${filasDetalle}</ul></details>` : ''}
+                </div>
+            `;
+        }
+
+        // Disparar descarga automática en el dispositivo
+        descargarCopiaSeguridad();
+    } catch (error) {
+        if (badge) {
+            badge.textContent = '❌ Error';
+            badge.style.background = '#ef4444';
+        }
+        alert('❌ Error al generar la copia de seguridad: ' + (error?.message || error));
+    } finally {
+        if (btnGenerar) btnGenerar.disabled = false;
+    }
+}
+
+function _aplicarDatosBackupLocal(datos) {
+    if (!datos || typeof datos !== 'object') {
+        alert('❌ El archivo de copia de seguridad no tiene un formato JSON válido.');
+        return;
+    }
+    const clavesLs = datos.local_storage && typeof datos.local_storage === 'object'
+        ? Object.keys(datos.local_storage)
+        : [];
+    const totalTablas = Number(datos.base_datos_supabase?.total_tablas || 0);
+    const totalFilas = Number(datos.base_datos_supabase?.total_filas || 0);
+    const resumen = [
+        datos.timestamp ? `Fecha: ${datos.timestamp}` : null,
+        clavesLs.length ? `Claves locales: ${clavesLs.length}` : null,
+        totalTablas ? `Tablas BD incluidas en el archivo: ${totalTablas} (${totalFilas} filas)` : null
+    ].filter(Boolean).join('\n');
+
+    if (!confirm(`¿Restaurar la configuración y datos locales desde este backup?\n\n${resumen}\n\n(Nota: las tablas del servidor en Supabase no se sobrescriben automáticamente por seguridad.)`)) {
+        return;
+    }
+
+    let restauradas = 0;
+    clavesLs.forEach((k) => {
+        if (!k || k === STORAGE_KEYS.usuarioActual || k.startsWith('lokitrono_backup_')) return;
+        try {
+            const val = datos.local_storage[k];
+            localStorage.setItem(k, typeof val === 'string' ? val : JSON.stringify(val));
+            restauradas += 1;
+        } catch (_) {}
+    });
+
+    if (datos.config && typeof restaurarConfiguracion === 'function') {
+        restaurarConfiguracion(datos.config);
+    }
+
     const contenido = document.getElementById('contenido-backup');
     if (contenido) {
-        contenido.innerHTML = '<p>✅ Backup guardado como: ' + nombre + '</p>' +
-            '<p>Votos incluidos: ' + (Array.isArray(datos.votos) ? datos.votos.length : 0) + '</p>';
+        contenido.innerHTML = `<p style="color: #4ade80;">✅ Backup cargado correctamente. Se restauraron ${restauradas} claves locales en este navegador.</p>`;
     }
-    alert('Ⅹ Copia de seguridad guardada exitosamente en localStorage.');
+    alert(`✅ Copia restaurada en el navegador (${restauradas} claves locales aplicadas).`);
 }
 
 function restaurarDesdeCopia() {
-    const nombre = prompt('Introduce el nombre del archivo de backup (o ID):');
+    const inputArchivo = document.getElementById('input-restaurar-backup-file');
+    if (inputArchivo) {
+        inputArchivo.onchange = () => {
+            const file = inputArchivo.files && inputArchivo.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = () => {
+                try {
+                    const datos = JSON.parse(String(reader.result || '{}'));
+                    _aplicarDatosBackupLocal(datos);
+                } catch (_) {
+                    alert('❌ No se pudo leer el archivo JSON seleccionado.');
+                } finally {
+                    inputArchivo.value = '';
+                }
+            };
+            reader.readAsText(file);
+        };
+        inputArchivo.click();
+        return;
+    }
+
+    const nombre = prompt('Introduce el nombre del backup en localStorage:');
     if (!nombre) return;
     const datos = JSON.parse(localStorage.getItem(nombre) || 'null');
     if (!datos) {
         alert('❌ No se encontró ningún backup con ese nombre.');
         return;
     }
-    // Confirm before restoring
-    if (!confirm('¿Estás seguro de restaurar este backup? Esto sobrescribirá el estado actual.')) return;
-    // Aplicar los votos restaurados
-    if (Array.isArray(datos.votos) && datos.votos.length > 0) {
-        // Aquí podríamos llamar a una función para restaurar los votos
-        // Por ahora, solo mostraremos un mensaje
-        alert('Los votos del backup se restaurarían. Funcionalidad pending.');
-    }
-    // Aplicar configuración si existe
-    if (datos.config && typeof restaurarConfiguracion === 'function') {
-        restaurarConfiguracion(datos.config);
-    }
+    _aplicarDatosBackupLocal(datos);
 }
+
+window.guardarCopiaSeguridad = guardarCopiaSeguridad;
+window.descargarCopiaSeguridad = descargarCopiaSeguridad;
+window.restaurarDesdeCopia = restaurarDesdeCopia;
 
 function descargarICSEvento(evento) {
     const safeName = (evento?.nombre || 'Evento del reino').replace(/[,;\\]/g, '');

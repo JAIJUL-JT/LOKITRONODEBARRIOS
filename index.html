@@ -50,7 +50,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=MedievalSharp&family=Pirata+One:wght@400;700&family=Caveat:wght@400;700&family=Uncial+Antiqua&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css?v=20261202b">
+    <link rel="stylesheet" href="css/style.css?v=20261203">
     <link rel="stylesheet" href="css/app-bar.css?v=20261123">
     <link rel="stylesheet" href="css/medieval-theme.css?v=20261123">
 
@@ -137,8 +137,8 @@
     <script src="js/qrcode.min.js"></script>
     <script src="js/analytics.js?v=20261110" defer></script>
     <script src="js/consent.js?v=20261202b" defer></script>
-    <script src="js/i18n.js?v=20261203" defer></script>
-    <script src="js/app.js?v=20261203" defer></script>
+    <script src="js/i18n.js?v=20261203c" defer></script>
+    <script src="js/app.js?v=20261203c" defer></script>
     <script src="js/dragon.js?v=20261113" defer></script>
 </head>
 
@@ -1631,12 +1631,19 @@
                                 style="font-size: 0.85rem; padding: 4px 10px; border-radius: 20px; background: #eab308; color: #000; font-weight: bold;">💾
                                 Lista</span>
                         </div>
-                        <p style="font-size: 0.85rem; color: #d6d3d1; margin-top: 8px;">Genera una copia de seguridad del estado actual del juego (votos, configuraciones, etc.) que podrás restaurar later.</p>
+                        <p style="font-size: 0.85rem; color: #d6d3d1; margin-top: 8px;">Genera una copia de seguridad completa del sistema: todas las tablas de la base de datos de Supabase (votos, usuarios, eventos, casas, crónicas, configuraciones, buzón, etc.), el almacenamiento local y el estado actual del juego, y descárgala en formato JSON en tu dispositivo.</p>
+                        <label style="display: inline-flex; align-items: center; gap: 8px; margin-top: 6px; font-size: 0.84rem; color: #fde68a; cursor: pointer;">
+                            <input type="checkbox" id="chk-backup-incluir-geografia" checked>
+                            🗺️ Incluir catálogo geográfico completo (ciudades, barrios y códigos postales)
+                        </label>
 
                         <div style="display: flex; gap: 10px; margin-top: 15px; flex-wrap: wrap;">
-                            <button type="button" onclick="guardarCopiaSeguridad()" class="btn-cuervo">💾 Crear y Descargar Backup</button>
+                            <button type="button" id="btn-generar-backup" onclick="guardarCopiaSeguridad()" class="btn-cuervo">💾 Generar Copia Completa</button>
+                            <button type="button" id="btn-descargar-backup" onclick="descargarCopiaSeguridad()" class="btn-cuervo"
+                                style="background: #166534; display: none;">⬇️ Descargar copia en dispositivo (.json)</button>
                             <button type="button" onclick="restaurarDesdeCopia()" class="btn-cuervo"
                                 style="background: #7e22ce;">📂 Restaurar desde Backup</button>
+                            <input type="file" id="input-restaurar-backup-file" accept=".json,application/json" style="display: none;">
                         </div>
                         <div id="contenido-backup" style="margin-top: 15px; min-height: 80px;">
                         </div>
